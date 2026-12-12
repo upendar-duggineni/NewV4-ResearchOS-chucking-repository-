@@ -1,0 +1,201 @@
+{
+  "document_id": "172eb9b68be6c3fd23a15f8a3f9ef2454e4fc6b8d8da95d0a1ac820b52da2c43",
+  "primary_chunks": 82,
+  "short_primary_under_40": 3,
+  "short_child_under_40": 1,
+  "mean_primary_words": 174.15,
+  "repeated_text_occurrences": 0,
+  "deferred_candidate_count": 10,
+  "deferred_candidates": [
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "23. Zhang H, Lu J, Gao J, Sha W, Cai X, Rouzi MRYM, et al. Association of monocyte-to-HDL cholesterol ratio with endothelial dysfunction in patients with type 2 diabetes. J Diabetes Res. (2024) 2024:5287580. doi: 10.1155/2024/5287580",
+      "sources": [
+        {
+          "page": 19,
+          "block_id": "p19:b23",
+          "bbox": [
+            49.60622024536133,
+            746.7528686523438,
+            292.1521301269531,
+            770.3219604492188
+          ],
+          "raw_text": "23. Zhang H, Lu J, Gao J, Sha W, Cai X, Rouzi MRYM, et al. Association of \nmonocyte-to-HDL cholesterol ratio with endothelial dysfunction in patients with \ntype 2 diabetes. J Diabetes Res. (2024) 2024:5287580. doi: 10.1155/2024/5287580"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "24. Thakur A, Liang L, Banerjee S, Zhang K. Single-cell transcriptomics reveals evidence of endothelial dysfunction in the brains of COVID-19 patients with implications for glioblastoma progression. Brain Sci. (2023) 13:762. doi: 10.3390/ brainsci13050762",
+      "sources": [
+        {
+          "page": 19,
+          "block_id": "p19:b24",
+          "bbox": [
+            304.7208251953125,
+            114.74718475341797,
+            547.2675170898438,
+            146.25274658203125
+          ],
+          "raw_text": "24. Thakur A, Liang L, Banerjee S, Zhang K. Single-cell transcriptomics reveals \nevidence of endothelial dysfunction in the brains of COVID-19 patients with \nimplications for glioblastoma progression. Brain Sci. (2023) 13:762. doi: 10.3390/ \nbrainsci13050762"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "91. Liu M, Wang P, Xie P, Xu X, He L, Chen X, et al. Expression of ICAM-1 and E-selectin in different metabolic obesity phenotypes: discrepancy for endothelial dysfunction. J Endocrinol Invest. (2023) 46:2379–89. doi: 10.1007/s40618-023-02094-4",
+      "sources": [
+        {
+          "page": 20,
+          "block_id": "p20:b45",
+          "bbox": [
+            304.72161865234375,
+            717.4421997070312,
+            547.253173828125,
+            748.9476928710938
+          ],
+          "raw_text": "91. Liu M, Wang P, Xie P, Xu X, He L, Chen X, et al. Expression of ICAM-1 and \nE-selectin in different metabolic obesity phenotypes: discrepancy for endothelial \ndysfunction. J Endocrinol Invest. (2023) 46:2379–89. doi: 10.1007/s40618-023- \n02094-4"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "103. Vanreusel I, Segers VFM, Craenenbroeck EV, Berendoncks AV. Coronary microvascular dysfunction in patients with congenital heart disease. Curr Cardiol Rev. (2023) 19:e190123212886. doi: 10.2174/1573403X19666230119112634",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b10",
+          "bbox": [
+            49.60621643066406,
+            377.45819091796875,
+            292.16864013671875,
+            401.02801513671875
+          ],
+          "raw_text": "103. Vanreusel I, Segers VFM, Craenenbroeck EV, Berendoncks AV. Coronary \nmicrovascular dysfunction in patients with congenital heart disease. Curr Cardiol \nRev. (2023) 19:e190123212886. doi: 10.2174/1573403X19666230119112634"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "107. Yang N, Chou HD, Wei MT, Shi LL, Duan JJ, Yin SQ, et al. Association between obstructive sleep apnea and vascular injury in hypertensive patients. Zhonghua Xin Xue Guan Bing Za Zhi. (2023) 51:1137–44. doi: 10.3760/cma.j. cn112148-20230721-00015",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b14",
+          "bbox": [
+            49.60622024536133,
+            489.4251708984375,
+            292.18170166015625,
+            520.9879150390625
+          ],
+          "raw_text": "107. Yang N, Chou HD, Wei MT, Shi LL, Duan JJ, Yin SQ, et al. Association \nbetween obstructive sleep apnea and vascular injury in hypertensive patients. \nZhonghua Xin Xue Guan Bing Za Zhi. (2023) 51:1137–44. doi: 10.3760/cma.j. \ncn112148-20230721-00015"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "108. Cao W, Luo J, Hui X, Xiao Y, Huang R. The association between endothelial dysfunction and subclinical myocardial injury in male obstructive sleep apnoea patients. ERJ Open Res. (2025) 11:00691–2024. doi: 10.1183/ 23120541.00691-2024",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b15",
+          "bbox": [
+            49.60600280761719,
+            525.4251708984375,
+            292.3009033203125,
+            556.9876708984375
+          ],
+          "raw_text": "108. Cao W, Luo J, Hui X, Xiao Y, Huang R. The association between \nendothelial dysfunction and subclinical myocardial injury in male obstructive \nsleep apnoea patients. ERJ Open Res. (2025) 11:00691–2024. doi: 10.1183/ \n23120541.00691-2024"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "111. Ferrone M, Ciccarelli M, Varzideh F, Kansakar U, Guerra G, Cerasuolo FA, et al. Endothelial microRNAs in INOCA patients with diabetes mellitus. Cardiovasc Diabetol. (2024) 23:268. doi: 10.1186/s12933-024-02331-x",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b18",
+          "bbox": [
+            49.60622024536133,
+            641.418212890625,
+            292.1815185546875,
+            665.0438842773438
+          ],
+          "raw_text": "111. Ferrone M, Ciccarelli M, Varzideh F, Kansakar U, Guerra G, Cerasuolo FA, \net al. Endothelial microRNAs in INOCA patients with diabetes mellitus. \nCardiovasc Diabetol. (2024) 23:268. doi: 10.1186/s12933-024-02331-x"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "134. Honda T, Inagawa H. Suppression of inflammatory cytokine genes expression in vascular endothelial cells by super-low dose lipopolysaccharide-activated macrophages. Anticancer Res. (2022) 42:4049–54. doi: 10.21873/anticanres.15901",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b41",
+          "bbox": [
+            304.719970703125,
+            601.4501953125,
+            547.1337280273438,
+            625.02001953125
+          ],
+          "raw_text": "134. Honda T, Inagawa H. Suppression of inﬂammatory cytokine genes expression in \nvascular endothelial cells by super-low dose lipopolysaccharide-activated macrophages. \nAnticancer Res. (2022) 42:4049–54. doi: 10.21873/anticanres.15901"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "136. Safonova J, Kozhevnikova M, Danilogorskaya Y, Zheleznykh E, Zektser V, Ilgisonis I, et al. Angiotensin-converting enzyme inhibitor therapy effects in patients with heart failure with preserved and mid-range ejection fraction. Cardiol Res. (2021) 12:363–8. doi: 10.14740/cr1322",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b43",
+          "bbox": [
+            304.7208251953125,
+            658.4251708984375,
+            547.3629760742188,
+            690.0457763671875
+          ],
+          "raw_text": "136. Safonova J, Kozhevnikova M, Danilogorskaya Y, Zheleznykh E, Zektser V, \nIlgisonis I, et al. Angiotensin-converting enzyme inhibitor therapy effects in \npatients with heart failure with preserved and mid-range ejection fraction. Cardiol \nRes. (2021) 12:363–8. doi: 10.14740/cr1322"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "137. Segura A, Muriel J, Miró P, Agulló L, Arrarte V, Carracedo P, et al. Erectile dysfunction in cardiovascular patients: a prospective study of the eNOS gene T-786C, G894T, and INTRON variable number of the tandem repeat functional interaction. Andrology. (2025) 13:794–803. doi: 10.1111/andr.13671",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b44",
+          "bbox": [
+            304.7208251953125,
+            695.4461669921875,
+            547.3148803710938,
+            727.0089721679688
+          ],
+          "raw_text": "137. Segura A, Muriel J, Miró P, Agulló L, Arrarte V, Carracedo P, et al. Erectile \ndysfunction in cardiovascular patients: a prospective study of the eNOS gene \nT-786C, G894T, and INTRON variable number of the tandem repeat functional \ninteraction. Andrology. (2025) 13:794–803. doi: 10.1111/andr.13671"
+        }
+      ],
+      "reference_marker": false
+    }
+  ]
+}

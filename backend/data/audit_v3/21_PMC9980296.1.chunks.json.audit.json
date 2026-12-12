@@ -1,0 +1,828 @@
+{
+  "document_id": "e44a05fc74f1ae376514c71f94ee304c7ec3de23a330151096c8cee585613bb6",
+  "primary_chunks": 63,
+  "short_primary_under_40": 1,
+  "short_child_under_40": 1,
+  "mean_primary_words": 166.7,
+  "repeated_text_occurrences": 0,
+  "deferred_candidate_count": 43,
+  "deferred_candidates": [
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Imbalance between the Excretion of Thromboxane and Prostacyclin Metabolites in Pulmonary Hypertension. New England Journal of Medicine. 1992; 327: 70–75. [PubMed: 1603138] [16]. Tuder R, Cool C, Geraci M, Wang J, Abman S, Wright L, et al. Prostacyclin Synthase Expression",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b4",
+          "bbox": [
+            150.00296020507812,
+            165.8179931640625,
+            522.7021484375,
+            199.86199951171875
+          ],
+          "raw_text": "Imbalance between the Excretion of Thromboxane and Prostacyclin Metabolites in Pulmonary \nHypertension. New England Journal of Medicine. 1992; 327: 70–75. [PubMed: 1603138] \n[16]. Tuder R, Cool C, Geraci M, Wang J, Abman S, Wright L, et al. Prostacyclin Synthase Expression"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "is Decreased in Lungs from Patients with Severe Pulmonary Hypertension. American Journal of Respiratory and Critical Care Medicine. 1999; 159: 1925–1932. [PubMed: 10351941] [17]. Alderton WK, Cooper CE, Knowles RG. Nitric oxide synthases: structure, function and",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b5",
+          "bbox": [
+            150.00296020507812,
+            200.8179931640625,
+            517.9501953125,
+            234.86199951171875
+          ],
+          "raw_text": "is Decreased in Lungs from Patients with Severe Pulmonary Hypertension. American Journal of \nRespiratory and Critical Care Medicine. 1999; 159: 1925–1932. [PubMed: 10351941] \n[17]. Alderton WK, Cooper CE, Knowles RG. Nitric oxide synthases: structure, function and"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Pulmonary Arterial Hypertension. American Journal of Respiratory and Critical Care Medicine. 2013; 188: 639–646. [PubMed: 23822809] [19]. Giaid A, Saleh D. Reduced Expression of Endothelial Nitric Oxide Synthase in the Lungs of",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b7",
+          "bbox": [
+            150.00299072265625,
+            259.8179931640625,
+            517.689208984375,
+            293.86199951171875
+          ],
+          "raw_text": "Pulmonary Arterial Hypertension. American Journal of Respiratory and Critical Care Medicine. \n2013; 188: 639–646. [PubMed: 23822809] \n[19]. Giaid A, Saleh D. Reduced Expression of Endothelial Nitric Oxide Synthase in the Lungs of"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Patients with Pulmonary Hypertension. New England Journal of Medicine. 1995; 333: 214–221. [PubMed: 7540722] [20]. Mason NA, Springall DR, Burke M, Pollock J, Mikhail G, Yacoub MH, et al. High expression of",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b8",
+          "bbox": [
+            150.0030059814453,
+            294.8179931640625,
+            520.4881591796875,
+            328.86199951171875
+          ],
+          "raw_text": "Patients with Pulmonary Hypertension. New England Journal of Medicine. 1995; 333: 214–221. \n[PubMed: 7540722] \n[20]. Mason NA, Springall DR, Burke M, Pollock J, Mikhail G, Yacoub MH, et al. High expression of"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "in Vascular Disease. Arteriosclerosis, Thrombosis, and Vascular Biology. 2004; 24: 413–420. [PubMed: 14656731] [22]. Giaid A, Yanagisawa M, Langleben D, Michel RP, Levy R, Shennib H, et al. Expression of",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b10",
+          "bbox": [
+            150.00306701660156,
+            364.8179931640625,
+            507.8792419433594,
+            398.86199951171875
+          ],
+          "raw_text": "in Vascular Disease. Arteriosclerosis, Thrombosis, and Vascular Biology. 2004; 24: 413–420. \n[PubMed: 14656731] \n[22]. Giaid A, Yanagisawa M, Langleben D, Michel RP, Levy R, Shennib H, et al. Expression of"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Endothelin-1 in the Lungs of Patients with Pulmonary Hypertension. New England Journal of Medicine. 1993; 328: 1732–1739. [PubMed: 8497283] [23]. Galie N The endothelin system in pulmonary arterial hypertension. Cardiovascular Research.",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b11",
+          "bbox": [
+            150.0031280517578,
+            399.8179931640625,
+            509.6162109375,
+            433.86199951171875
+          ],
+          "raw_text": "Endothelin-1 in the Lungs of Patients with Pulmonary Hypertension. New England Journal of \nMedicine. 1993; 328: 1732–1739. [PubMed: 8497283] \n[23]. Galie N The endothelin system in pulmonary arterial hypertension. Cardiovascular Research."
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Pulmonary Hypertension is Associated with Reduced Pulmonary Vascular Expression of Type II Bone Morphogenetic Protein Receptor. Circulation. 2002; 105: 1672–1678. [PubMed: 11940546] [35]. Austin ED, Ma L, LeDuc C, Berman Rosenzweig E, Borczuk A, Phillips JA, et al. Whole Exome",
+      "sources": [
+        {
+          "page": 24,
+          "block_id": "p24:b4",
+          "bbox": [
+            150.00299072265625,
+            176.8179931640625,
+            523.7371826171875,
+            210.86199951171875
+          ],
+          "raw_text": "Pulmonary Hypertension is Associated with Reduced Pulmonary Vascular Expression of Type II \nBone Morphogenetic Protein Receptor. Circulation. 2002; 105: 1672–1678. [PubMed: 11940546] \n[35]. Austin ED, Ma L, LeDuc C, Berman Rosenzweig E, Borczuk A, Phillips JA, et al. Whole Exome"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "BMPR2 signaling drives an abnormal endothelial requirement for glutamine in pulmonary arterial hypertension. Pulmonary Circulation. 2017; 7: 186–199. [PubMed: 28680578] [46]. Song Y, Jones JE, Beppu H, Keaney JF, Loscalzo J, Zhang Y. Increased Susceptibility to",
+      "sources": [
+        {
+          "page": 24,
+          "block_id": "p24:b15",
+          "bbox": [
+            150.00320434570312,
+            616.8180541992188,
+            497.3675231933594,
+            650.8619995117188
+          ],
+          "raw_text": "BMPR2 signaling drives an abnormal endothelial requirement for glutamine in pulmonary \narterial hypertension. Pulmonary Circulation. 2017; 7: 186–199. [PubMed: 28680578] \n[46]. Song Y, Jones JE, Beppu H, Keaney JF, Loscalzo J, Zhang Y. Increased Susceptibility to"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "receptor to hypoxia-induced pulmonary hypertension: converging evidence using 5-HT(1B)- receptor knockout mice and the 5-HT(1B/1D)-receptor antagonist GR127935. Circulation Research. 2001; 89: 1231–1239. [PubMed: 11739290] [61]. Hervé P, Launay J, Scrobohaci M, Brenot F, Simonneau G, Petitpretz P, et al. Increased plasma",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b14",
+          "bbox": [
+            150.00315856933594,
+            515.8180541992188,
+            513.4774169921875,
+            560.8619995117188
+          ],
+          "raw_text": "receptor to hypoxia-induced pulmonary hypertension: converging evidence using 5-HT(1B)-\nreceptor knockout mice and the 5-HT(1B/1D)-receptor antagonist GR127935. Circulation \nResearch. 2001; 89: 1231–1239. [PubMed: 11739290] \n[61]. Hervé P, Launay J, Scrobohaci M, Brenot F, Simonneau G, Petitpretz P, et al. Increased plasma"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "expression of eNOS via transcriptional and posttranscriptional mechanisms. American Journal of Physiology-Heart and Circulatory Physiology. 1994; 267: H1921–H1927. [66]. Dunham-Snary KJ, Wu D, Sykes EA, Thakrar A, Parlow LRG, Mewburn JD, et al. Hypoxic",
+      "sources": [
+        {
+          "page": 26,
+          "block_id": "p26:b1",
+          "bbox": [
+            150.00302124023438,
+            71.81800079345703,
+            512.0643310546875,
+            105.86199951171875
+          ],
+          "raw_text": "expression of eNOS via transcriptional and posttranscriptional mechanisms. American Journal \nof Physiology-Heart and Circulatory Physiology. 1994; 267: H1921–H1927.\n[66]. Dunham-Snary KJ, Wu D, Sykes EA, Thakrar A, Parlow LRG, Mewburn JD, et al. Hypoxic"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Continuous and Intermittent Hypoxia Mediated by Hypoxia-Inducible Factors 1 and 2. Physiological Reviews. 2012; 92: 967–1003. [PubMed: 22811423] [68]. Newman JH, Holt TN, Cogan JD, Womack B, Phillips JA, Li C, et al. Increased prevalence",
+      "sources": [
+        {
+          "page": 26,
+          "block_id": "p26:b3",
+          "bbox": [
+            150.0030059814453,
+            141.8179931640625,
+            499.71612548828125,
+            175.86199951171875
+          ],
+          "raw_text": "Continuous and Intermittent Hypoxia Mediated by Hypoxia-Inducible Factors 1 and 2. \nPhysiological Reviews. 2012; 92: 967–1003. [PubMed: 22811423] \n[68]. Newman JH, Holt TN, Cogan JD, Womack B, Phillips JA, Li C, et al. Increased prevalence"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "of Patients Enrolled in the REVEAL Registry. Chest. 2015; 148: 1043–1054. [PubMed: 26066077] [86]. Bhardwaj P, Au CC, Benito-Martin A, Ladumor H, Oshchepkova S, Moges R, et al. Estrogens",
+      "sources": [
+        {
+          "page": 27,
+          "block_id": "p27:b3",
+          "bbox": [
+            150.00306701660156,
+            141.8179931640625,
+            510.93017578125,
+            175.86199951171875
+          ],
+          "raw_text": "of Patients Enrolled in the REVEAL Registry. Chest. 2015; 148: 1043–1054. [PubMed: \n26066077] \n[86]. Bhardwaj P, Au CC, Benito-Martin A, Ladumor H, Oshchepkova S, Moges R, et al. Estrogens"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "sex differences in patients with idiopathic pulmonary arterial hypertension characterised by magnetic resonance imaging: pair-matched case controlled study. PLoS ONE. 2015; 10: e0127415. [PubMed: 25996939] [95]. Ahn BH, Park HK, Cho HG, Lee HA, Lee YM, Yang EK, et al. Estrogen and Enalapril attenuate",
+      "sources": [
+        {
+          "page": 27,
+          "block_id": "p27:b12",
+          "bbox": [
+            150.00344848632812,
+            500.8179931640625,
+            519.642578125,
+            545.8619995117188
+          ],
+          "raw_text": "sex differences in patients with idiopathic pulmonary arterial hypertension characterised by \nmagnetic resonance imaging: pair-matched case controlled study. PLoS ONE. 2015; 10: \ne0127415. [PubMed: 25996939] \n[95]. Ahn BH, Park HK, Cho HG, Lee HA, Lee YM, Yang EK, et al. Estrogen and Enalapril attenuate"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "BMPR2 Expression via SRY: a Possible Reason “why” Fewer Males Develop Pulmonary Arterial Hypertension. American Journal of Respiratory and Critical Care Medicine. 2018; 198: 1581– 1583. [PubMed: 30252494] [106]. Chan SY, Rubin LJ. Metabolic dysfunction in pulmonary hypertension: from basic science to",
+      "sources": [
+        {
+          "page": 28,
+          "block_id": "p28:b7",
+          "bbox": [
+            150.0030975341797,
+            325.8179931640625,
+            524.1782836914062,
+            370.86199951171875
+          ],
+          "raw_text": "BMPR2 Expression via SRY: a Possible Reason “why” Fewer Males Develop Pulmonary Arterial \nHypertension. American Journal of Respiratory and Critical Care Medicine. 2018; 198: 1581–\n1583. [PubMed: 30252494] \n[106]. Chan SY, Rubin LJ. Metabolic dysfunction in pulmonary hypertension: from basic science to"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "clinical practice. European Respiratory Review. 2017; 26: 170094. [PubMed: 29263174] [107]. Kim J, Tchernyshyov I, Semenza GL, Dang CV. HIF-1-mediated expression of pyruvate",
+      "sources": [
+        {
+          "page": 28,
+          "block_id": "p28:b8",
+          "bbox": [
+            150.0030975341797,
+            371.8179931640625,
+            494.0101623535156,
+            394.86199951171875
+          ],
+          "raw_text": "clinical practice. European Respiratory Review. 2017; 26: 170094. [PubMed: 29263174] \n[107]. Kim J, Tchernyshyov I, Semenza GL, Dang CV. HIF-1-mediated expression of pyruvate"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Dichloroacetate, a metabolic modulator, prevents and reverses chronic hypoxic pulmonary hypertension in rats: role of increased expression and activity of voltage-gated potassium channels. Circulation. 2002; 105: 244–250. [PubMed: 11790708] [110]. McMurtry MS, Bonnet S, Wu X, Dyck JRB, Haromy A, Hashimoto K, et al. Dichloroacetate",
+      "sources": [
+        {
+          "page": 28,
+          "block_id": "p28:b11",
+          "bbox": [
+            150.00311279296875,
+            465.8179931640625,
+            511.01116943359375,
+            510.86199951171875
+          ],
+          "raw_text": "Dichloroacetate, a metabolic modulator, prevents and reverses chronic hypoxic pulmonary \nhypertension in rats: role of increased expression and activity of voltage-gated potassium \nchannels. Circulation. 2002; 105: 244–250. [PubMed: 11790708] \n[110]. McMurtry MS, Bonnet S, Wu X, Dyck JRB, Haromy A, Hashimoto K, et al. Dichloroacetate"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "of pyruvate dehydrogenase kinase improves pulmonary arterial hypertension in genetically susceptible patients. Science Translational Medicine. 2017; 9: eaao4583. [113]. Zhang H, Wang D, Li M, Plecitá-Hlavatá L, D’Alessandro A, Tauber J, et al. Metabolic and",
+      "sources": [
+        {
+          "page": 28,
+          "block_id": "p28:b14",
+          "bbox": [
+            150.00318908691406,
+            592.8180541992188,
+            506.33135986328125,
+            626.8619995117188
+          ],
+          "raw_text": "of pyruvate dehydrogenase kinase improves pulmonary arterial hypertension in genetically \nsusceptible patients. Science Translational Medicine. 2017; 9: eaao4583.\n[113]. Zhang H, Wang D, Li M, Plecitá-Hlavatá L, D’Alessandro A, Tauber J, et al. Metabolic and"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "biochemical, and genetic spectrum of seven patients with NFU1 deficiency. Frontiers in Genetics. 2015; 6: 123. [PubMed: 25918518] [130]. Niihori M, Eccles CA, Kurdyukov S, Zemskova M, Varghese MV, Stepanova AA, et al.",
+      "sources": [
+        {
+          "page": 29,
+          "block_id": "p29:b15",
+          "bbox": [
+            150.00314331054688,
+            629.8180541992188,
+            523.683349609375,
+            663.8619995117188
+          ],
+          "raw_text": "biochemical, and genetic spectrum of seven patients with NFU1 deficiency. Frontiers in Genetics. \n2015; 6: 123. [PubMed: 25918518] \n[130]. Niihori M, Eccles CA, Kurdyukov S, Zemskova M, Varghese MV, Stepanova AA, et al."
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "cytokine levels are linked to death in pulmonary arterial hypertension. European Respiratory Journal. 2014; 43: 915–917. [PubMed: 24232704] [144]. Humbert M, Monti G, Brenot F, Sitbon O, Portier A, Grangeot-Keros L, et al. Increased",
+      "sources": [
+        {
+          "page": 30,
+          "block_id": "p30:b13",
+          "bbox": [
+            150.00302124023438,
+            491.8179931640625,
+            505.062255859375,
+            525.8619995117188
+          ],
+          "raw_text": "cytokine levels are linked to death in pulmonary arterial hypertension. European Respiratory \nJournal. 2014; 43: 915–917. [PubMed: 24232704] \n[144]. Humbert M, Monti G, Brenot F, Sitbon O, Portier A, Grangeot-Keros L, et al. Increased"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "based Estimate of COVID-19 Incidence and Outcomes among Patients with Pulmonary Arterial Hypertension or Chronic Thromboembolic Pulmonary Hypertension and Impact on the Process of Care. Annals of the American Thoracic Society. 2020; 17: 1576–1582. [PubMed: 32726561] [157]. Montani D, Certain MC, Weatherald J, Jais X, Bulifon S, Noel-Savina E, et al. COVID-19 in",
+      "sources": [
+        {
+          "page": 31,
+          "block_id": "p31:b8",
+          "bbox": [
+            150.00299072265625,
+            351.8179931640625,
+            517.365234375,
+            396.86199951171875
+          ],
+          "raw_text": "based Estimate of COVID-19 Incidence and Outcomes among Patients with Pulmonary Arterial \nHypertension or Chronic Thromboembolic Pulmonary Hypertension and Impact on the Process \nof Care. Annals of the American Thoracic Society. 2020; 17: 1576–1582. [PubMed: 32726561] \n[157]. Montani D, Certain MC, Weatherald J, Jais X, Bulifon S, Noel-Savina E, et al. COVID-19 in"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Patients with Pulmonary Hypertension: A National Prospective Cohort Study. American Journal of Respiratory and Critical Care Medicine. 2022; 206: 573–583. [PubMed: 35549842] [158]. Knafl D, Gerges C, King CH, Humbert M, Bustinduy AL. Schistosomiasis-associated",
+      "sources": [
+        {
+          "page": 31,
+          "block_id": "p31:b9",
+          "bbox": [
+            150.00299072265625,
+            397.8179931640625,
+            518.4002075195312,
+            431.86199951171875
+          ],
+          "raw_text": "Patients with Pulmonary Hypertension: A National Prospective Cohort Study. American Journal \nof Respiratory and Critical Care Medicine. 2022; 206: 573–583. [PubMed: 35549842] \n[158]. Knafl D, Gerges C, King CH, Humbert M, Bustinduy AL. Schistosomiasis-associated"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "landscape in the lungs of patients with idiopathic pulmonary arterial hypertension. European Respiratory Journal. 2018; 51: 1701214. [PubMed: 29371380] [166]. Kumar R, Graham B. How does inflammation contribute to pulmonary hypertension? European",
+      "sources": [
+        {
+          "page": 32,
+          "block_id": "p32:b1",
+          "bbox": [
+            150.00296020507812,
+            71.81800079345703,
+            520.8662109375,
+            105.86199951171875
+          ],
+          "raw_text": "landscape in the lungs of patients with idiopathic pulmonary arterial hypertension. European \nRespiratory Journal. 2018; 51: 1701214. [PubMed: 29371380] \n[166]. Kumar R, Graham B. How does inflammation contribute to pulmonary hypertension? European"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "of the Methylation and Expression Levels of the BMPR2 Gene by SIN3a as a Novel Therapeutic Mechanism in Pulmonary Arterial Hypertension. Circulation. 2021; 144: 52–73. [PubMed: 34078089] [178]. Belkina AC, Denis GV. BET domain co-regulators in obesity, inflammation and cancer. Nature",
+      "sources": [
+        {
+          "page": 32,
+          "block_id": "p32:b13",
+          "bbox": [
+            150.0032501220703,
+            425.8179931640625,
+            520.2723388671875,
+            470.86199951171875
+          ],
+          "raw_text": "of the Methylation and Expression Levels of the BMPR2 Gene by SIN3a as a Novel Therapeutic \nMechanism in Pulmonary Arterial Hypertension. Circulation. 2021; 144: 52–73. [PubMed: \n34078089] \n[178]. Belkina AC, Denis GV. BET domain co-regulators in obesity, inflammation and cancer. Nature"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Endothelium-Derived Wnt5a is Associated with Reduced Pericyte Recruitment and Small Vessel Loss in Pulmonary Arterial Hypertension. Circulation. 2019; 139: 1710–1724. [PubMed: 30586764] [189]. Yuan K, Shao N, Hennigs JK, Discipulo M, Orcholski ME, Shamskhou E, et al. Increased",
+      "sources": [
+        {
+          "page": 33,
+          "block_id": "p33:b4",
+          "bbox": [
+            150.00296020507812,
+            176.8179931640625,
+            517.9862060546875,
+            221.86199951171875
+          ],
+          "raw_text": "Endothelium-Derived Wnt5a is Associated with Reduced Pericyte Recruitment and Small \nVessel Loss in Pulmonary Arterial Hypertension. Circulation. 2019; 139: 1710–1724. [PubMed: \n30586764] \n[189]. Yuan K, Shao N, Hennigs JK, Discipulo M, Orcholski ME, Shamskhou E, et al. Increased"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Pyruvate Dehydrogenase Kinase 4 Expression in Lung Pericytes is Associated with Reduced Endothelial-Pericyte Interactions and Small Vessel Loss in Pulmonary Arterial Hypertension. The American Journal of Pathology. 2016; 186: 2500–2514. [PubMed: 27456128] [190]. Ricard N, Tu L, Le Hiress M, Huertas A, Phan C, Thuillet R, et al. Increased Pericyte Coverage",
+      "sources": [
+        {
+          "page": 33,
+          "block_id": "p33:b5",
+          "bbox": [
+            150.00302124023438,
+            222.8179931640625,
+            520.37109375,
+            267.86199951171875
+          ],
+          "raw_text": "Pyruvate Dehydrogenase Kinase 4 Expression in Lung Pericytes is Associated with Reduced \nEndothelial-Pericyte Interactions and Small Vessel Loss in Pulmonary Arterial Hypertension. \nThe American Journal of Pathology. 2016; 186: 2500–2514. [PubMed: 27456128] \n[190]. Ricard N, Tu L, Le Hiress M, Huertas A, Phan C, Thuillet R, et al. Increased Pericyte Coverage"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Significantly Increases 6-Min Walk Distance for Patients with Combined Pre- and Post-Capillary Pulmonary Hypertension Associated with Left Heart Failure. JACC: Cardiovascular Interventions. 2019; 12: 274–284. [PubMed: 30732732] [195]. Granton J, Langleben D, Kutryk MB, Camack N, Galipeau J, Courtman DW, et al. Endothelial",
+      "sources": [
+        {
+          "page": 33,
+          "block_id": "p33:b10",
+          "bbox": [
+            150.00318908691406,
+            419.8179931640625,
+            516.7173461914062,
+            464.86199951171875
+          ],
+          "raw_text": "Significantly Increases 6-Min Walk Distance for Patients with Combined Pre- and Post-\nCapillary Pulmonary Hypertension Associated with Left Heart Failure. JACC: Cardiovascular \nInterventions. 2019; 12: 274–284. [PubMed: 30732732] \n[195]. Granton J, Langleben D, Kutryk MB, Camack N, Galipeau J, Courtman DW, et al. Endothelial"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Progressive Right Ventricular Dysfunction in Patients with Pulmonary Arterial Hypertension Responding to Therapy. Journal of the American College of Cardiology. 2011; 58: 2511–2519. [PubMed: 22133851] [216]. Maron BA, Leopold JA. The Role of the Renin-Angiotensin-Aldosterone System in the",
+      "sources": [
+        {
+          "page": 34,
+          "block_id": "p34:b14",
+          "bbox": [
+            150.00328063964844,
+            548.8180541992188,
+            513.576416015625,
+            593.8619995117188
+          ],
+          "raw_text": "Progressive Right Ventricular Dysfunction in Patients with Pulmonary Arterial Hypertension \nResponding to Therapy. Journal of the American College of Cardiology. 2011; 58: 2511–2519. \n[PubMed: 22133851] \n[216]. Maron BA, Leopold JA. The Role of the Renin-Angiotensin-Aldosterone System in the"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Pathobiology of Pulmonary Arterial Hypertension (2013 Grover Conference Series). Pulmonary Circulation. 2014; 4: 200–210. [PubMed: 25006439] [217]. Velez-Roa S, Ciarka A, Najem B, Vachiery JL, Naeije R, van de Borne P. Increased sympathetic",
+      "sources": [
+        {
+          "page": 34,
+          "block_id": "p34:b15",
+          "bbox": [
+            150.00332641601562,
+            594.8180541992188,
+            522.198486328125,
+            628.8619995117188
+          ],
+          "raw_text": "Pathobiology of Pulmonary Arterial Hypertension (2013 Grover Conference Series). Pulmonary \nCirculation. 2014; 4: 200–210. [PubMed: 25006439] \n[217]. Velez-Roa S, Ciarka A, Najem B, Vachiery JL, Naeije R, van de Borne P. Increased sympathetic"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "dysfunction in patients with pulmonary arterial hypertension. Pulmonary Circulation. 2017; 7: 38–54. [PubMed: 28680564] [222]. O’Leary JM, Assad TR, Xu M, Birdwell KA, Farber-Eger E, Wells QS, et al. Pulmonary",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b3",
+          "bbox": [
+            150.003173828125,
+            152.8179931640625,
+            511.19146728515625,
+            186.86199951171875
+          ],
+          "raw_text": "dysfunction in patients with pulmonary arterial hypertension. Pulmonary Circulation. 2017; 7: \n38–54. [PubMed: 28680564] \n[222]. O’Leary JM, Assad TR, Xu M, Birdwell KA, Farber-Eger E, Wells QS, et al. Pulmonary"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "hypertension in patients with chronic kidney disease: invasive hemodynamic etiology and outcomes. Pulmonary Circulation. 2017; 7: 674–683. [PubMed: 28660793] [223]. Kawar B, Ellam T, Jackson C, Kiely DG. Pulmonary Hypertension in Renal Disease:",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b4",
+          "bbox": [
+            150.00315856933594,
+            187.8179931640625,
+            494.59539794921875,
+            221.86199951171875
+          ],
+          "raw_text": "hypertension in patients with chronic kidney disease: invasive hemodynamic etiology and \noutcomes. Pulmonary Circulation. 2017; 7: 674–683. [PubMed: 28660793] \n[223]. Kawar B, Ellam T, Jackson C, Kiely DG. Pulmonary Hypertension in Renal Disease:"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Microbiome Profile in Patients with Pulmonary Arterial Hypertension. Hypertension. 2020; 75: 1063–1071. [PubMed: 32088998] [225]. Vaillancourt M, Chia P, Medzikovic L, Cao N, Ruffenach G, Younessi D, et al. Experimental",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b6",
+          "bbox": [
+            150.00320434570312,
+            257.8179931640625,
+            515.9163818359375,
+            291.86199951171875
+          ],
+          "raw_text": "Microbiome Profile in Patients with Pulmonary Arterial Hypertension. Hypertension. 2020; 75: \n1063–1071. [PubMed: 32088998] \n[225]. Vaillancourt M, Chia P, Medzikovic L, Cao N, Ruffenach G, Younessi D, et al. Experimental"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "in Patients with Primary Pulmonary Hypertension. Results from a national prospective registry. Annals of Internal Medicine. 1991; 115: 343–349. [PubMed: 1863023] [229]. Benza RL, Miller DP, Barst RJ, Badesch DB, Frost AE, McGoon MD. An Evaluation of Long-",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b10",
+          "bbox": [
+            150.0033721923828,
+            375.8179931640625,
+            515.9973754882812,
+            409.86199951171875
+          ],
+          "raw_text": "in Patients with Primary Pulmonary Hypertension. Results from a national prospective registry. \nAnnals of Internal Medicine. 1991; 115: 343–349. [PubMed: 1863023] \n[229]. Benza RL, Miller DP, Barst RJ, Badesch DB, Frost AE, McGoon MD. An Evaluation of Long-"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Predicting Survival in Pulmonary Arterial Hypertension: insights from the Registry to Evaluate Early and Long-Term Pulmonary Arterial Hypertension Disease Management (REVEAL). Circulation. 2010; 122: 164–172. [PubMed: 20585012] [231]. Humbert M, Sitbon O, Chaouat A, Bertocchi M, Habib G, Gressin V, et al. Survival in Patients",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b12",
+          "bbox": [
+            150.00338745117188,
+            445.8179931640625,
+            517.2305297851562,
+            490.86199951171875
+          ],
+          "raw_text": "Predicting Survival in Pulmonary Arterial Hypertension: insights from the Registry to Evaluate \nEarly and Long-Term Pulmonary Arterial Hypertension Disease Management (REVEAL). \nCirculation. 2010; 122: 164–172. [PubMed: 20585012] \n[231]. Humbert M, Sitbon O, Chaouat A, Bertocchi M, Habib G, Gressin V, et al. Survival in Patients"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Predicting Survival in Patients with Pulmonary Arterial Hypertension: The REVEAL Risk Score Calculator 2.0 and Comparison With ESC/ERS-Based Risk Assessment Strategies. Chest. 2019; 156: 323–337. [PubMed: 30772387] [233]. Kylhammar D, Kjellström B, Hjalmarsson C, Jansson K, Nisell M, Söderberg S, et al. A",
+      "sources": [
+        {
+          "page": 35,
+          "block_id": "p35:b14",
+          "bbox": [
+            150.00340270996094,
+            526.8180541992188,
+            520.3984985351562,
+            571.8619995117188
+          ],
+          "raw_text": "Predicting Survival in Patients with Pulmonary Arterial Hypertension: The REVEAL Risk Score \nCalculator 2.0 and Comparison With ESC/ERS-Based Risk Assessment Strategies. Chest. 2019; \n156: 323–337. [PubMed: 30772387] \n[233]. Kylhammar D, Kjellström B, Hjalmarsson C, Jansson K, Nisell M, Söderberg S, et al. A"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "medical therapy of pulmonary arterial hypertension. The European Respiratory Journal. 2019; 53: 1801889. [PubMed: 30545971] [237]. Galiè N, Rubin L, Hoeper M, Jansa P, Al-Hiti H, Meyer G, et al. Treatment of patients with",
+      "sources": [
+        {
+          "page": 36,
+          "block_id": "p36:b1",
+          "bbox": [
+            150.0029754638672,
+            71.81800079345703,
+            510.55218505859375,
+            105.86199951171875
+          ],
+          "raw_text": "medical therapy of pulmonary arterial hypertension. The European Respiratory Journal. 2019; \n53: 1801889. [PubMed: 30545971] \n[237]. Galiè N, Rubin L, Hoeper M, Jansa P, Al-Hiti H, Meyer G, et al. Treatment of patients with"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "resistance and clinical outcomes in patients with pulmonary hypertension: a retrospective cohort study. The Lancet Respiratory Medicine. 2020; 8: 873–884. [PubMed: 32730752] [242]. Larkin EK, Newman JH, Austin ED, Hemnes AR, Wheeler L, Robbins IM, et al. Longitudinal",
+      "sources": [
+        {
+          "page": 36,
+          "block_id": "p36:b6",
+          "bbox": [
+            150.0028839111328,
+            235.8179931640625,
+            518.544189453125,
+            269.86199951171875
+          ],
+          "raw_text": "resistance and clinical outcomes in patients with pulmonary hypertension: a retrospective cohort \nstudy. The Lancet Respiratory Medicine. 2020; 8: 873–884. [PubMed: 32730752] \n[242]. Larkin EK, Newman JH, Austin ED, Hemnes AR, Wheeler L, Robbins IM, et al. Longitudinal"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "artery absence or hypoplasia; radiographic and cardiopulmonary studies in five patients. Circulation. 1958; 17: 557–566. [PubMed: 13523767] [244]. Maron BA, Cockrill BA, Waxman AB, Systrom DM. The Invasive Cardiopulmonary Exercise",
+      "sources": [
+        {
+          "page": 36,
+          "block_id": "p36:b8",
+          "bbox": [
+            150.00299072265625,
+            316.8179931640625,
+            514.5301513671875,
+            350.86199951171875
+          ],
+          "raw_text": "artery absence or hypoplasia; radiographic and cardiopulmonary studies in five patients. \nCirculation. 1958; 17: 557–566. [PubMed: 13523767] \n[244]. Maron BA, Cockrill BA, Waxman AB, Systrom DM. The Invasive Cardiopulmonary Exercise"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Abnormalities in hyperpolarized (129)Xe magnetic resonance imaging and spectroscopy in two patients with pulmonary vascular disease. Pulmonary Circulation. 2016; 6: 126–131. [PubMed: 27162620] [253]. Park JB, Suh M, Park JY, Park JK, Kim YI, Kim H, et al. Assessment of Inflammation in",
+      "sources": [
+        {
+          "page": 36,
+          "block_id": "p36:b17",
+          "bbox": [
+            150.00328063964844,
+            620.8180541992188,
+            515.96142578125,
+            665.8619995117188
+          ],
+          "raw_text": "Abnormalities in hyperpolarized (129)Xe magnetic resonance imaging and spectroscopy in two \npatients with pulmonary vascular disease. Pulmonary Circulation. 2016; 6: 126–131. [PubMed: \n27162620] \n[253]. Park JB, Suh M, Park JY, Park JK, Kim YI, Kim H, et al. Assessment of Inflammation in"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "N-Terminal Brain Natriuretic Peptide as a Prognostic Parameter in Patients with Pulmonary Hypertension. Chest. 2006; 129: 1313–1321. [PubMed: 16685024] [256]. Blyth KG, Groenning BA, Mark PB, Martin TN, Foster JE, Steedman T, et al. NT-proBNP can",
+      "sources": [
+        {
+          "page": 37,
+          "block_id": "p37:b2",
+          "bbox": [
+            150.0030059814453,
+            95.81800079345703,
+            517.2750854492188,
+            129.86199951171875
+          ],
+          "raw_text": "N-Terminal Brain Natriuretic Peptide as a Prognostic Parameter in Patients with Pulmonary \nHypertension. Chest. 2006; 129: 1313–1321. [PubMed: 16685024] \n[256]. Blyth KG, Groenning BA, Mark PB, Martin TN, Foster JE, Steedman T, et al. NT-proBNP can"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Natriuretic Peptide as a Prognostic Indicator in Patients with Primary Pulmonary Hypertension. Circulation. 2000; 102: 865–870. [PubMed: 10952954] [258]. Williams MH, Handler CE, Akram R, Smith CJ, Das C, Smee J, et al. Role of N-terminal brain",
+      "sources": [
+        {
+          "page": 37,
+          "block_id": "p37:b4",
+          "bbox": [
+            150.00302124023438,
+            165.8179931640625,
+            518.8681640625,
+            199.86199951171875
+          ],
+          "raw_text": "Natriuretic Peptide as a Prognostic Indicator in Patients with Primary Pulmonary Hypertension. \nCirculation. 2000; 102: 865–870. [PubMed: 10952954] \n[258]. Williams MH, Handler CE, Akram R, Smith CJ, Das C, Smee J, et al. Role of N-terminal brain"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Hypertension in Patients Treated by Dasatinib. Circulation. 2012; 125: 2128–2137. [PubMed: 22451584] [272]. Cornet L, Khouri C, Roustit M, Guignabert C, Chaumais M, Humbert M, et al.",
+      "sources": [
+        {
+          "page": 38,
+          "block_id": "p38:b1",
+          "bbox": [
+            150.0030975341797,
+            71.81800079345703,
+            509.17523193359375,
+            105.86199951171875
+          ],
+          "raw_text": "Hypertension in Patients Treated by Dasatinib. Circulation. 2012; 125: 2128–2137. [PubMed: \n22451584] \n[272]. Cornet L, Khouri C, Roustit M, Guignabert C, Chaumais M, Humbert M, et al."
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Right Ventricular Function in Patients with Precapillary Pulmonary Hypertension: Results from a Double-Blind, Randomized, Placebo-Controlled Trial. Journal of Cardiac Failure. 2021; 27: 253–257. [PubMed: 33223140] [286]. Zamanian RT, Hansmann G, Snook S, Lilienfeld D, Rappaport KM, Reaven GM, et al. Insulin",
+      "sources": [
+        {
+          "page": 38,
+          "block_id": "p38:b15",
+          "bbox": [
+            150.00341796875,
+            594.8180541992188,
+            516.105712890625,
+            639.8619995117188
+          ],
+          "raw_text": "Right Ventricular Function in Patients with Precapillary Pulmonary Hypertension: Results from \na Double-Blind, Randomized, Placebo-Controlled Trial. Journal of Cardiac Failure. 2021; 27: \n253–257. [PubMed: 33223140] \n[286]. Zamanian RT, Hansmann G, Snook S, Lilienfeld D, Rappaport KM, Reaven GM, et al. Insulin"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "in Patients with Type 2 Diabetes Mellitus: a meta-analysis of randomized trials. The Journal of the American Medical Association. 2007; 298: 1180–1188. [PubMed: 17848652] [290]. Lai Y, Tabima DM, Dube JJ, Hughan KS, Vanderpool RR, Goncharov DA, et al. SIRT3–",
+      "sources": [
+        {
+          "page": 39,
+          "block_id": "p39:b2",
+          "bbox": [
+            150.00296020507812,
+            130.8179931640625,
+            513.1082763671875,
+            164.86199951171875
+          ],
+          "raw_text": "in Patients with Type 2 Diabetes Mellitus: a meta-analysis of randomized trials. The Journal of \nthe American Medical Association. 2007; 298: 1180–1188. [PubMed: 17848652] \n[290]. Lai Y, Tabima DM, Dube JJ, Hughan KS, Vanderpool RR, Goncharov DA, et al. SIRT3–"
+        }
+      ],
+      "reference_marker": true
+    }
+  ]
+}

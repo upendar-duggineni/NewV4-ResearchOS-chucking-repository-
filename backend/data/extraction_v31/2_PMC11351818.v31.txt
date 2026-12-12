@@ -1,0 +1,501 @@
+=== PAGE 1 ===
+biomedicines
+
+Review Emerging Therapeutic Targets for Acute Coronary Syndromes: Novel Advancements and Future Directions
+
+Andreas Mitsis 1,* , Michael Myrianthefs 1, Stefanos Sokratous 1, Georgia Karmioti 1, Michaela Kyriakou 1, Michail Drakomathioulakis 1 , Stergios Tzikas 2 , Nikolaos P. E. Kadoglou 3 , Efstratios Karagiannidis 4 , Athina Nasoufidou 4 , Nikolaos Fragakis 4, Antonios Ziakas 5 and George Kassimis 4
+
+1 Cardiology Department, Nicosia General Hospital, State Health Services Organization, Nicosia 2029, Cyprus; myr.michael@shso.org.cy (M.M.); stefanossokratous94@gmail.com (S.S.); georgiakarm@outlook.com (G.K.); michaelakyriakou95@yahoo.com (M.K.); bageragr@gmail.com (M.D.) 2 Third Department of Cardiology, Aristotle University of Thessaloniki, 54636 Thessaloniki, Greece 3 Medical School, University of Cyprus, Nicosia 2115, Cyprus; kadoglou.nikolaos@ucy.ac.cy 4 Second Department of Cardiology, Aristotle University of Thessaloniki, 54642 Thessaloniki, Greece; stratoskarag@gmail.com (E.K.); athinanassi@gmail.com (A.N.); fragakis.nikos@gmail.com (N.F.); gksup@yahoo.gr (G.K.) 5 First Department of Cardiology, AHEPA University Hospital, Aristotle University of Thessaloniki, 54636 Thessaloniki, Greece; aziakas@auth.gr * Correspondence: andymits7@gmail.com
+
+Abstract: Acute coronary syndrome (ACS) remains a major cause of morbidity and mortality world- wide, requiring ongoing efforts to identify novel therapeutic targets to improve patient outcomes. This manuscript reviews promising therapeutic targets for ACS identified through preclinical research, including novel antiplatelet agents, anti-inflammatory drugs, and agents targeting plaque stabiliza- tion. Preclinical studies have expounded these agents’ efficacy and safety profiles in mitigating key pathophysiological processes underlying ACS, such as platelet activation, inflammation, and plaque instability. Furthermore, ongoing clinical trials are evaluating the efficacy and safety of these agents in ACS patients, with potential implications for optimizing ACS management. Challenges associated with translating preclinical findings into clinical practice, including patient heterogeneity and trial design considerations, are also discussed. Overall, the exploration of emerging therapeutic targets offers promising avenues for advancing ACS treatment strategies and improving patient outcomes.
+
+Sokratous, S.; Karmioti, G.; Kyriakou,
+
+M.; Drakomathioulakis, M.; Tzikas, S.;
+
+Kadoglou, N.P.E.; Karagiannidis, E.;
+
+Nasoufidou, A.; et al. Emerging
+
+Therapeutic Targets for Acute
+
+Keywords: acute coronary syndrome; antiplatelet agents; anti-inflammatory drugs; cardiovascular biomarkers; cardiovascular inflammation; clinical trials; plaque stabilization
+
+Coronary Syndromes: Novel
+
+Advancements and Future Directions.
+
+Biomedicines 2024, 12, 1670.
+
+https://doi.org/10.3390/
+
+biomedicines12081670
+
+1. Introduction
+
+Acute coronary syndrome (ACS) covers a relatively wide spectrum of clinical condi- tions, including unstable angina (UA), non-ST-segment elevation myocardial infarction (NSTEMI), and ST-segment elevation myocardial infarction (STEMI), characterized by acute coronary artery thrombosis and myocardial ischemia [1]. Despite advances in diag- nosis and treatment, ACS remains a leading cause of morbidity and mortality worldwide, highlighting the need for continuous innovation in therapeutic approaches [2].
+
+Current treatment strategies for ACS primarily focus on prompt restoring of coronary blood flow, minimizing myocardial damage, and reducing the risk of recurrent cardio- vascular events. These strategies typically involve a combination of pharmacotherapy, percutaneous coronary intervention (PCI), and coronary artery bypass grafting (CABG) [3]. However, significant gaps in our understanding of ACS pathophysiology persist, and existing therapeutic options may not fully address the underlying mechanisms driving disease progression and adverse outcomes.
+
+Licensee MDPI, Basel, Switzerland.
+
+This article is an open access article
+
+distributed under the terms and
+
+conditions of the Creative Commons
+
+Attribution (CC BY) license (https://
+
+In recent years, there has been growing interest in exploring novel therapeutic targets for ACS, guided by insights from basic science research interpreting the molecular and
+
+creativecommons.org/licenses/by/
+
+4.0/).
+
+Biomedicines 2024, 12, 1670. https://doi.org/10.3390/biomedicines12081670 https://www.mdpi.com/journal/biomedicines
+
+=== PAGE 2 ===
+Biomedicines 2024, 12, 1670 2 of 20
+
+cellular mechanisms underlying plaque instability, thrombosis, and subsequent myocardial injury [4]. Preclinical studies have identified promising targets for intervention, including novel antiplatelet agents, anti-inflammatory drugs, and agents targeting plaque stabiliza- tion pathways. This manuscript aims to review the latest advances in ACS therapeutics, focusing on emerging therapeutic targets identified through clinical and preclinical research and ongoing efforts to optimize ACS management and reduce in this area the global burden of cardiovascular disease.
+
+2. Antiplatelet Agents
+
+Platelet adhesion, activation, and aggregation play a central role in the pathophysiol- ogy of ACS, contributing to the formation of coronary artery thrombosis and subsequent myocardial ischemia [5]. Platelet activation is a complex process initiated by various stimuli, including endothelial injury, exposure to atherosclerotic plaque components, and release of inflammatory mediators [6]. Upon activation, platelets undergo a series of biochemical and morphological changes, leading to their recruitment to the site of vascular injury and formation of platelet-rich thrombi [7]. Following endothelial injury, circulating platelets adhere to the exposed subendothelial matrix through interactions between glycoprotein (GP) Ib receptors on platelets and von Willebrand factor (vWF) bound to collagen. Then the adherent platelets become activated in response to various agonists, including thrombin, adenosine diphosphate (ADP), and thromboxane A2 (TXA2) [8]. This activation process involves intracellular signalling pathways, resulting in increased expression of surface receptors, such as glycoprotein IIb/IIIa (GPIIb/IIIa) and P-selectin, and secretion of gran- ule contents containing potent platelet agonists. Finally, the activated platelets undergo aggregation, mediated by binding of fibrinogen and vWF to activated GPIIb/IIIa receptors, leading to the formation of platelet aggregates and the initial formation of a platelet-rich thrombus [9].
+
+In the setting of ACS, disruption of vulnerable atherosclerotic plaques exposes throm- bogenic components, such as tissue factor, collagen, and lipid-rich debris, leading to platelet activation and aggregation. This process culminates in the formation of intra- coronary thrombi, resulting in partial or complete occlusion of the coronary artery lumen and subsequent myocardial ischemia. The role of platelet activation and aggregation in ACS pathophysiology underscores the importance of antiplatelet therapy in ACS manage- ment [10]. Dual antiplatelet therapy (DAPT), typically consisting of aspirin and a P2Y12 receptor inhibitor (e.g., clopidogrel, ticagrelor, prasugrel), is a cornerstone of ACS treatment, aimed at inhibiting platelet activation and aggregation and preventing recurrent thrombotic events [11].
+
+Clopidogrel is a prodrug that requires metabolic activation to exert its antiplatelet effects. It irreversibly inhibits the P2Y12 receptor, leading to reduced platelet aggrega- tion. Clopidogrel has been extensively used in the management of ACS and in patients undergoing percutaneous coronary interventions (PCI) [12]. However, its efficacy can be variable due to genetic polymorphisms in the cytochrome P450 enzymes responsible for its activation, resulting in different levels of platelet inhibition among patients [13]. Pra- sugrel, another irreversible P2Y12 inhibitor, is more potent and has a faster onset of action compared to clopidogrel. Like clopidogrel, prasugrel requires metabolic activation, but it is less affected by genetic variability, providing more consistent antiplatelet effects [14,15]. Prasugrel has shown superior efficacy in reducing thrombotic events in patients with ACS undergoing PCI but is associated with a higher risk of major bleeding compared to clopi- dogrel [15]. Ticagrelor is a reversible, direct-acting P2Y12 inhibitor that does not require metabolic activation. It provides more consistent and potent platelet inhibition compared to clopidogrel and prasugrel. Ticagrelor has a rapid onset and offset of action, which can be advantageous in clinical situations where quick reversal of antiplatelet effects may be needed [16,17]. Clinical trials have demonstrated that ticagrelor reduces cardiovascular events more effectively than clopidogrel in ACS patients [18]. However, this increased
+
+=== PAGE 3 ===
+Biomedicines 2024, 12, 1670 3 of 20
+
+efficacy comes with a higher risk of bleeding, and ticagrelor can cause dyspnoea in some patients [18].
+
+GPIIb/IIIa inhibitors constitute another category of antiplatelet agents. They target the GP IIb/IIIa receptor on platelets, preventing the binding of fibrinogen and vWF, which are essential for platelet aggregation [19]. Abciximab is a monoclonal antibody that irreversibly binds to the GPIIb/IIIa receptor. It has a rapid onset of action and is primarily used during PCI to prevent ischemic complications [20]. Despite its efficacy, abciximab is associated with a high risk of bleeding and thrombocytopenia, which limits its use to high-risk PCI settings where potent platelet inhibition is required [21]. Eptifibatide and tirofiban are small-molecule inhibitors that reversibly bind to the GPIIb/IIIa receptor. These agents have a shorter duration of action compared to abciximab, making them easier to manage in terms of bleeding risk. Both eptifibatide and tirofiban have been shown to reduce ischemic events in patients with ACS and those undergoing PCI. However, the risk of bleeding, though lower than with abciximab, remains a significant concern [22,23].
+
+Recent advancements in the development of novel antiplatelet agents offer promising therapeutic potential for managing ACS (Table 1). Protease-activated receptor (PAR)-1 antagonists target the PAR-1 receptor, which is activated by thrombin, a potent activator of platelets [24]. Vorapaxar is an oral PAR-1 antagonist that inhibits thrombin-induced platelet activation. It has been shown to reduce thrombotic events in patients with a history of myocardial infarction (MI) [25]. However, vorapaxar’s use is limited by an increased risk of bleeding, particularly intracranial haemorrhage, which has led to cautious adoption in clinical practice [25]. Atopaxar is another PAR-1 antagonist that has been investigated in clinical trials. While it has demonstrated efficacy in reducing platelet activation, concerns about bleeding risks, similar to those observed with vorapaxar, have hindered its widespread adoption [26]. The development of safer PAR antagonists with a better balance between efficacy and bleeding risk remains an area of active research [27].
+
+Cangrelol functions as a P2Y12 receptor antagonist with a rapid onset and offset of action. Its effectiveness in inhibiting platelet aggregation has been validated in preclinical studies, and it has successfully completed Phase III clinical trials, gaining FDA approval for clinical application in ACS management [28,29]. Elinogrel, a reversible P2Y12 receptor antagonist, exhibits effective platelet inhibition with reversible effects, demonstrating safety in animal models. It has completed Phase II clinical trials, but further studies are needed to confirm its long-term efficacy and safety [30]. P2Y12-18B, another P2Y12 receptor inhibitor, offers extended duration of action, showing enhanced inhibition of platelet aggregation and a longer half-life compared to clopidogrel. Currently, it has completed Phase I trials and is undergoing Phase II trials. Similarly, Selatogrel, formerly known as ACT-246475, an orally active P2Y12 receptor antagonist, has shown potent platelet inhibition and a favorable pharmacokinetic profile in preclinical models, with ongoing Phase II trials [31]. Selatogrel has the potential for subcutaneous administration and is currently in Phase III trials [32]. BMS-986141, a thromboxane receptor antagonist, reduced thrombus formation and decreased bleeding risk in animal models and has progressed to Phase II trials following successful Phase I trials [33]. RUC-4, a glycoprotein IIb/IIIa receptor antagonist, offers quick inhibition of platelet aggregation, making it potentially useful for emergency settings. It has completed Phase I trials and is planning for Phase II trials [34]. These novel agents, each with unique mechanisms of action, represent significant strides in the development of targeted antiplatelet therapies. Their ongoing clinical trials will determine their efficacy and safety, potentially leading to improved management strategies for ACS and enhanced patient outcomes.
+
+In addition to their antiplatelet effects, aspirin and P2Y12 receptor inhibitors are in- creasingly recognized for their beneficial anti-inflammatory properties in the context of ACS [35]. Several clinical trials have demonstrated the anti-inflammatory effects of an- tiplatelet agents in the management of ACS. The CREDO (Clopidogrel for the Reduction of Events During Observation) trial investigated the long-term administration of clopidogrel in 2116 patients undergoing PCI. The results indicated that clopidogrel significantly re-
+
+=== PAGE 4 ===
+Biomedicines 2024, 12, 1670 4 of 20
+
+duced cardiovascular events with a hazard ratio (HR) of 0.78 (95% confidence interval [CI]: 0.67–0.91; p = 0.0015) and lowered inflammatory markers such as C-reactive protein (CRP), highlighting its anti-inflammatory properties in addition to its antiplatelet activity [36]. The CHARISMA (Clopidogrel for High Atherothrombotic Risk and Ischemic Stabilization, Management, and Avoidance) trial compared the combination of clopidogrel and aspirin to aspirin alone in 15,603 patients at high risk for atherothrombotic events. This study found that the combination therapy not only reduced the incidence of MI, stroke, and cardiovascular death (HR: 0.88, 95% CI: 0.77–0.998; p = 0.046) but also decreased inflam- matory markers, further supporting the anti-inflammatory benefits of clopidogrel [37]. Likewise, findings from the CURE (Clopidogrel in Unstable Angina to Prevent Recurrent Events) inflammatory marker sub-study also showed that measurement of baseline CRP provides supplementary prognostic benefit to standard risk evaluation. Of note, clopi- dogrel treatment was related to a superior risk reduction than placebo, irrespective of baseline CRP level [38]. Finally, the REDUCE-MVI (Evaluation of Microvascular Injury in Revascularized Patients with ST-Segment–Elevation Myocardial Infarction Treated with Ticagrelor Versus Prasugrel) trial investigated the effect of reduced myocardial infarct size by minimizing microvascular obstruction during percutaneous coronary intervention. The findings demonstrated that intensive antiplatelet therapy significantly reduced infarct size by 15% (p < 0.01) and improved microvascular function, suggesting an enhanced anti-inflammatory effect [39]. These trials collectively underscore the significant role of antiplatelet agents in reducing inflammation and improving clinical outcomes in ACS.
+
+Elevated levels of pro-inflammatory CD14highCD16+ monocytes are associated with ACS, and numerous studies have linked increased CD16+ monocyte levels to coronary disease [40]. CD16+ monocyte counts are higher in patients with UA compared to those with stable coronary artery disease. Among UA patients, those at intermediate to high risk of MI had significantly higher CD14highCD16+ monocyte counts [41]. Tapp et al. found a correlation between CD14highCD16+ counts and both peak troponin-T levels and left ven- tricular ejection fraction post-STEMI. A study involving 951 patients undergoing elective coronary angiography indicated that higher CD14highCD16+ counts predict cardiovascular events such as MI, ischemic stroke, and cardiovascular death [42]. Finally, aspirin and clopi- dogrel have been shown to exert immunomodulatory effects, counteracting the increase in CD14highCD16+ monocytes under pro-inflammatory conditions. This suggests that these drugs may help reduce monocytic biomarkers of inflammation in cardiovascular disease patients, potentially improving outcomes in ACS [43].
+
+Table 1. A concise overview of the novel antiplatelet agents highlighting their mechanisms, preclinical efficacy, and status in clinical trials.
+
+Agent Name Mechanism of Action Preclinical Efficacy Clinical Trials Phase
+
+Vorapaxar PAR-1 antagonist Reduced platelet aggregation and thrombus formation in animal models
+
+Phase III completed [25];
+
+approved by FDA
+
+Cangrelor P2Y12 receptor antagonist Rapid onset and offset of action, effective
+
+Phase III completed [28];
+
+inhibition of platelet aggregation
+
+approved by FDA
+
+Effective platelet inhibition, reversible
+
+Elinogrel Reversible P2Y12 receptor
+
+antagonist
+
+Phase II completed [30];
+
+effects, and safety in animal models
+
+further studies needed
+
+Rapid and potent platelet inhibition, potential for subcutaneous administration
+
+Selatogrel (ACT-246475) Selective P2Y12 receptor
+
+antagonist
+
+Phase II completed [31];
+
+Phase III ongoing
+
+Phase I completed [33];
+
+Reduced thrombus formation, decreased
+
+BMS-986141 Thromboxane receptor
+
+bleeding risk in animal models
+
+antagonist
+
+Phase II ongoing
+
+Quick inhibition of platelet aggregation,
+
+RUC-4 Glycoprotein IIb/IIIa
+
+receptor antagonist
+
+Phase I completed [34],
+
+potential for emergency use
+
+Phase II ongoing
+
+FDA: Food and Drug Administration; PAR-1: Protease-Activated Receptor-1; P2Y12: A subtype of ADP (adenosine diphosphate) receptor found on platelets.
+
+=== PAGE 5 ===
+Biomedicines 2024, 12, 1670 5 of 20
+
+3. Anti-Inflammatory Drugs
+
+The emerging role of inflammation in the pathogenesis of ACS has collected increasing attention in recent years, highlighting the complex interplay between inflammatory pro- cesses and atherosclerosis. Inflammatory cytokines, such as interleukin-1 (IL-1), interleukin- 6 (IL-6), and tumor necrosis factor-alpha (TNF-α), play a pivotal role in orchestrating the inflammatory response in ACS. These cytokines are produced by various cells within the arterial wall, including endothelial cells, macrophages, and smooth muscle cells, in response to vascular injury and atherosclerotic plaque destabilization [44]. Elevated levels of inflammatory cytokines have been observed in ACS patients and are associated with adverse outcomes, including recurrent cardiovascular events and mortality [45].
+
+Leukocytes, including neutrophils, monocytes, and lymphocytes, are key mediators of the inflammatory response in ACS. Upon activation, leukocytes adhere to the endothe- lium, migrate into the subendothelial space, and release pro-inflammatory cytokines and proteolytic enzymes, promoting plaque destabilization and thrombosis [46]. Neutrophils contribute to endothelial dysfunction and oxidative stress, while monocytes differentiate into macrophages and engulf oxidized low-density lipoprotein (LDL) cholesterol, leading to the formation of lipid-laden foam cells within atherosclerotic plaques [47].
+
+Endothelial dysfunction, characterized by impaired endothelium-dependent vasodi- lation and increased endothelial permeability, is a hallmark of ACS pathophysiology. Inflammatory mediators, such as cytokines and reactive oxygen species (ROS), disrupt en- dothelial homeostasis and promote endothelial activation and dysfunction [48]. Endothelial dysfunction contributes to vasoconstriction, platelet activation, and leukocyte recruitment, exacerbating plaque instability and thrombosis [49].
+
+This complex inflammatory cascade plays a critical role in all stages of ACS devel- opment, from the initiation and progression of atherosclerosis to plaque rupture and thrombosis. Chronic inflammation promotes the formation of vulnerable plaques character- ized by thin fibrous caps, lipid-rich cores, and inflammatory cell infiltration, rendering them susceptible to rupture. Plaque rupture exposes thrombogenic material to the bloodstream, triggering platelet activation and thrombus formation, culminating in acute myocardial ischemia and ACS presentation [50].
+
+Targeting inflammation represents a promising therapeutic strategy for ACS man- agement [51]. Anti-inflammatory agents, such as IL-1β inhibitors and colchicine, have shown significant potential in reducing inflammatory markers and cardiovascular events in ACS patients. Canakinumab, an IL-1β inhibitor, has been extensively studied for its role in mitigating inflammation in cardiovascular diseases [52]. The canakinumab anti- inflammatory thrombosis outcome study (CANTOS) showed that by blocking IL-1β, a key pro-inflammatory cytokine, canakinumab effectively reduces systemic inflammation, thereby lowering the risk of recurrent cardiovascular events. Canakinumab can lead to substantial reductions in high-sensitivity CRP (hs-CRP), a marker of inflammation, and subsequently decrease the incidence of major adverse cardiovascular events (MACE) in patients with a history of MI [53]. While the trial demonstrated that canakinumab signifi- cantly reduced the risk of MACE, it also highlighted several side effects. Patients frequently reported infections, including upper respiratory tract infections and more severe infections like pneumonia, bronchitis, and cellulitis. Injection site reactions such as redness, swelling, pain, and itching were common. Gastrointestinal issues like nausea and diarrhea, along with musculoskeletal pain, were also noted. Thus, while canakinumab provides cardio- vascular benefits, these must be carefully weighed against the potential risks of serious infections and other side effects [54]. Similarly, colchicine, traditionally used for gout, has emerged as an effective anti-inflammatory agent in the context of cardiovascular disease. It inhibits microtubule formation, which in turn suppresses inflammatory cell activity and cytokine production, contributing to reduced cardiovascular events and improved outcomes in ACS patients [55–57]. The LoDoCo2 (Low-Dose Colchicine 2) trial and the COLCOT (Colchicine Cardiovascular Outcomes Trial) are significant studies exploring the cardiovascular benefits of colchicine. LoDoCo2 investigated whether low-dose colchicine
+
+=== PAGE 6 ===
+Biomedicines 2024, 12, 1670 6 of 20
+
+could reduce cardiovascular events in patients with chronic coronary disease, demonstrat- ing promising results by showing a significant reduction in cardiovascular events compared to placebo [57]. Meanwhile, COLCOT focused on patients who recently experienced a heart attack and found that colchicine treatment led to a lower risk of cardiovascular events, underscoring its potential in secondary prevention strategies [58]. The most commonly reported side effects in both trials were gastrointestinal disturbances, including diarrhea, nausea, vomiting, and abdominal pain [59]. Both trials highlight colchicine’s role beyond its traditional use, suggesting it may play a pivotal role in managing cardiovascular health by mitigating inflammation and reducing adverse events in at-risk patient populations.
+
+Statins, widely known for their lipid-lowering capabilities, have also been recognized for their pleiotropic effects, including notable anti-inflammatory properties [60]. These effects are particularly beneficial in the prevention and treatment of ACS. Statins inhibit the enzyme HMG-CoA reductase, leading to decreased cholesterol synthesis and upregulation of LDL receptors [61]. Beyond their lipid-lowering effects, statins modulate inflammatory pathways by reducing the levels of pro-inflammatory cytokines, inhibiting the expression of adhesion molecules on endothelial cells, and enhancing the stability of atherosclerotic plaques. This anti-inflammatory action contributes to a reduction in hs-CRP levels, mirror- ing the benefits observed with direct anti-inflammatory agents [62]. Furthermore, statins have been shown to improve endothelial function, decrease oxidative stress, and reduce thrombogenicity, all of which are critical in mitigating the progression of atherosclerosis and preventing acute coronary events. The dual action of statins, encompassing both lipid- lowering and anti-inflammatory effects, underscores their importance in comprehensive ACS management [63].
+
+Several trials have demonstrated the anti-inflammatory effects of statins in addition to their lipid-lowering properties, particularly in the context of atherogenesis (Table 2). The JUPITER (Justification for the Use of Statins in Primary Prevention: An Intervention Trial Evaluating Rosuvastatin) trial showed that rosuvastatin significantly reduced the risk of cardiovascular events in patients with elevated CRP with a HR of 0.56 and a 95% CI of 0.46–0.69 [64]. The PROVE-IT TIMI 22 (Pravastatin or Atorvastatin Evaluation and Infection Therapy—Thrombolysis in Myocardial Infarction 22) trial compared the effects of intensive atorvastatin therapy with standard pravastatin therapy in patients with acute coronary syndromes. The trial found that intensive statin therapy with atorvastatin led to a greater reduction in cardiovascular events compared to pravastatin, with an HR for death or major cardiovascular events of 0.84 and a 95% CI of 0.70–1.00. This supported the hypothesis that intensive statin therapy provided additional benefits in reducing car- diovascular events, suggesting an anti-inflammatory role for statins [65]. The REVERSAL (Reversal of Atherosclerosis with Aggressive Lipid Lowering trial) assessed the effect of intensive lipid-lowering therapy with atorvastatin compared to moderate therapy with pravastatin on atherosclerosis progression. The results demonstrated that intensive ator- vastatin therapy significantly slowed the progression of atherosclerosis, showing a 0.4% reduction in atherosclerosis progression compared to a 2.7% progression in the pravastatin group, with a p-value of less than 0.001. This indicated that atorvastatin’s ability to slow atherosclerosis progression further supports its anti-inflammatory properties [66]. The PRINCE (Pravastatin Inflammation/CRP Evaluation) trial was designed to evaluate the effect of pravastatin on CRP levels, an inflammatory marker, in patients with coronary artery disease. The trial found that pravastatin significantly reduced CRP levels, demon- strating its anti-inflammatory effects. This reduction in CRP levels was associated with improved clinical outcomes, supporting the role of statins in reducing inflammation in atherosclerosis [67,68]. In summary, these trials collectively highlight the anti-inflammatory effects of statins in addition to their lipid-lowering properties.
+
+=== PAGE 7 ===
+Biomedicines 2024, 12, 1670 7 of 20
+
+Table 2. Summary of major trials evaluating statins as anti-inflammatory agents in atherogenesis.
+
+Name of the Study Year Studied Statin Number of Participants
+
+JUPITER (Justification for the Use of Statins in
+
+Disease of the
+
+Participants Results
+
+HR for major cardiovascular events:
+
+2008 Rosuvastatin 17,802 Elevated CRP,
+
+Prevention: an Intervention Trial
+
+Evaluating Rosuvastatin) [64]
+
+PROVE-IT TIMI 22
+
+(Pravastatin or Atorvastatin Evaluation
+
+0.56 (95% CI: 0.46–0.69); significant reduction in events
+
+normal LDL
+
+HR for death or major cardiovascular events:
+
+2004 Atorvastatin 4162 Acute coronary
+
+and Infection Therapy—Thrombolysis
+
+in Myocardial Infarction 22) [65]
+
+REVERSAL (Reversal of
+
+0.84 (95% CI: 0.70–1.00); greater reduction in events with intensive therapy
+
+syndromes
+
+0.4% reduction in atherosclerosis progression vs. 2.7%
+
+2004 Atorvastatin 502 Coronary artery
+
+Atherosclerosis with
+
+Aggressive Lipid
+
+Lowering) [66]
+
+PRINCE (Pravastatin
+
+disease
+
+progression with pravastatin; p < 0.001
+
+Significant reduction
+
+2001 Pravastatin 1702 Coronary artery
+
+Inflammation/CRP
+
+Evaluation) [67]
+
+in CRP levels; improved clinical
+
+disease
+
+outcomes
+
+CI: Confidence interval; CRP: C-reactive protein; HR: Hazard ratio; LDL: Low-density lipoprotein; TIMI: Throm- bolysis in Myocardial Infarction.
+
+4. Agents Targeting Plaque Stabilization
+
+ACS is primarily triggered by the rupture or erosion of vulnerable atherosclerotic plaques, leading to thrombus formation and subsequent myocardial ischemia [69]. Plaque stabilization is critical in preventing these events. Vulnerable plaques, characterized by a large lipid core, thin fibrous cap, and high inflammatory cell content, are prone to rup- ture [70]. The rupture of these plaques exposes the thrombogenic core to the bloodstream, promoting the formation of a thrombus that can occlude the coronary artery. Stabilizing these plaques by reducing their lipid content, strengthening the fibrous cap, and decreasing inflammation can significantly reduce the risk of rupture and thrombosis, thereby pre- venting ACS and improving cardiovascular outcomes [71]. Recent research has focused on several novel therapeutic targets (Table 3) aimed at promoting plaque stabilization, particularly by influencing lipid metabolism, extracellular matrix (ECM) remodelling, and vascular smooth muscle cell (VSMC) function [72].
+
+Proprotein convertase cubtilisin/cexin type 9 (PCSK9) inhibitors are novel agents and can lower LDL cholesterol levels by enhancing the clearance of LDL particles from the bloodstream [73]. Clinical trials have shown that PCSK9 inhibitors not only reduce LDL levels but also lower the incidence of cardiovascular events, suggesting a role in plaque stabilization. The FOURIER (Further Cardiovascular Outcomes Research with PCSK9 Inhibition in Subjects with Elevated Risk) trial was a large, randomized, double- blind, placebo-controlled trial that evaluated the efficacy and safety of the PCSK9 inhibitor evolocumab in patients with clinically evident atherosclerotic cardiovascular disease who were on optimal statin therapy [74]. Evolocumab significantly reduced LDL cholesterol levels by about 59% from a median baseline of 92 mg/dL to 30 mg/dL. The most common side effects included nasopharyngitis, upper respiratory tract infections, influenza, back pain, and injection site reactions [75]. Importantly, the trial also demonstrated a significant reduction in the risk of major cardiovascular events. Patients treated with evolocumab experienced a 15% reduction in the composite primary endpoint of cardiovascular death,
+
+=== PAGE 8 ===
+Biomedicines 2024, 12, 1670 8 of 20
+
+MI, stroke, hospitalization for unstable angina, or coronary revascularization compared to those receiving placebo [76].
+
+The ODYSSEY OUTCOMES (Evaluation of Cardiovascular Outcomes After an Acute Coronary Syndrome During Treatment with Alirocumab) trial was another large, ran- domized, double-blind, placebo-controlled trial that investigated the effects of the PCSK9 inhibitor alirocumab in patients who had experienced an ACS within the previous 1 to 12 months and were on high-intensity or maximum-tolerated statin therapy [77]. Alirocumab significantly reduced LDL cholesterol levels by an average of 54.7% compared to placebo. The most common adverse effects were injection site reactions, myalgia or muscle related, upper respiratory tract infection, and nasopharyngitis [78]. The trial demonstrated a sig- nificant reduction in the composite primary endpoint of MACE, which included coronary heart disease death, nonfatal MI, fatal and nonfatal ischemic stroke, or unstable angina requiring hospitalization. Patients treated with alirocumab showed a 15% reduction in the risk of MACE compared to those on placebo. Furthermore, there was a notable 15% reduction in all-cause mortality in the alirocumab group [79].
+
+Inclisiran is a small interfering RNA (siRNA) therapy that targets the hepatic synthesis of PCSK9 [80]. This new approach differs from monoclonal antibodies like Evolocumab and Alirocumab, providing an innovative option for lipid management. By silencing the PCSK9 gene, inclisiran reduces the production of PCSK9 protein, leading to increased recycling of LDL receptors on hepatocytes. This results in enhanced clearance of LDL from the bloodstream, thereby significantly lowering LDL levels. The pivotal Phase III clinical trials ORION-9, ORION-10, and ORION-11 were critical in demonstrating the efficacy and safety of inclisiran [81,82]. Olemia andes included patients with atherosclerotic cardiovascular disease (ASCVD) or ASCVD risk equivalents, such as familial hypercholesterolemia, and showed that inclisiran administered biannually significantly reduced LDL-C levels by approximately 50% compared to placebo. The studies also reported a favorable safety profile and high patient adherence due to the infrequent dosing schedule. Inclisiran is generally well-tolerated, but some patients may experience side effects like injection site reactions, nasopharyngitis, headache, back pain, and diarrhea [83].
+
+Apolipoprotein A-I (ApoA-I), the main protein component of high-density lipoprotein (HDL), plays a crucial role in promoting cholesterol efflux and reverse cholesterol transport, which are vital processes in maintaining cardiovascular health [84]. ApoA-I Milano is a variant of this protein that has been shown to enhance these processes, leading to reduced plaque size and improved plaque stability in preclinical animal models [85]. Clinical trials have demonstrated its potential benefits, with Phase II studies showing promising results. The side effects of the drug are rare and include headache, renal impairment, hepatic impairment, and nausea, vomiting, and abdominal pain [86]. The agent’s ability to mimic HDL’s protective functions makes it a significant candidate in the ongoing search for effective plaque-stabilizing therapies [87].
+
+Torcetrapib is a cholesteryl ester transfer protein (CETP) inhibitor developed with the goal of raising HDL cholesterol levels and reducing LDL cholesterol levels. It was hoped that by increasing HDL, and decreasing LDL, it could significantly reduce the risk of cardiovascular events [88]. Initial preclinical studies demonstrated that Torcetrapib significantly increased HDL levels and reduced atherosclerotic lesion size in animal models, suggesting potential benefits in reducing cardiovascular risk. However, despite promising preclinical data, the clinical outcomes were not favourable [89]. The ILLUMINATE trial, a large Phase III study involving Torcetrapib, was terminated prematurely due to safety concerns. While Torcetrapib effectively raised HDL levels and lowered LDL levels, it was associated with a significant increase in all-cause mortality and cardiovascular events [90]. One of the main reasons for the failure of Torcetrapib was its off-target effects, particularly an increase in blood pressure. The hypertensive side-effect did not appear to be mechanism related, but this hypertensive effect counteracted the potential cardiovascular benefits of raising HDL levels. Additionally, Torcetrapib was linked to an increase in aldosterone levels, contributing to its adverse cardiovascular effects [91].
+
+=== PAGE 9 ===
+Biomedicines 2024, 12, 1670 9 of 20
+
+Matrix metalloproteinases (MMPs) are a family of enzymes that play a crucial role in the degradation of extracellular matrix (ECM) components, including collagen and elastin. In the context of atherosclerosis, MMPs contribute to the weakening of the fibrous cap overlying atherosclerotic plaques, thereby promoting plaque instability and increasing the risk of rupture, which can lead to ACS such as MI [92]. Given their critical role in plaque destabilization, MMPs have emerged as a promising therapeutic target for enhancing plaque stability and reducing the incidence of cardiovascular events [93]. Inhibiting MMP activity could potentially strengthen the fibrous cap, preventing plaque rupture and its catastrophic cardiovascular consequences [94].
+
+Several clinical trials and preclinical studies have explored the potential of MMP inhibitors in cardiovascular disease. The MIDAS (Metalloproteinase Inhibition with Suban- timicrobial Doses of Doxycycline to Prevent Acute Coronary Syndromes) trial evaluated the effects of doxycycline, a nonselective MMP inhibitor, in patients with coronary artery disease. The study found that doxycycline reduced the levels of MMP-9, a specific MMP implicated in plaque rupture, and improved markers of vascular inflammation and sta- bility [95]. Conversely, doxycycline treatment in two randomized, double-blind, and placebo-controlled clinical trials in individuals with symptomatic coronary and carotid artery disease failed to have any positive result on plaque phenotype or stronger clinical outcome [96,97]. Further large-scale, long-term trials are necessary to conclusively establish the clinical efficacy and safety of MMP inhibitors in preventing cardiovascular events and improving patient outcomes.
+
+Tissue inhibitors of metalloproteinases (TIMPs) are natural inhibitors of MMPs [98]. By inhibiting MMP activity, TIMPs play a crucial role in maintaining ECM integrity and preventing excessive matrix degradation. In the context of atherosclerosis, TIMPs contribute to the stabilization of the fibrous cap covering atherosclerotic plaques, thereby reducing the risk of plaque rupture and subsequent adverse cardiac events [99]. Improving TIMP activity through therapeutic strategies could therefore offer a promising approach to improving plaque stability and reducing the incidence of cardiovascular events. Several preclinical and clinical studies have investigated the potential of TIMPs in cardiovascular disease. Lahdentausta et al. investigate the balance between MMP-9 and endogenous inhibitor, tissue inhibitors of matrix metalloproteinase 1 (TIMP-1), in ACS patients. They found that MMP-9 and the MMP-9/TIMP-1 molar ratio may be valuable in ACS diagnosis and prognosis. High serum MMP-9 activation potential is associated with poor cardiovascular outcome [100]. Johson et al. demonstrated that overexpression of TIMP-1 in atherosclerotic mice led to reduced MMP activity, decreased plaque vulnerability, and increased fibrous cap thickness, highlighting the role of TIMPs in plaque stabilization [101]. These findings underscore the potential of MMPs and TIMPs enhancement as a therapeutic strategy for stabilizing atherosclerotic plaques and preventing ACS events. Further research and clinical trials are needed to fully elucidate the therapeutic potential of TIMPs in cardiovascular disease and to develop targeted treatments that leverage their protective effects.
+
+The MCP-1 inhibitor targets the monocyte chemoattractant protein-1 (MCP-1), a key chemokine involved in the recruitment of monocytes to sites of inflammation, such as atherosclerotic plaques [102]. By inhibiting MCP-1, this agent reduces monocyte infiltration into plaques, thereby decreasing inflammation and stabilizing the plaques [103]. Preclinical models have shown that MCP-1 inhibitors can effectively reduce macrophage content in plaques and enhance plaque stability. Ongoing Phase II clinical trials are evaluating the efficacy and safety of MCP-1 inhibitors in patients with atherosclerotic cardiovascular disease [104].
+
+D-4F is an apolipoprotein A-I (ApoA-I) mimetic peptide designed to enhance choles- terol efflux and reverse cholesterol transport, processes critical for maintaining cardiovas- cular health [105]. By mimicking ApoA-I, D-4F promotes the removal of cholesterol from atherosclerotic plaques and reduces oxidative stress and inflammation. Preclinical studies have demonstrated that D-4F can significantly reduce atherosclerosis and stabilize plaques
+
+=== PAGE 10 ===
+Biomedicines 2024, 12, 1670 10 of 20
+
+in animal models [106,107]. Clinical trials have progressed through Phase I/II, showing promising results in reducing atherosclerotic burden and improving lipid profiles [108].
+
+AZD5718 is an inhibitor of 5-lipoxygenase activating protein (FLAP), which plays a key role in the biosynthesis of leukotrienes, inflammatory mediators involved in the pathogenesis of atherosclerosis [109]. By inhibiting FLAP, AZD5718 reduces leukotriene production, thereby decreasing inflammation and stabilizing atherosclerotic plaques. Pre- clinical studies have shown that AZD5718 effectively reduces plaque inflammation and size [110]. No serious or adverse effects have been monitored so far. Phase II clinical trials are ongoing to evaluate the drug’s efficacy and safety in patients with cardiovascular disease [111].
+
+Darapladib is an inhibitor of lipoprotein-associated phospholipase A2 (Lp-PLA2), an enzyme implicated in the inflammatory processes of atherosclerosis [112]. By inhibiting Lp-PLA2, Darapladib reduces inflammation and necrosis within atherosclerotic plaques. Darapaglid adverse effects include asthma, anaphylaxis, diarrhea, and unpleasant odor of skin, urine, or feces [113]. Preclinical studies showed promising results with decreased plaque necrosis and inflammation [114]. However, Phase III clinical trials did not demon- strate a significant reduction in MACEs, leading to the conclusion that while Darapladib can reduce plaque inflammation, it does not significantly impact overall cardiovascular outcomes [115,116].
+
+Finally, we should mention the angiotensin-converting enzyme (ACE) inhibitors and the angiotensin II receptor blockers (ARBs), as these agents, together with their anti- hypertensive action, play a crucial role in stabilizing atherosclerotic plaques by modulating the renin-angiotensin-aldosterone system (RAAS) [117]. These agents effectively reduce VSMC proliferation and migration, key processes in plaque development and instabil- ity. Additionally, they decrease inflammation within the arterial wall, contributing to a more stable plaque phenotype. Several studies have shown that these agents effectively decrease VSMC activity, contributing to a more stable plaque phenotype. The HOPE (Heart Outcomes Prevention Evaluation) trial demonstrated that the ACE inhibitor ramipril sig- nificantly reduced the incidence of MI, stroke, and cardiovascular death in patients at high risk for cardiovascular events [118]. Similarly, the LIFE (Losartan Intervention for Endpoint Reduction in Hypertension) study found that the ARB losartan reduced the risk of stroke compared to atenolol in hypertensive patients with left ventricular hypertrophy [119]. Additionally, ACE inhibitors and ARBs have been shown to reduce markers of inflam- mation, such as CRP and IL-6, further supporting their role in stabilizing atherosclerotic plaques. These findings highlight the multifaceted benefits of RAAS inhibition in managing atherosclerosis and preventing acute coronary syndromes by promoting plaque stability through the modulation of VSMC behaviour and inflammatory processes.
+
+Table 3. Overview of the promising novel agents targeting plaque stabilization, summarizing their mechanisms of action, efficacy in preclinical studies, and the status of their clinical trials.
+
+Agent Name Mechanism of Action Preclinical Efficacy Clinical Trials Phase
+
+ApoA-I Milano HDL Mimetic, promotes
+
+cholesterol efflux
+
+Reduced plaque size and improved plaque stability in
+
+Phase II completed [85]
+
+animal models
+
+Evolocumab PCSK9 Inhibitor, reduces
+
+LDL levels
+
+Alirocumab PCSK9 Inhibitor, reduces
+
+LDL levels
+
+Significant reduction in atherosclerotic plaque burden in
+
+Phase III completed [76];
+
+FDA approved
+
+preclinical studies
+
+Decreased plaque size and improved plaque stability in
+
+Phase III completed [79];
+
+FDA approved
+
+animal models
+
+Inclisiran PCSK9 Inhibitor, reduces
+
+LDL levels
+
+Significantly reduced LDL-C levels by approximately 50%
+
+Phase III completed [81,82];
+
+FDA approved
+
+compared to placebo.
+
+=== PAGE 11 ===
+Biomedicines 2024, 12, 1670 11 of 20
+
+Table 3. Cont.
+
+Agent Name Mechanism of Action Preclinical Efficacy Clinical Trials Phase
+
+Torcetrapib CETP Inhibitor, increases
+
+HDL levels
+
+Doxycycline MMP Inhibitor, reduces matrix
+
+metalloproteinase activity
+
+MCP-1 Inhibitor Chemokine Receptor Antagonist,
+
+reduces monocyte recruitment
+
+D-4F ApoA-I Mimetic Peptide, promotes cholesterol efflux
+
+Decreased vascular inflammation
+
+Discontinued in Phase III due
+
+and reduced plaque progression
+
+to side effects [90]
+
+in animal models
+
+Reduced plaque instability and inflammation in animal models Phase II completed [95]
+
+Reduced macrophage infiltration
+
+and stabilized plaques in
+
+Phase II ongoing [104]
+
+preclinical models
+
+Reduced atherosclerosis and
+
+stabilized plaques in animal
+
+Phase I/II completed [108]
+
+studies
+
+AZD5718 FLAP Inhibitor, reduces
+
+leukotriene production
+
+Darapladib Lp-PLA2 Inhibitor, reduces
+
+inflammation
+
+Reduced plaque inflammation
+
+and size in preclinical studies Phase II ongoing [111]
+
+Decreased plaque necrosis and inflammation in animal models
+
+Phase III completed [115,116],
+
+not approved
+
+CETP: Cholesteryl ester transfer protein; FDA: Food and Drug Administration; FLAP: 5-lipoxygenase activating protein; HDL: High-density lipoprotein; LDL: Low-density lipoprotein; Lp-PLA2: Lipoprotein-associated phos- pholipase A2; MCP-1: Monocyte chemoattractant protein-1; MMP: Matrix metalloproteinase; PCSK9: Proprotein convertase subtilisin/kexin type 9.
+
+5. Integration of Novel Therapeutic Strategies Into Current Clinical Practice
+
+The current guidelines for managing ACS are well established and emphasize prompt reperfusion therapy, DAPT, statin therapy, and secondary prevention measures. These guidelines, such as those outlined by the European Society of Cardiology (ESC) [120] and the American College of Cardiology (ACC) [121], focus on rapid diagnosis and immediate management strategies followed by long-term management with antiplatelet agents, beta- blockers, ACE inhibitors, and lifestyle modifications. The recent advancements in ACS therapeutics, as discussed earlier, suggest novel approaches that aim to target different pathways involved in the pathophysiology of ACS. Integrating these emerging therapies into clinical practice and clinical guidelines presents both opportunities and challenges. For example, the inclusion of anti-inflammatory agents like canakinumab and colchicine, which have demonstrated efficacy in reducing inflammatory markers and cardiovascular events, could complement existing treatments and provide additional benefits in managing residual inflammatory risk in ACS patients. Similarly, PCSK9 inhibitors offer a novel mechanism of action by enhancing LDL clearance, which could be particularly beneficial for patients with hypercholesterolemia and those who are statin-intolerant.
+
+The current European guidelines reinforce the use of PCSK9 inhibitors during ACS hospitalization in patients who were not at their LDL-C goal despite being on statin and ezetimibe treatment before admission (Class 1, Level A) [120]. The guidelines also support the use of low-dose colchicine in patients with acute coronary syndromes and insufficiently controlled cardiovascular risk factors (Class IIb, Level A) [120]. However, more evidence is needed for other promising therapeutic targets to integrate into the guidelines. Overall, while the current guidelines provide a robust framework for ACS management, incorporating emerging therapeutic strategies could further enhance patient outcomes. Future research and clinical trials will be crucial in validating the efficacy and safety of these novel agents, facilitating their integration into routine clinical practice, and ultimately advancing the standard of care for ACS patients.
+
+6. Challenges and Unmet Needs
+
+One of the primary challenges in translating preclinical findings into clinical practice for emerging therapeutic targets in ACS is the potential for off-target effects [122]. Many novel therapeutic agents target specific molecular pathways or cellular processes implicated
+
+=== PAGE 12 ===
+Biomedicines 2024, 12, 1670 12 of 20
+
+in ACS pathophysiology. However, these interventions may also interact with unintended targets, leading to off-target effects that can manifest as adverse reactions or unexpected outcomes in clinical trials. Identifying and mitigating off-target effects through rigorous preclinical testing, including in vitro studies and animal models, is essential to minimize the risk of adverse events and optimize the safety profile of novel therapies before advancing to clinical trials [123].
+
+Patient heterogeneity presents another significant challenge in translating preclinical findings into clinical practice for ACS [124,125]. Preclinical studies often involve homo- geneous animal models or cell cultures with controlled experimental conditions, whereas clinical trial populations are inherently heterogeneous, reflecting the diversity of patients encountered in real-world clinical practice [126]. Factors such as age, sex, comorbidi- ties, genetic background, and concomitant medications can influence treatment responses and complicate the interpretation of clinical trial results. Addressing patient heterogene- ity through appropriate patient selection criteria, subgroup analyses, and personalized medicine approaches is crucial to ensure the generalizability and applicability of trial findings to diverse patient populations with ACS [127].
+
+Designing clinical trials that effectively evaluate the safety and efficacy of emerging therapeutic targets for ACS presents several challenges [128]. Issues such as selection bias, randomization procedures, blinding techniques, and outcome assessment methods must be carefully considered to minimize bias and ensure the validity and reliability of trial results. Promising future research direction might offer the development of heterogeneous treat- ment effects (HTE) estimation methods that influence the similar mechanism of treatment and placebo, together with an effort to complement the incomplete healthcare data incorpo- rating temporal relationships of the variables when estimating HTE [129]. Evaluating HTE with machine learning methods presents internal challenges since most machine learning algorithms are optimized for prediction rather than for estimating causal effects [130]. Finally, determining appropriate endpoints that accurately reflect clinically meaningful outcomes, such as cardiovascular events, mortality, and quality of life, is essential for evaluating the therapeutic benefit of novel interventions in clinical practice. Following the model of biological mechanism-driven therapy, the new biomarker-guided clinical trial designs including basket, umbrella, and platform trials have successfully transformed these possibilities into clinical benefits for patients [131]. Collaborating with multidisciplinary teams, including clinicians, statisticians, trial-related researchers and regulatory experts, is critical to designing robust clinical trials that address the specific challenges associated with translating preclinical findings into clinical practice for ACS [131].
+
+In conclusion, translating promising preclinical findings into clinically effective thera- pies for ACS requires careful consideration of the challenges and limitations inherent in the translational process. By addressing issues such as off-target effects, patient heterogeneity, and trial design considerations, researchers and clinicians can enhance the likelihood of successful translation and ultimately improve patient outcomes in clinical practice.
+
+7. Future Directions
+
+Future research directions in ACS therapeutics hold the potential for further advancing treatment strategies and improving patient outcomes. At first, combination therapies might be beneficial. By combining multiple therapeutic agents in a polypill, targeting different pathways implicated in ACS pathophysiology may yield synergistic effects and enhance treatment efficacy [132,133]. For example, the investigation of optimal combinations of P2Y12 inhibitors, glycoprotein IIb/IIIa inhibitors, and PAR antagonists to maximize platelet inhibition and reduce thrombotic events. Another area for combined therapy would be the study of potential benefits of combining traditional antiplatelet agents with novel anti- inflammatory drugs (e.g., interleukin-1β inhibitors) to mitigate inflammation-mediated plaque instability and thrombosis. However, potential drug interactions, optimizing dos- ing regimens, and assessing safety profiles are critical considerations in designing and implementing combination therapies for ACS [134].
+
+=== PAGE 13 ===
+Biomedicines 2024, 12, 1670 13 of 20
+
+Recognizing, however, the heterogeneity of ACS patients and their varying responses to treatment underscores the importance of personalized medicine tailored to individ- ual patient characteristics and underlying pathophysiology [135]. For example, genetic profiling can identify variants associated with differential responses to antiplatelet ther- apy, allowing for tailored treatment strategies [136]. Biomarker-guided therapy, utilizing markers like high-sensitivity C-reactive protein (hs-CRP) and troponin levels, can guide treatment decisions and risk stratification in ACS patients [137]. However, challenges include the logistical and regulatory barriers, the integration of genetic testing into routine clinical practice, and the establishment of robust algorithms for biomarker-driven decision making [138].
+
+Innovative drug delivery systems offer the potential to enhance drug efficacy, im- prove patient adherence, and minimize off-target effects in ACS therapy. Examples include nanoparticle-based drug delivery, which targets atherosclerotic plaques for site-specific drug release [139], and next-generation drug-eluting stents (DES) with improved biocom- patibility, controlled drug release kinetics, and enhanced anti-restenotic properties for PCI in ACS patients [140,141]. Furthermore, expanding our understanding of the under- lying molecular and cellular mechanisms driving ACS pathophysiology is essential for identifying novel therapeutic targets and optimizing treatment strategies. For instance, investigating the role of non-coding RNAs [142], epigenetic modifications [143], and im- mune cell subsets in ACS pathogenesis and progression is critical [144]. Finally, utilizing advanced imaging modalities (e.g., intravascular ultrasound, optical coherence tomogra- phy) and computational modeling techniques can help interpret plaque characteristics and predict clinical outcomes. In conclusion, future research in ACS therapeutics should focus on exploring combination therapies, personalized medicine approaches, and novel drug delivery systems to address the multifactorial nature of ACS and improve patient outcomes (Figure 1).
+
+Figure 1. Future directions of combined therapies in acute coronary syndrome management. ACS: Acute coronary syndrome; DES: Drug Eluting stent; RNAs: Ribonucleic Acids; IVUS: In- travascular ultrasound; OCT: Optical coherence tomography; NIRS: Near-infrared spectroscopy.
+
+8. Conclusions
+
+The integration of anti-inflammatory strategies, including the use of IL-1β inhibitors, colchicine, statins, PCSK9 inhibitors, and other novel treatments represents a multifaceted approach to ACS management. By addressing lipid abnormalities, plaque stabilization, and the underlying inflammatory processes, these therapies may offer a synergistic benefit, improving patient outcomes. The evidence supporting the use of anti-platelet agents, anti- inflammatory agents, and statins in reducing cardiovascular events highlights the evolving landscape of ACS treatment. Future research is expected to further delineate the mecha- nisms through which these therapies exert their beneficial effects and to identify optimal strategies for their use in clinical practice. As the understanding of inflammation in cardio- vascular disease expands, the incorporation of targeted anti-inflammatory therapies along- side traditional treatments holds promise for more effective and personalized management of ACS, ultimately reducing the burden of this prevalent and life-threatening condition.
+
+=== PAGE 14 ===
+Biomedicines 2024, 12, 1670 14 of 20
+
+Author Contributions: A.M., S.T. and G.K. (George Kassimis) were involved in the conceptualization, writing, and editing. M.M., S.S., G.K. (Georgia Karmioti), M.K., M.D., N.P.E.K., E.K., A.N., N.F. and A.Z. were involved in the editing and reviewing. Supervision was conducted by A.M., S.T. and G.K. (George Kassimis). All authors have read and agreed to the published version of the manuscript.
+
+Funding: This study received no external funding.
+
+Data Availability Statement: Data are contained within the article.
+
+Conflicts of Interest: The authors declare no conflicts of interest.
+
+References
+
+1. Mitsis, A.; Gragnano, F. Myocardial Infarction with and without ST-Segment Elevation: A Contemporary Reappraisal of Similarities and Differences. Curr. Cardiol. Rev. 2021, 17, e230421189013. [CrossRef] 2. Tsao, C.W.; Aday, A.W.; Almarzooq, Z.I.; Anderson, C.A.M.; Arora, P.; Avery, C.L.; Baker-Smith, C.M.; Beaton, A.Z.; Boehme, A.K.; Buxton, A.E.; et al. Heart Disease and Stroke Statistics-2023 Update: A Report From the American Heart Association. Circulation 2023, 147, e93–e621. [CrossRef] 3. Licordari, R.; Costa, F.; Garcia-Ruiz, V.; Mamas, M.A.; Marquis-Gravel, G.; de la Torre Hernandez, J.M.; Gomez Doblas, J.J.; Jimenez-Navarro, M.; Rodriguez-Capitan, J.; Urbano-Carrillo, C.; et al. The Evolving Field of Acute Coronary Syndrome Management: A Critical Appraisal of the 2023 European Society of Cardiology Guidelines for the Management of Acute Coronary Syndrome. J. Clin. Med. 2024, 13, 1885. [CrossRef] 4. Bentzon, J.F.; Otsuka, F.; Virmani, R.; Falk, E. Mechanisms of Plaque Formation and Rupture. Circ. Res. 2014, 114, 1852–1866. [CrossRef] 5. Meadows, T.A.; Bhatt, D.L. Clinical Aspects of Platelet Inhibitors and Thrombus Formation. Circ. Res. 2007, 100, 1261–1275. [CrossRef] 6. Davì, G.; Patrono, C. Platelet Activation and Atherothrombosis. N. Engl. J. Med. 2007, 357, 2482–2494. [CrossRef] 7. Bazzoni, G.; Dejana, E.; Del Maschio, A. Platelet-Neutrophil Interactions. Possible Relevance in the Pathogenesis of Thrombosis and Inflammation. Haematologica 1991, 76, 491–499. 8. Ghoshal, K.; Bhattacharyya, M. Overview of Platelet Physiology: Its Hemostatic and Nonhemostatic Role in Disease Pathogenesis. Sci. World J. 2014, 2014, 781857. [CrossRef] [PubMed] 9. O’Donoghue, L.; Smolenski, A. Roles of G Proteins and Their GTPase-Activating Proteins in Platelets. Biosci. Rep. 2024, 44, BSR20231420. [CrossRef] 10. Bhatt, D.L.; Hulot, J.-S.; Moliterno, D.J.; Harrington, R.A. Antiplatelet and Anticoagulation Therapy for Acute Coronary Syndromes. Circ. Res. 2014, 114, 1929–1943. [CrossRef] 11. Russo, I.; Brookles, C.G.; Barale, C.; Melchionda, E.; Mousavi, A.H.; Biolè, C.; Chinaglia, A.; Bianco, M. Current Strategies to Guide the Antiplatelet Therapy in Acute Coronary Syndromes. Int. J. Mol. Sci. 2024, 25, 3981. [CrossRef] [PubMed] 12. Savi, P.; Labouret, C.; Delesque, N.; Guette, F.; Lupker, J.; Herbert, J.M. P2y(12), a New Platelet ADP Receptor, Target of Clopidogrel. Biochem. Biophys. Res. Commun. 2001, 283, 379–383. [CrossRef] [PubMed] 13. Mega, J.L.; Close, S.L.; Wiviott, S.D.; Shen, L.; Hockett, R.D.; Brandt, J.T.; Walker, J.R.; Antman, E.M.; Macias, W.; Braunwald, E.; et al. Cytochrome P-450 Polymorphisms and Response to Clopidogrel. N. Engl. J. Med. 2009, 360, 354–362. [CrossRef] [PubMed] 14. Greenhalgh, J.; Bagust, A.; Boland, A.; Saborido, C.M.; Fleeman, N.; McLeod, C.; Dundar, Y.; Dickson, R.; Proudlove, C.; Kolamunnage-Dona, R.; et al. Prasugrel for the Treatment of Acute Coronary Artery Syndromes with Percutaneous Coronary Intervention. Health Technol. Assess. 2010, 14 (Suppl. S1), 31–38. [CrossRef] [PubMed] 15. Wiviott, S.D.; Braunwald, E.; McCabe, C.H.; Montalescot, G.; Ruzyllo, W.; Gottlieb, S.; Neumann, F.-J.; Ardissino, D.; De Servi, S.; Murphy, S.A.; et al. Prasugrel versus Clopidogrel in Patients with Acute Coronary Syndromes. N. Engl. J. Med. 2007, 357, 2001–2015. [CrossRef] 16. Wallentin, L.; Becker, R.C.; Budaj, A.; Cannon, C.P.; Emanuelsson, H.; Held, C.; Horrow, J.; Husted, S.; James, S.; Katus, H.; et al. Ticagrelor versus Clopidogrel in Patients with Acute Coronary Syndromes. N. Engl. J. Med. 2009, 361, 1045–1057. [CrossRef] [PubMed] 17. Amico, F.; Amico, A.; Mazzoni, J.; Moshiyakhov, M.; Tamparo, W. The Evolution of Dual Antiplatelet Therapy in the Setting of Acute Coronary Syndrome: Ticagrelor versus Clopidogrel. Postgrad. Med. 2016, 128, 159–163. [CrossRef] [PubMed] 18. Chenna, V.S.H.; Anam, H.; Hassan, M.; Moeez, A.; Reddy, R.; Chaudhari, S.S.; Sapkota, K.; Usama, M. Ticagrelor Versus Clopidogrel in Patients With Acute Coronary Syndrome and on Dialysis: A Meta-Analysis. Cureus 2023, 15, e40211. [CrossRef] 19. Quinn, M.J.; Plow, E.F.; Topol, E.J. Platelet Glycoprotein IIb/IIIa Inhibitors: Recognition of a Two-Edged Sword? Circulation 2002, 106, 379–385. [CrossRef] 20. Coller, B.S. Blockade of Platelet GPIIb/IIIa Receptors as an Antithrombotic Strategy. Circulation 1995, 92, 2373–2380. [CrossRef] 21. EPIC Investigators. Use of a Monoclonal Antibody Directed against the Platelet Glycoprotein IIb/IIIa Receptor in High-Risk Coronary Angioplasty. N. Engl. J. Med. 1994, 330, 956–961. [CrossRef] 22. Topol, E.J.; Byzova, T.V.; Plow, E.F. Platelet GPIIb-IIIa Blockers. Lancet 1999, 353, 227–231. [CrossRef] [PubMed]
+
+=== PAGE 15 ===
+Biomedicines 2024, 12, 1670 15 of 20
+
+23. Platelet Receptor Inhibition in Ischemic Syndrome Management in Patients Limited by Unstable Signs and Symptoms (PRISM- PLUS) Study Investigators. Inhibition of the Platelet Glycoprotein IIb/IIIa Receptor with Tirofiban in Unstable Angina and Non-Q-Wave Myocardial Infarction. N. Engl. J. Med. 1998, 338, 1488–1497. [CrossRef] 24. Gao, L.; Zhao, F.-L.; Li, S.-C. Efficacy and Safety of Thrombin-Receptor Antagonist (Atopaxar and Vorapaxar) in Patients with Acute Coronary Syndrome or Coronary Artery Disease-A Meta-Analysis of Randomized Controlled Trials. Value Health Reg. Issues 2015, 6, 22–32. [CrossRef] [PubMed] 25. Lam, S.; Tran, T. Vorapaxar: A Protease-Activated Receptor Antagonist for the Prevention of Thrombotic Events. Cardiol. Rev. 2015, 23, 261–267. [CrossRef] 26. O’Donoghue, M.L.; Bhatt, D.L.; Wiviott, S.D.; Goodman, S.G.; Fitzgerald, D.J.; Angiolillo, D.J.; Goto, S.; Montalescot, G.; Zeymer, U.; Aylward, P.E.; et al. Safety and Tolerability of Atopaxar in the Treatment of Patients with Acute Coronary Syndromes: The Lessons from Antagonizing the Cellular Effects of Thrombin–Acute Coronary Syndromes Trial. Circulation 2011, 123, 1843–1853. [CrossRef] 27. Wiviott, S.D.; Flather, M.D.; O’Donoghue, M.L.; Goto, S.; Fitzgerald, D.J.; Cura, F.; Aylward, P.; Guetta, V.; Dudek, D.; Contant, C.F.; et al. Randomized Trial of Atopaxar in the Treatment of Patients with Coronary Artery Disease: The Lessons from Antagonizing the Cellular Effect of Thrombin–Coronary Artery Disease Trial. Circulation 2011, 123, 1854–1863. [CrossRef] 28. Harrington, R.A.; Stone, G.W.; McNulty, S.; White, H.D.; Lincoff, A.M.; Gibson, C.M.; Pollack, C.V.; Montalescot, G.; Mahaffey, K.W.; Kleiman, N.S.; et al. Platelet Inhibition with Cangrelor in Patients Undergoing PCI. N. Engl. J. Med. 2009, 361, 2318–2329. [CrossRef] [PubMed] 29. Qamar, A.; Bhatt, D.L. Current Status of Data on Cangrelor. Pharmacol. Ther. 2016, 159, 102–109. [CrossRef] 30. Welsh, R.C.; Rao, S.V.; Zeymer, U.; Thompson, V.P.; Huber, K.; Kochman, J.; McClure, M.W.; Gretler, D.D.; Bhatt, D.L.; Gibson, C.M.; et al. A Randomized, Double-Blind, Active-Controlled Phase 2 Trial to Evaluate a Novel Selective and Reversible Intravenous and Oral P2Y12 Inhibitor Elinogrel versus Clopidogrel in Patients Undergoing Nonurgent Percutaneous Coronary Intervention: The INNOVATE-PCI Trial. Circ. Cardiovasc. Interv. 2012, 5, 336–346. [CrossRef] 31. Baldoni, D.; Bruderer, S.; Krause, A.; Gutierrez, M.; Gueret, P.; Astruc, B.; Dingemanse, J. A New Reversible and Potent P2Y12 Receptor Antagonist (ACT-246475): Tolerability, Pharmacokinetics, and Pharmacodynamics in a First-in-Man Trial. Clin. Drug Investig. 2014, 34, 807–818. [CrossRef] 32. Milluzzo, R.P.; Franchina, G.A.; Capodanno, D.; Angiolillo, D.J. Selatogrel, a Novel P2Y12 Inhibitor: A Review of the Pharmacology and Clinical Development. Expert Opin. Investig. Drugs 2020, 29, 537–546. [CrossRef] 33. Merali, S.; Wang, Z.; Frost, C.; Meadows-Shropshire, S.; Hawthorne, D.; Yang, J.; Seiffert, D. First-in-Human Study to Assess the Safety, Pharmacokinetics, and Pharmacodynamics of BMS-986141, a Novel, Reversible, Small-Molecule, PAR4 Agonist in Non-Japanese and Japanese Healthy Participants. Platelets 2023, 34, 2222846. [CrossRef] 34. Bor, W.L.; Zheng, K.L.; Tavenier, A.H.; Gibson, C.M.; Granger, C.B.; Bentur, O.; Lobatto, R.; Postma, S.; Coller, B.S.; van ’t Hof, A.W.J.; et al. Pharmacokinetics, Pharmacodynamics, and Tolerability of Subcutaneous Administration of a Novel Glycoprotein IIb/IIIa Inhibitor, RUC-4, in Patients with ST-Segment Elevation Myocardial Infarction. EuroIntervention 2021, 17, e401–e410. [CrossRef] 35. Muhlestein, J.B. Effect of Antiplatelet Therapy on Inflammatory Markers in Atherothrombotic Patients. Thromb. Haemost. 2010, 103, 71–82. [CrossRef] 36. Steinhubl, S.R.; Berger, P.B.; Mann, J.T.; Fry, E.T.A.; DeLago, A.; Wilmer, C.; Topol, E.J.; CREDO Investigators. Early and Sustained Dual Oral Antiplatelet Therapy Following Percutaneous Coronary Intervention: A Randomized Controlled Trial. JAMA 2002, 288, 2411–2420. [CrossRef] 37. Bhatt, D.L.; Fox, K.A.A.; Hacke, W.; Berger, P.B.; Black, H.R.; Boden, W.E.; Cacoub, P.; Cohen, E.A.; Creager, M.A.; Easton, J.D.; et al. Clopidogrel and Aspirin versus Aspirin Alone for the Prevention of Atherothrombotic Events. N. Engl. J. Med. 2006, 354, 1706–1717. [CrossRef] 38. Mehta, S.R.; Yusuf, S.; Peters, R.J.; Bertrand, M.E.; Lewis, B.S.; Natarajan, M.K.; Malmberg, K.; Rupprecht, H.; Zhao, F.; Chrolavicius, S.; et al. Effects of Pretreatment with Clopidogrel and Aspirin Followed by Long-Term Therapy in Patients Undergoing Percutaneous Coronary Intervention: The PCI-CURE Study. Lancet 2001, 358, 527–533. [CrossRef] 39. van der Hoeven, N.W.; Janssens, G.N.; Everaars, H.; Nap, A.; Lemkes, J.S.; de Waard, G.A.; van de Ven, P.M.; van Rossum, A.C.; Escaned, J.; Mejia-Renteria, H.; et al. Platelet Inhibition, Endothelial Function, and Clinical Outcome in Patients Presenting With ST-Segment-Elevation Myocardial Infarction Randomized to Ticagrelor Versus Prasugrel Maintenance Therapy: Long-Term Follow-Up of the REDUCE-MVI Trial. J. Am. Heart Assoc. 2020, 9, e014411. [CrossRef] [PubMed] 40. Zeng, S.; Zhou, X.; Ge, L.; Ji, W.-J.; Shi, R.; Lu, R.-Y.; Sun, H.-Y.; Guo, Z.-Z.; Zhao, J.-H.; Jiang, T.-M.; et al. Monocyte Subsets and Monocyte-Platelet Aggregates in Patients with Unstable Angina. J. Thromb. Thrombolysis 2014, 38, 439–446. [CrossRef] [PubMed] 41. Shantsila, E.; Tapp, L.D.; Wrigley, B.J.; Montoro-García, S.; Lip, G.Y.H. CXCR4 Positive and Angiogenic Monocytes in Myocardial Infarction. Thromb. Haemost. 2013, 109, 255–262. [CrossRef] [PubMed] 42. Tapp, L.D.; Shantsila, E.; Wrigley, B.J.; Pamukcu, B.; Lip, G.Y.H. The CD14++CD16+ Monocyte Subset and Monocyte-Platelet Interactions in Patients with ST-Elevation Myocardial Infarction. J. Thromb. Haemost. 2012, 10, 1231–1241. [CrossRef] 43. Layne, K.; Di Giosia, P.; Ferro, A.; Passacquale, G. Anti-Platelet Drugs Attenuate the Expansion of Circulating CD14highCD16+ Monocytes under pro-Inflammatory Conditions. Cardiovasc. Res. 2016, 111, 26–33. [CrossRef]
+
+=== PAGE 16 ===
+Biomedicines 2024, 12, 1670 16 of 20
+
+44. Myrianthefs, M.; Kafkas, N.; Demponeras, C.; Venetsanou, K.; Kyroudi, A.; Kouloukousa, M.; Myrianthefs, P.; Baltopoulos, G. Diagnostic Coronary Angiography Is Related to Decreased TNF-Alpha Production after Ex-Vivo Whole Blood Stimulation with LPS. Cytokine 2010, 51, 87–92. [CrossRef] [PubMed] 45. Mitsis, A.; Kadoglou, N.P.E.; Lambadiari, V.; Alexiou, S.; Theodoropoulos, K.C.; Avraamides, P.; Kassimis, G. Prognostic Role of Inflammatory Cytokines and Novel Adipokines in Acute Myocardial Infarction: An Updated and Comprehensive Review. Cytokine 2022, 153, 155848. [CrossRef] [PubMed] 46. Hansson, G.K. Inflammation, Atherosclerosis, and Coronary Artery Disease. N. Engl. J. Med. 2005, 352, 1685–1695. [CrossRef] 47. Libby, P.; Ridker, P.M.; Hansson, G.K. Progress and Challenges in Translating the Biology of Atherosclerosis. Nature 2011, 473, 317–325. [CrossRef] 48. Gutiérrez, E.; Flammer, A.J.; Lerman, L.O.; Elízaga, J.; Lerman, A.; Fernández-Avilés, F. Endothelial Dysfunction over the Course of Coronary Artery Disease. Eur. Heart. J. 2013, 34, 3175–3181. [CrossRef] 49. Medina-Leyte, D.J.; Zepeda-García, O.; Domínguez-Pérez, M.; González-Garrido, A.; Villarreal-Molina, T.; Jacobo-Albavera, L. Endothelial Dysfunction, Inflammation and Coronary Artery Disease: Potential Biomarkers and Promising Therapeutical Approaches. Int. J. Mol. Sci. 2021, 22, 3850. [CrossRef] 50. Henein, M.Y.; Vancheri, S.; Longo, G.; Vancheri, F. The Role of Inflammation in Cardiovascular Disease. Int. J. Mol. Sci. 2022, 23, 12906. [CrossRef] 51. Mitsis, A.; Kyriakou, M.; Sokratous, S.; Karmioti, G.; Drakomathioulakis, M.; Myrianthefs, M.; Ziakas, A.; Tzikas, S.; Kassimis, G. Exploring the Landscape of Anti-Inflammatory Trials: A Comprehensive Review of Strategies for Targeting Inflammation in Acute Myocardial Infraction. Biomedicines 2024, 12, 701. [CrossRef] [PubMed] 52. Ridker, P.M.; Everett, B.M.; Thuren, T.; MacFadyen, J.G.; Chang, W.H.; Ballantyne, C.; Fonseca, F.; Nicolau, J.; Koenig, W.; Anker, S.D.; et al. Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease. N. Engl. J. Med. 2017, 377, 1119–1131. [CrossRef] [PubMed] 53. Ridker, P.M.; MacFadyen, J.G.; Everett, B.M.; Libby, P.; Thuren, T.; Glynn, R.J.; Ridker, P.M.; MacFadyen, J.G.; Everett, B.M.; Libby, P.; et al. Relationship of C-Reactive Protein Reduction to Cardiovascular Event Reduction Following Treatment with Canakinumab: A Secondary Analysis from the CANTOS Randomised Controlled Trial. Lancet 2018, 391, 319–328. [CrossRef] [PubMed] 54. Shah, S.R.; Abbasi, Z.; Fatima, M.; Ochani, R.K.; Shahnawaz, W.; Asim Khan, M.; Shah, S.A. Canakinumab and Cardiovascular Outcomes: Results of the CANTOS Trial. J. Community Hosp. Intern. Med. Perspect. 2018, 8, 21–22. [CrossRef] [PubMed] 55. Hemkens, L.G.; Ewald, H.; Gloy, V.L.; Arpagaus, A.; Olu, K.K.; Nidorf, M.; Glinz, D.; Nordmann, A.J.; Briel, M. Colchicine for Prevention of Cardiovascular Events. Cochrane Database Syst. Rev. 2016, 2016, CD011047. [CrossRef] [PubMed] 56. Nelson, K.; Fuster, V.; Ridker, P.M. Low-Dose Colchicine for Secondary Prevention of Coronary Artery Disease: JACC Review Topic of the Week. J. Am. Coll. Cardiol. 2023, 82, 648–660. [CrossRef] [PubMed] 57. Nidorf, S.M.; Fiolet, A.T.L.; Mosterd, A.; Eikelboom, J.W.; Schut, A.; Opstal, T.S.J.; The, S.H.K.; Xu, X.-F.; Ireland, M.A.; Lenderink, T.; et al. Colchicine in Patients with Chronic Coronary Disease. N. Engl. J. Med. 2020, 383, 1838–1847. [CrossRef] [PubMed] 58. Tardif, J.-C.; Kouz, S.; Waters, D.D.; Bertrand, O.F.; Diaz, R.; Maggioni, A.P.; Pinto, F.J.; Ibrahim, R.; Gamra, H.; Kiwan, G.S.; et al. Efficacy and Safety of Low-Dose Colchicine after Myocardial Infarction. N. Engl. J. Med. 2019, 381, 2497–2505. [CrossRef] [PubMed] 59. Banach, M.; Penson, P.E. Colchicine and Cardiovascular Outcomes: A Critical Appraisal of Recent Studies. Curr. Atheroscler. Rep. 2021, 23, 32. [CrossRef] 60. Liao, J.K.; Laufs, U. Pleiotropic Effects of Statins. Annu. Rev. Pharmacol. Toxicol. 2005, 45, 89–118. [CrossRef] 61. Singh, N.; Tamariz, J.; Chamorro, G.; Medina-Franco, J.L. Inhibitors of HMG-CoA Reductase: Current and Future Prospects. Mini Rev. Med. Chem. 2009, 9, 1272–1283. [CrossRef] [PubMed] 62. Nakagomi, A.; Shibui, T.; Kohashi, K.; Kosugi, M.; Kusama, Y.; Atarashi, H.; Shimizu, W. Differential Effects of Atorvastatin and Pitavastatin on Inflammation, Insulin Resistance, and the Carotid Intima-Media Thickness in Patients with Dyslipidemia. J. Atheroscler. Thromb. 2015, 22, 1158–1171. [CrossRef] [PubMed] 63. Diamantis, E.; Kyriakos, G.; Quiles-Sanchez, L.V.; Farmaki, P.; Troupis, T. The Anti-Inflammatory Effects of Statins on Coronary Artery Disease: An Updated Review of the Literature. Curr. Cardiol. Rev. 2017, 13, 209–216. [CrossRef] [PubMed] 64. Ridker, P.M.; JUPITER Study Group. Rosuvastatin in the Primary Prevention of Cardiovascular Disease among Patients with Low Levels of Low-Density Lipoprotein Cholesterol and Elevated High-Sensitivity C-Reactive Protein: Rationale and Design of the JUPITER Trial. Circulation 2003, 108, 2292–2297. [CrossRef] [PubMed] 65. Cannon, C.P.; Braunwald, E.; McCabe, C.H.; Rader, D.J.; Rouleau, J.L.; Belder, R.; Joyal, S.V.; Hill, K.A.; Pfeffer, M.A.; Skene, A.M. Intensive versus Moderate Lipid Lowering with Statins after Acute Coronary Syndromes. N. Engl. J. Med. 2004, 350, 1495–1504. [CrossRef] 66. Nissen, S.E.; Tuzcu, E.M.; Schoenhagen, P.; Brown, B.G.; Ganz, P.; Vogel, R.A.; Crowe, T.; Howard, G.; Cooper, C.J.; Brodie, B.; et al. Effect of Intensive Compared with Moderate Lipid-Lowering Therapy on Progression of Coronary Atherosclerosis: A Randomized Controlled Trial. JAMA 2004, 291, 1071–1080. [CrossRef] [PubMed] 67. Albert, M.A.; Staggers, J.; Chew, P.; Ridker, P.M.; PRINCE Investigators. The Pravastatin Inflammation CRP Evaluation (PRINCE): Rationale and Design. Am. Heart J. 2001, 141, 893–898. [CrossRef] [PubMed]
+
+=== PAGE 17 ===
+Biomedicines 2024, 12, 1670 17 of 20
+
+68. Albert, M.A.; Danielson, E.; Rifai, N.; Ridker, P.M.; for the PRINCE Investigators. Effect of Statin Therapy on C-Reactive Protein LevelsThe Pravastatin Inflammation/CRP Evaluation (PRINCE): A Randomized Trial and Cohort Study. JAMA 2001, 286, 64. [CrossRef] [PubMed] 69. Libby, P. Mechanisms of Acute Coronary Syndromes and Their Implications for Therapy. N. Engl. J. Med. 2013, 368, 2004–2013. [CrossRef] 70. Waksman, R.; Di Mario, C.; Torguson, R.; Ali, Z.A.; Singh, V.; Skinner, W.H.; Artis, A.K.; Cate, T.T.; Powers, E.; Kim, C.; et al. Identification of Patients and Plaques Vulnerable to Future Coronary Events with Near-Infrared Spectroscopy Intravascular Ultrasound Imaging: A Prospective, Cohort Study. Lancet 2019, 394, 1629–1637. [CrossRef] 71. Goldstein, J.A. Multifocal Coronary Plaque Instability. Prog. Cardiovasc. Dis. 2002, 44, 449–454. [CrossRef] [PubMed] 72. Dave, T.; Ezhilan, J.; Vasnawala, H.; Somani, V. Plaque Regression and Plaque Stabilisation in Cardiovascular Diseases. Indian J. Endocrinol. Metab. 2013, 17, 983–989. [CrossRef] [PubMed] 73. Mazhar, F.; Haider, N. Proprotein Convertase Subtilisin/Kexin Type 9 Enzyme Inhibitors: An Emerging New Therapeutic Option for the Treatment of Dyslipidemia. J. Pharmacol. Pharmacother. 2016, 7, 190–193. [CrossRef] [PubMed] 74. Sabatine, M.S.; Giugliano, R.P.; Keech, A.; Honarpour, N.; Wang, H.; Liu, T.; Wasserman, S.M.; Scott, R.; Sever, P.S.; Pedersen, T.R. Rationale and Design of the Further Cardiovascular OUtcomes Research with PCSK9 Inhibition in Subjects with Elevated Risk Trial. Am. Heart J. 2016, 173, 94–101. [CrossRef] [PubMed] 75. Sabatine, M.S.; Giugliano, R.P.; Wiviott, S.D.; Raal, F.J.; Blom, D.J.; Robinson, J.; Ballantyne, C.M.; Somaratne, R.; Legg, J.; Wasserman, S.M.; et al. Efficacy and Safety of Evolocumab in Reducing Lipids and Cardiovascular Events. N. Engl. J. Med. 2015, 372, 1500–1509. [CrossRef] [PubMed] 76. Sabatine, M.S.; Giugliano, R.P.; Keech, A.C.; Honarpour, N.; Wiviott, S.D.; Murphy, S.A.; Kuder, J.F.; Wang, H.; Liu, T.; Wasserman, S.M.; et al. Evolocumab and Clinical Outcomes in Patients with Cardiovascular Disease. N. Engl. J. Med. 2017, 376, 1713–1722. [CrossRef] [PubMed] 77. Schwartz, G.G.; Bessac, L.; Berdan, L.G.; Bhatt, D.L.; Bittner, V.; Diaz, R.; Goodman, S.G.; Hanotin, C.; Harrington, R.A.; Jukema, J.W.; et al. Effect of Alirocumab, a Monoclonal Antibody to PCSK9, on Long-Term Cardiovascular Outcomes Following Acute Coronary Syndromes: Rationale and Design of the ODYSSEY Outcomes Trial. Am. Heart J. 2014, 168, 682–689. [CrossRef] [PubMed] 78. Robinson, J.G.; Farnier, M.; Krempf, M.; Bergeron, J.; Luc, G.; Averna, M.; Stroes, E.S.; Langslet, G.; Raal, F.J.; El Shahawy, M.; et al. Efficacy and Safety of Alirocumab in Reducing Lipids and Cardiovascular Events. N. Engl. J. Med. 2015, 372, 1489–1499. [CrossRef] [PubMed] 79. Schwartz, G.G.; Steg, P.G.; Szarek, M.; Bhatt, D.L.; Bittner, V.A.; Diaz, R.; Edelberg, J.M.; Goodman, S.G.; Hanotin, C.; Harrington, R.A.; et al. Alirocumab and Cardiovascular Outcomes after Acute Coronary Syndrome. N. Engl. J. Med. 2018, 379, 2097–2107. [CrossRef] 80. Ray, K.K.; Landmesser, U.; Leiter, L.A.; Kallend, D.; Dufour, R.; Karakas, M.; Hall, T.; Troquay, R.P.T.; Turner, T.; Visseren, F.L.J.; et al. Inclisiran in Patients at High Cardiovascular Risk with Elevated LDL Cholesterol. N. Engl. J. Med. 2017, 376, 1430–1440. [CrossRef] 81. Raal, F.J.; Kallend, D.; Ray, K.K.; Turner, T.; Koenig, W.; Wright, R.S.; Wijngaard, P.L.J.; Curcio, D.; Jaros, M.J.; Leiter, L.A.; et al. Inclisiran for the Treatment of Heterozygous Familial Hypercholesterolemia. N. Engl. J. Med. 2020, 382, 1520–1530. [CrossRef] [PubMed] 82. Ray, K.K.; Wright, R.S.; Kallend, D.; Koenig, W.; Leiter, L.A.; Raal, F.J.; Bisch, J.A.; Richardson, T.; Jaros, M.; Wijngaard, P.L.J.; et al. Two Phase 3 Trials of Inclisiran in Patients with Elevated LDL Cholesterol. N. Engl. J. Med. 2020, 382, 1507–1519. [CrossRef] [PubMed] 83. Frampton, J.E. Inclisiran: A Review in Hypercholesterolemia. Am. J. Cardiovasc. Drugs 2023, 23, 219–230. [CrossRef] [PubMed] 84. Sirtori, C.R.; Calabresi, L.; Franceschini, G.; Baldassarre, D.; Amato, M.; Johansson, J.; Salvetti, M.; Monteduro, C.; Zulli, R.; Muiesan, M.L.; et al. Cardiovascular Status of Carriers of the Apolipoprotein A-I(Milano) Mutant: The Limone Sul Garda Study. Circulation 2001, 103, 1949–1954. [CrossRef] [PubMed] 85. Lindahl, M.; Petrlova, J.; Dalla-Riva, J.; Wasserstrom, S.; Rippe, C.; Domingo-Espin, J.; Kotowska, D.; Krupinska, E.; Berggreen, C.; Jones, H.A.; et al. ApoA-I Milano Stimulates Lipolysis in Adipose Cells Independently of cAMP/PKA Activation. J. Lipid Res. 2015, 56, 2248–2259. [CrossRef] [PubMed] 86. Abudukeremu, A.; Huang, C.; Li, H.; Sun, R.; Liu, X.; Wu, X.; Xie, X.; Huang, J.; Zhang, J.; Bao, J.; et al. Efficacy and Safety of High-Density Lipoprotein/Apolipoprotein A1 Replacement Therapy in Humans and Mice With Atherosclerosis: A Systematic Review and Meta-Analysis. Front. Cardiovasc. Med. 2021, 8, 700233. [CrossRef] [PubMed] 87. Kalayci, A.; Gibson, C.M.; Ridker, P.M.; Wright, S.D.; Kingwell, B.A.; Korjian, S.; Chi, G.; Lee, J.J.; Tricoci, P.; Kazmi, S.H.; et al. ApoA-I Infusion Therapies Following Acute Coronary Syndrome: Past, Present, and Future. Curr. Atheroscler. Rep. 2022, 24, 585–597. [CrossRef] [PubMed] 88. Santos-Gallego, C.G.; Ibanez, B.; Badimon, J.J. HDL-Cholesterol: Is It Really Good? Differences between apoA-I and HDL. Biochem. Pharmacol. 2008, 76, 443–452. [CrossRef] 89. de Haan, W.; de Vries-van der Weij, J.; van der Hoorn, J.W.A.; Gautier, T.; van der Hoogt, C.C.; Westerterp, M.; Romijn, J.A.; Jukema, J.W.; Havekes, L.M.; Princen, H.M.G.; et al. Torcetrapib Does Not Reduce Atherosclerosis beyond Atorvastatin and Induces More Proinflammatory Lesions than Atorvastatin. Circulation 2008, 117, 2515–2522. [CrossRef]
+
+=== PAGE 18 ===
+Biomedicines 2024, 12, 1670 18 of 20
+
+90. Barter, P.J.; Caulfield, M.; Eriksson, M.; Grundy, S.M.; Kastelein, J.J.P.; Komajda, M.; Lopez-Sendon, J.; Mosca, L.; Tardif, J.-C.; Waters, D.D.; et al. Effects of Torcetrapib in Patients at High Risk for Coronary Events. N. Engl. J. Med. 2007, 357, 2109–2122. [CrossRef] 91. Rosenson, R.S. Off-Target Toxicity: Risks Associated with Adrenal Corticoid Activation in ILLUMINATE. Curr. Atheroscler. Rep. 2008, 10, 227–229. [CrossRef] 92. Lindsey, M.L.; Zamilpa, R. Temporal and Spatial Expression of Matrix Metalloproteinases and Tissue Inhibitors of Metallopro- teinases Following Myocardial Infarction. Cardiovasc. Ther. 2012, 30, 31–41. [CrossRef] [PubMed] 93. Galis, Z.S.; Sukhova, G.K.; Lark, M.W.; Libby, P. Increased Expression of Matrix Metalloproteinases and Matrix Degrading Activity in Vulnerable Regions of Human Atherosclerotic Plaques. J. Clin. Investig. 1994, 94, 2493–2503. [CrossRef] [PubMed] 94. Halade, G.V.; Jin, Y.-F.; Lindsey, M.L. Matrix Metalloproteinase (MMP)-9: A Proximal Biomarker for Cardiac Remodeling and a Distal Biomarker for Inflammation. Pharmacol. Ther. 2013, 139, 32–40. [CrossRef] 95. Brown, D.L.; Desai, K.K.; Vakili, B.A.; Nouneh, C.; Lee, H.-M.; Golub, L.M. Clinical and Biochemical Results of the Metallopro- teinase Inhibition with Subantimicrobial Doses of Doxycycline to Prevent Acute Coronary Syndromes (MIDAS) Pilot Trial. Arter. Thromb. Vasc. Biol. 2004, 24, 733–738. [CrossRef] 96. Axisa, B.; Loftus, I.M.; Naylor, A.R.; Goodall, S.; Jones, L.; Bell, P.R.F.; Thompson, M.M. Prospective, Randomized, Double-Blind Trial Investigating the Effect of Doxycycline on Matrix Metalloproteinase Expression within Atherosclerotic Carotid Plaques. Stroke 2002, 33, 2858–2864. [CrossRef] [PubMed] 97. Molloy, K.J.; Thompson, M.M.; Jones, J.L.; Schwalbe, E.C.; Bell, P.R.F.; Naylor, A.R.; Loftus, I.M. Unstable Carotid Plaques Exhibit Raised Matrix Metalloproteinase-8 Activity. Circulation 2004, 110, 337–343. [CrossRef] 98. Brew, K.; Dinakarpandian, D.; Nagase, H. Tissue Inhibitors of Metalloproteinases: Evolution, Structure and Function1. Biochim. Biophys. Acta Protein Struct. Mol. Enzymol. 2000, 1477, 267–283. [CrossRef] 99. Cavusoglu, E.; Ruwende, C.; Chopra, V.; Yanamadala, S.; Eng, C.; Clark, L.T.; Pinsky, D.J.; Marmur, J.D. Tissue Inhibitor of Metalloproteinase-1 (TIMP-1) Is an Independent Predictor of All-Cause Mortality, Cardiac Mortality, and Myocardial Infarction. Am. Heart J. 2006, 151, e1–e1101. [CrossRef] 100. Lahdentausta, L.; Leskelä, J.; Winkelmann, A.; Tervahartiala, T.; Sorsa, T.; Pesonen, E.; Pussinen, P.J. Serum MMP-9 Diagnostics, Prognostics, and Activation in Acute Coronary Syndrome and Its Recurrence. J. Cardiovasc. Transl. Res. 2018, 11, 210–220. [CrossRef] 101. Johnson, J.L.; George, S.J.; Newby, A.C.; Jackson, C.L. Divergent Effects of Matrix Metalloproteinases 3, 7, 9, and 12 on Atherosclerotic Plaque Stability in Mouse Brachiocephalic Arteries. Proc. Natl. Acad. Sci. USA 2005, 102, 15575–15580. [CrossRef] 102. Deshmane, S.L.; Kremlev, S.; Amini, S.; Sawaya, B.E. Monocyte Chemoattractant Protein-1 (MCP-1): An Overview. J. Interferon Cytokine Res. 2009, 29, 313–326. [CrossRef] [PubMed] 103. Georgakis, M.K.; van der Laan, S.W.; Asare, Y.; Mekke, J.M.; Haitjema, S.; Schoneveld, A.H.; de Jager, S.C.A.; Nurmohamed, N.S.; Kroon, J.; Stroes, E.S.G.; et al. Monocyte-Chemoattractant Protein-1 Levels in Human Atherosclerotic Lesions Associate With Plaque Vulnerability. Arter. Thromb. Vasc. Biol. 2021, 41, 2038–2048. [CrossRef] 104. Gilbert, J.; Lekstrom-Himes, J.; Donaldson, D.; Lee, Y.; Hu, M.; Xu, J.; Wyant, T.; Davidson, M.; MLN1202 Study Group. Effect of CC Chemokine Receptor 2 CCR2 Blockade on Serum C-Reactive Protein in Individuals at Atherosclerotic Risk and with a Single Nucleotide Polymorphism of the Monocyte Chemoattractant Protein-1 Promoter Region. Am. J. Cardiol. 2011, 107, 906–911. [CrossRef] 105. Van Lenten, B.J.; Wagner, A.C.; Jung, C.-L.; Ruchala, P.; Waring, A.J.; Lehrer, R.I.; Watson, A.D.; Hama, S.; Navab, M.; Ananthara- maiah, G.M.; et al. Anti-Inflammatory apoA-I-Mimetic Peptides Bind Oxidized Lipids with Much Higher Affinity than Human apoA-I. J. Lipid Res. 2008, 49, 2302–2311. [CrossRef] 106. Weihrauch, D.; Xu, H.; Shi, Y.; Wang, J.; Brien, J.; Jones, D.W.; Kaul, S.; Komorowski, R.A.; Csuka, M.E.; Oldham, K.T.; et al. Effects of D-4F on Vasodilation, Oxidative Stress, Angiostatin, Myocardial Inflammation, and Angiogenic Potential in Tight-Skin Mice. Am. Physiol. Soc. 2007, 293, H1432–H1441. [CrossRef] 107. Xie, Q.; Zhao, S.; Li, F. D-4F, an Apolipoprotein A-I Mimetic Peptide, Promotes Cholesterol Efflux from Macrophages via ATP-Binding Cassette Transporter A1. Tohoku J. Exp. Med. 2010, 220, 223–228. [CrossRef] [PubMed] 108. Yao, S.; Tian, H.; Miao, C.; Zhang, D.-W.; Zhao, L.; Li, Y.; Yang, N.; Jiao, P.; Sang, H.; Guo, S.; et al. D4F Alleviates Macrophage- Derived Foam Cell Apoptosis by Inhibiting CD36 Expression and ER Stress-CHOP Pathway. J. Lipid Res. 2015, 56, 836–847. [CrossRef] [PubMed] 109. Lemurell, M.; Ulander, J.; Emtenäs, H.; Winiwarter, S.; Broddefalk, J.; Swanson, M.; Hayes, M.A.; Prieto Garcia, L.; Westin Eriksson, A.; Meuller, J.; et al. Novel Chemical Series of 5-Lipoxygenase-Activating Protein Inhibitors for Treatment of Coronary Artery Disease. J. Med. Chem. 2019, 62, 4325–4349. [CrossRef] [PubMed] 110. Ericsson, H.; Nelander, K.; Lagerstrom-Fermer, M.; Balendran, C.; Bhat, M.; Chialda, L.; Gan, L.-M.; Heijer, M.; Kjaer, M.; Lambert, J.; et al. Initial Clinical Experience with AZD5718, a Novel Once Daily Oral 5-Lipoxygenase Activating Protein Inhibitor. Clin. Transl. Sci. 2018, 11, 330–338. [CrossRef] 111. Prescott, E.; Angerås, O.; Erlinge, D.; Grove, E.L.; Hedman, M.; Jensen, L.O.; Pernow, J.; Saraste, A.; Åkerblom, A.; Svedlund, S.; et al. Safety and Efficacy of the 5-Lipoxygenase-Activating Protein Inhibitor AZD5718 in Patients with Recent Myocardial Infarction: The Phase 2a FLAVOUR Study. Int. J. Cardiol. 2022, 365, 34–40. [CrossRef] [PubMed] 112. Bui, Q.T.; Wilensky, R.L. Darapladib. Expert Opin. Investig. Drugs 2010, 19, 161–168. [CrossRef] [PubMed]
+
+=== PAGE 19 ===
+Biomedicines 2024, 12, 1670 19 of 20
+
+113. Serruys, P.W.; García-García, H.M.; Buszman, P.; Erne, P.; Verheye, S.; Aschermann, M.; Duckers, H.; Bleie, O.; Dudek, D.; Bøtker, H.E.; et al. Effects of the Direct Lipoprotein-Associated Phospholipase A(2) Inhibitor Darapladib on Human Coronary Atherosclerotic Plaque. Circulation 2008, 118, 1172–1182. [CrossRef] [PubMed] 114. Lp-PLA(2) Studies Collaboration; Thompson, A.; Gao, P.; Orfei, L.; Watson, S.; Di Angelantonio, E.; Kaptoge, S.; Ballantyne, C.; Cannon, C.P.; Criqui, M.; et al. Lipoprotein-Associated Phospholipase A(2) and Risk of Coronary Disease, Stroke, and Mortality: Collaborative Analysis of 32 Prospective Studies. Lancet 2010, 375, 1536–1544. [CrossRef] 115. STABILITY Investigators; White, H.D.; Held, C.; Stewart, R.; Tarka, E.; Brown, R.; Davies, R.Y.; Budaj, A.; Harrington, R.A.; Steg, P.G.; et al. Darapladib for Preventing Ischemic Events in Stable Coronary Heart Disease. N. Engl. J. Med. 2014, 370, 1702–1711. [CrossRef] [PubMed] 116. O’Donoghue, M.L.; Braunwald, E.; White, H.D.; Steen, D.P.; Lukas, M.A.; Tarka, E.; Steg, P.G.; Hochman, J.S.; Bode, C.; Maggioni, A.P.; et al. Effect of Darapladib on Major Coronary Events After an Acute Coronary Syndrome: The SOLID-TIMI 52 Randomized Clinical Trial. JAMA 2014, 312, 1006. [CrossRef] [PubMed] 117. Jankowski, P.; Safar, M.E.; Benetos, A. Pleiotropic Effects of Drugs Inhibiting the Renin-Angiotensin-Aldosterone System. Curr. Pharm. Des. 2009, 15, 571–584. [CrossRef] [PubMed] 118. Heart Outcomes Prevention Evaluation Study Investigators; Yusuf, S.; Sleight, P.; Pogue, J.; Bosch, J.; Davies, R.; Dagenais, G. Effects of an Angiotensin-Converting-Enzyme Inhibitor, Ramipril, on Cardiovascular Events in High-Risk Patients. N. Engl. J. Med. 2000, 342, 145–153. [CrossRef] [PubMed] 119. Dahlöf, B.; Devereux, R.B.; Kjeldsen, S.E.; Julius, S.; Beevers, G.; de Faire, U.; Fyhrquist, F.; Ibsen, H.; Kristiansson, K.; Lederballe- Pedersen, O.; et al. Cardiovascular Morbidity and Mortality in the Losartan Intervention For Endpoint Reduction in Hypertension Study (LIFE): A Randomised Trial against Atenolol. Lancet 2002, 359, 995–1003. [CrossRef] 120. Byrne, R.A.; Rossello, X.; Coughlan, J.J.; Barbato, E.; Berry, C.; Chieffo, A.; Claeys, M.J.; Dan, G.-A.; Dweck, M.R.; Galbraith, M.; et al. 2023 ESC Guidelines for the Management of Acute Coronary Syndromes. Eur. Heart. J. Acute Cardiovasc. Care 2024, 13, 55–161. [CrossRef] 121. Lawton, J.S.; Tamis-Holland, J.E.; Bangalore, S.; Bates, E.R.; Beckie, T.M.; Bischoff, J.M.; Bittl, J.A.; Cohen, M.G.; DiMaio, J.M.; Don, C.W.; et al. 2021 ACC/AHA/SCAI Guideline for Coronary Artery Revascularization: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation 2022, 145, e18–e114. [CrossRef] 122. Whitebread, S.; Dumotier, B.; Armstrong, D.; Fekete, A.; Chen, S.; Hartmann, A.; Muller, P.Y.; Urban, L. Secondary Pharmacology: Screening and Interpretation of off-Target Activities—Focus on Translation. Drug Discov. Today 2016, 21, 1232–1242. [CrossRef] [PubMed] 123. Bender, A.; Scheiber, J.; Glick, M.; Davies, J.W.; Azzaoui, K.; Hamon, J.; Urban, L.; Whitebread, S.; Jenkins, J.L. Analysis of Pharmacology Data and the Prediction of Adverse Drug Reactions and Off-Target Effects from Chemical Structure. ChemMedChem 2007, 2, 861–873. [CrossRef] [PubMed] 124. Moore, R.A.; Derry, S.; McQuay, H.J.; Straube, S.; Aldington, D.; Wiffen, P.; Bell, R.F.; Kalso, E.; Rowbotham, M.C.; ACTINPAIN writing group of the IASP Special Interest Group (SIG) on Systematic Reviews in Pain Relief. Clinical Effectiveness: An Approach to Clinical Trial Design More Relevant to Clinical Practice, Acknowledging the Importance of Individual Differences. Pain 2010, 149, 173–176. [CrossRef] 125. Senn, S.; Rolfe, K.; Julious, S.A. Investigating Variability in Patient Response to Treatment—A Case Study from a Replicate Cross-over Study. Stat. Methods Med. Res. 2011, 20, 657–666. [CrossRef] 126. Gewandter, J.S.; McDermott, M.P.; He, H.; Gao, S.; Cai, X.; Farrar, J.T.; Katz, N.P.; Markman, J.D.; Senn, S.; Turk, D.C.; et al. Demonstrating Heterogeneity of Treatment Effects among Patients: An Overlooked but Important Step toward Precision Medicine. Clin. Pharmacol. Ther. 2019, 106, 204–210. [CrossRef] 127. Berchialla, P.; Lanera, C.; Sciannameo, V.; Gregori, D.; Baldi, I. Prediction of Treatment Outcome in Clinical Trials under a Personalized Medicine Perspective. Sci. Rep. 2022, 12, 4115. [CrossRef] [PubMed] 128. Sun, S.; Sechidis, K.; Chen, Y.; Lu, J.; Ma, C.; Mirshani, A.; Ohlssen, D.; Vandemeulebroecke, M.; Bornkamp, B. Comparing Algorithms for Characterizing Treatment Effect Heterogeneity in Randomized Trials. Biom. J. 2024, 66, e2100337. [CrossRef] 129. Ling, Y.; Upadhyaya, P.; Chen, L.; Jiang, X.; Kim, Y. Emulate Randomized Clinical Trials Using Heterogeneous Treatment Effect Estimation for Personalized Treatments: Methodology Review and Benchmark. J. Biomed. Inf. 2023, 137, 104256. [CrossRef] 130. Lipkovich, I.; Svensson, D.; Ratitch, B.; Dmitrienko, A. Overview of Modern Approaches for Identifying and Evaluating Heterogeneous Treatment Effects from Clinical Data. Clin. Trials 2023, 20, 380–393. [CrossRef] 131. Duan, X.-P.; Qin, B.-D.; Jiao, X.-D.; Liu, K.; Wang, Z.; Zang, Y.-S. New Clinical Trial Design in Precision Medicine: Discovery, Development and Direction. Signal Transduct. Target. Ther. 2024, 9, 57. [CrossRef] 132. Webster, R.; Murphy, A.; Bygrave, H.; Ansbro, É.; Grobbee, D.E.; Perel, P. Implementing Fixed Dose Combination Medications for the Prevention and Control of Cardiovascular Diseases. Glob. Heart 2020, 15, 57. [CrossRef] [PubMed] 133. Muñoz, D.; Uzoije, P.; Reynolds, C.; Miller, R.; Walkley, D.; Pappalardo, S.; Tousey, P.; Munro, H.; Gonzales, H.; Song, W.; et al. Polypill for Cardiovascular Disease Prevention in an Underserved Population. N. Engl. J. Med. 2019, 381, 1114–1123. [CrossRef] [PubMed] 134. Webster, R.; Castellano, J.M.; Onuma, O.K. Putting Polypills into Practice: Challenges and Lessons Learned. Lancet 2017, 389, 1066–1074. [CrossRef] [PubMed]
+
+=== PAGE 20 ===
+Biomedicines 2024, 12, 1670 20 of 20
+
+135. Shchekochikhin, D.; Kopylov, P. Personalized Medicine in Coronary Artery Disease: Where Are We in 2022? J. Pers Med. 2022, 12, 1446. [CrossRef] [PubMed] 136. Strisciuglio, T.; Franco, D.; Di Gioia, G.; De Biase, C.; Morisco, C.; Trimarco, B.; Barbato, E. Impact of Genetic Polymorphisms on Platelet Function and Response to Anti Platelet Drugs. Cardiovasc. Diagn. Ther. 2018, 8, 610–620. [CrossRef] [PubMed] 137. Vavuranakis, M.; Kariori, M.G.; Kalogeras, K.I.; Vrachatis, D.A.; Moldovan, C.; Tousoulis, D.; Stefanadis, C. Biomarkers as a Guide of Medical Treatment in Cardiovascular Diseases. Curr. Med. Chem. 2012, 19, 2485–2496. [CrossRef] [PubMed] 138. Pruett, A.E.; Lee, A.K.; Patterson, H.; Schwartz, T.A.; Glotzer, J.M.; Adams, K.F., Jr. Evolution of Biomarker Guided Therapy for Heart Failure: Current Concepts and Trial Evidence. Curr. Cardiol. Rev. 2015, 11, 80–89. [CrossRef] [PubMed] 139. Yang, F.; Xue, J.; Wang, G.; Diao, Q. Nanoparticle-Based Drug Delivery Systems for the Treatment of Cardiovascular Diseases. Front. Pharmacol. 2022, 13, 999404. [CrossRef] 140. Jeewandara, T.M.; Wise, S.G.; Ng, M.K.C. Biocompatibility of Coronary Stents. Materials 2014, 7, 769–786. [CrossRef] 141. Waterhouse, A.; Yin, Y.; Wise, S.G.; Bax, D.V.; McKenzie, D.R.; Bilek, M.M.M.; Weiss, A.S.; Ng, M.K.C. The Immobilization of Recombinant Human Tropoelastin on Metals Using a Plasma-Activated Coating to Improve the Biocompatibility of Coronary Stents. Biomaterials 2010, 31, 8332–8340. [CrossRef] [PubMed] 142. Wang, L.; Jin, Y. Noncoding RNAs as Biomarkers for Acute Coronary Syndrome. Biomed. Res. Int. 2020, 2020, 3298696. [CrossRef] [PubMed] 143. Rizzacasa, B.; Amati, F.; Romeo, F.; Novelli, G.; Mehta, J.L. Epigenetic Modification in Coronary Atherosclerosis: JACC Review Topic of the Week. J. Am. Coll. Cardiol. 2019, 74, 1352–1365. [CrossRef] [PubMed] 144. Cimmino, G.; Loffredo, F.S.; Morello, A.; D’Elia, S.; De Palma, R.; Cirillo, P.; Golino, P. Immune-Inflammatory Activation in Acute Coronary Syndromes: A Look into the Heart of Unstable Coronary Plaque. Curr. Cardiol. Rev. 2017, 13, 110–117. [CrossRef] [PubMed]
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.

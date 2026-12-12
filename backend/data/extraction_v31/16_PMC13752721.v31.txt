@@ -1,0 +1,465 @@
+=== PAGE 1 ===
+TYPE Mini Review
+
+PUBLISHED 28 October 2026
+
+DOI 10.3389/fimmu.2026.1992368
+
+Immune–fibroblast ligand– receptor axes in post-infarction cardiac remodeling: convergent and divergent mechanisms compared with cancer- associated fibroblasts
+
+OPEN ACCESS
+
+EDITED BY Santosh Chokkakula, Chungbuk National University, Republic of Korea
+
+REVIEWED BY Razvan Daniel Macarie, Institute of Cellular Biology and Pathology (ICBP), Romania Daniel Nguyen, University of Louisville, United States
+
+*CORRESPONDENCE Lan-zhi Zheng
+
+Hong Lu 1†, Xiao-long Tao 2†, Ding-ming Song 3, Yi-bo He 1* and Lan-zhi Zheng 1*
+
+lanzhi316@126.com Yi-bo He
+
+20173626@zcmu.edu.cn
+
+1The First Affiliated Hospital of Zhejiang Chinese Medical University (Zhejiang Provincial Hospital of Chinese Medicine), Hangzhou, China, 2Department of Gastroenterology and Hepatology, The First Affiliated Hospital of Zhengzhou University, Zhengzhou, China, 3Department of Urology, The Second Affiliated Hospital of Zhejiang University, Hangzhou, China
+
+†These authors have contributed equally to this work
+
+RECEIVED 08 September 2026 REVISED 16 October 2026 ACCEPTED 20 October 2026 PUBLISHED 28 October 2026
+
+Myocardial infarction-triggered cardiac fibrosis is a cardinal feature of maladap- tive ventricular remodeling and a principal contributor to heart failure pathogen- esis. Enabled by single-cell RNA sequencing and spatial transcriptomics, accumulating evidence demonstrates that post-infarction fibrosis represents an actively coordinated biological program rather than a passive wound-healing event, which is governed by ligand-receptor-mediated crosstalk between immune cells and cardiac fibroblasts. Pioneering work has established mono- cyte-derived macrophages as a predominant cellular source of pro-inflammatory interleukin-1b; upon binding its cognate receptor on fibroblasts, this cytokine instigates the generation of pro-fibrotic fibroblast subsets within spatially segre- gated niches of the infarcted myocardium. Multiple additional ligand-receptor modules, encompassing osteopontin-CD44/integrin, transforming growth factor-b, platelet-derived growth factor, as well as growth arrest-specific protein 6-MER tyrosine kinase, further fine-tune fibroblast activation trajectories in a spatiotemporally-restricted fashion. Intriguingly, a substantial fraction of these ligand-receptor interactions are conserved in cancer-associated fibroblast biol- ogy, wherein osteopontin-producing macrophages and activated fibroblasts collaboratively build pro-tumor stromal microenvironments. We consolidate recent multi-omic findings regarding immune-fibroblast ligand-receptor com- munication during post-infarction cardiac remodeling, highlight mechanistic analogies to cancer-associated fibroblast activation, and discuss therapeutic prospects arising from targeting these conserved signaling nodes across cardiac and neoplastic diseases.
+
+CITATION Lu H, Tao X-l, Song D-m, He Y-b and Zheng L-z (2026) Immune–fibroblast ligand–receptor axes in post-infarction cardiac remodeling: convergent and divergent mechanisms compared with cancer-associated fibroblasts. Front. Immunol. 17:1992368. doi: 10.3389/fimmu.2026.1992368
+
+COPYRIGHT © 2026 Lu, Tao, Song, He and Zheng. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.
+
+KEYWORDS
+
+cancer-associated fibroblast, cardiac fibroblast, ligand–receptor, macrophage, myocardial infarction
+
+=== PAGE 2 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+1 Introduction
+
+Myocardial infarction remains a major cause of morbidity and mortality worldwide, and survivors remain at risk of heart failure due to progressive cardiac fibrosis (1). Post-infarction remodeling proceeds from an early inflammatory phase, marked by neutrophil and monocyte infiltration, to a reparative phase involving fibroblast activation, myofibroblast differentiation, and extracellular matrix deposition (1, 2). Although this response initially limits ventricular rupture, persistent fibrosis causes diastolic dysfunction, arrhythmia, and progressive heart failure (2, 3). Fate-mapping studies indicate that resident fibroblasts proliferate and adopt specialized scar- forming states, while perivascular progenitors also contribute to injury-induced fibrosis (4, 5).
+
+Recent evidence shows that cardiac fibrosis is not solely a fibroblast-autonomous process but is shaped by paracrine and juxtacrine signals from the immune microenvironment (6). Macrophages regulate fibroblast phenotypes through soluble cyto- kines, including IL-1b, TNF-a, TGF-b, and IL-6, and through cell- associated and contact-dependent ligand–receptor interactions (6, 7). Single-cell RNA sequencing and spatial transcriptomics have mapped these interactions and identified disease-associated fibro- blast states, including FAP+/POSTN+ and THBS4+ populations, within defined anatomical niches (3, 8, 9). Many of these markers and signaling components, including FAP, FSP1, PDGFRa/b, and POSTN, are also characteristic of cancer-associated fibroblasts (CAFs) (10, 11). In tumors, SPP1+ macrophages interact with FAP+ FSP1+ CAFs to form immunosuppressive and pro-tumori- genic niches (12, 13). This raises the question of whether cardiac fibroblasts and CAFs share not only phenotypic markers but also upstream ligand–receptor circuits. Here, we synthesize recent multi-omic evidence on immune–fibroblast communication after myocardial infarction, compare its convergent and divergent fea- tures with CAF biology, and discuss translational opportunities for ligand–receptor-targeted antifibrotic therapies.
+
+Abbreviations: ADAM17, A disintegrin and metalloprotease 17; CAF, Cancer-
+
+associated fibroblast; CCR2, C-C motif chemokine receptor 2; CD44, Cluster of
+
+differentiation 44; CD248, Cluster of differentiation 248; ECM, Extracellular
+
+matrix; FAP, Fibroblast activation protein alpha; FSP1, Fibroblast-specific protein
+
+1; GAS6, Growth arrest-specific protein 6; IL-1b, Interleukin-1 beta; IL-1R,
+
+Interleukin-1 receptor; IL-6, Interleukin-6; MERTK, MER tyrosine kinase; MI,
+
+Myocardial infarction; NF-kB, Nuclear factor kappa B; PDGF, Platelet-derived
+
+growth factor; PDGFRa/b, Platelet-derived growth factor receptor alpha/beta;
+
+POSTN, Periostin; snATAC-seq, Single-nucleus assay for transposase-accessible
+
+chromatin sequencing; snRNA-seq, Single-nucleus RNA sequencing; SPP1,
+
+Secreted phosphoprotein 1; TAM, Tumor-associated macrophage; TGF-b,
+
+Transforming growth factor beta; TGFbR, Transforming growth factor beta
+
+receptor; THBS4, Thrombospondin 4; TME, Tumor microenvironment; TNF-a,
+
+Tumor necrosis factor alpha.
+
+2 Immune–fibroblast ligand–receptor communication in the post-infarction heart
+
+2.1 Spatial and temporal maps of immune– fibroblast crosstalk niches
+
+Kuppe et al. (3) generated a spatial multi-omic atlas of the human infarcted myocardium by integrating snRNA-seq, snATAC-seq, and spatial transcriptomics from 23 patients. The study identified distinct niches in the infarct core, border zone, and remote myocardium, showing preferential co-localization of CCR2+ monocyte-derived mac- rophages with FAP+/POSTN+ fibroblasts in the infarct core, whereas CCR2−resident macrophages were associated with APOE+/AGT+
+
+fibroblasts in remote regions (3, 14). These distributions reflect functional differences between recruited pro-inflammatory macro- phages and resident macrophages that support tissue homeostasis and repair (14). Complementary single-cell atlases have further defined the cellular composition of the adult human heart (15, 16). Immune– fibroblast crosstalk also shifts over time. During the early response to injury, SPP1-high macrophages dominate. Later, reparative subsets expand. These include osteopontin-producing macrophages driven by the IL-10–STAT3–galectin-3 axis (17). They also include partially self- renewing resident-derived populations that limit adverse remodeling (18, 19). Together they shape the repair phase (20, 21). These states are best viewed as overlapping transcriptional programs rather than distinct lineages. So SPP1-high macrophages should not automatically be treated as separate from the reparative pool. Trajectory-based ligand–receptor inference also hints that SPP1-high macrophages may activate fibroblasts through CD44 and integrins (22). But this remains a computational prediction. It has not yet been shown to hold in functional experiments. Complementary single-cell studies have clarified the fibroblast states shaped by these signals. Koenig et al. (8) integrated single-cell and single-nucleus RNA-sequencing data from 45 human hearts and showed that fibroblasts diversify in disease into subpopulations marked by POSTN, THBS4, EDNRA and CCL2 that expand in failing hearts. Amrute et al. (7), multi-omic profiling healthy, acutely infarcted and chronically failing hearts, identified a disease- associated fibroblast trajectory that diverges into myofibroblast-like and pro-fibrotic populations; the latter resemble matrifibrocytes (4) and contribute to the POSTN+ rather than the myofibroblast lineage. These findings indicate that immune signals direct fibroblasts toward distinct activation states rather than acting on a uniform cell popula- tion. Similar single-cell and spatial studies in renal cell carcinoma and keloid fibrosis support the broader applicability of this analytical framework to immune–stromal organization across diseases (23, 24).
+
+Neutrophils, the first leukocytes recruited to the infarct, represent an additional and still under-mapped node of immune–fibroblast communication. The macrophage-mediated route is supported by depletion studies in mice: neutrophil depletion delayed healing and
+
+=== PAGE 3 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+increased fibrosis by polarizing macrophages toward a reparative, efferocytosis-competent phenotype (25), and NET-mediated macro- phage polarization similarly promotes adverse remodeling after MI (26). The direct route is supported independently. In patients with STEMI, NETs measured at the culprit site were associated with fibrocyte responses and adverse remodeling (27), and genetic ablation of PAD4-dependent NET formation protects aged mice from left ventricular interstitial collagen deposition and decline in cardiac function (28). Together, these findings indicate that neutrophils can shape fibroblast activation through both macrophage-dependent and macrophage-independent pathways, although the relative contribution of each route across the phases of infarct healing remains to be defined.
+
+2.2 Key ligand–receptor axes driving fibroblast activation
+
+Immune-derived ligands do not induce a single activated fibroblast state. Distinct signals drive distinct phenotypes. TGF-b– Smad2/3 signaling promotes differentiation into ACTA2+
+
+myofibroblasts specialized for contractile matrix production, a response confirmed by fibroblast-specific Smad2/3 deletion in mice (1, 29, 30). IL-1b–IL-1R signaling instead drives the emer- gence of FAP+/POSTN+ fibroblasts, which lineage tracing identifies as transcriptionally distinct from conventional myofibroblasts (7). Fibroblast responses further include inflammatory activation, pro- liferation, matrix production and matrix remodeling, and these outcomes should not be treated as interchangeable. Single-cell profiling of diseased human hearts has resolved discrete chemo- kine-expressing fibroblast states, including a CCL2+ population
+
+expanded in heart failure (8), single-nucleus RNA sequencing of the infarcted mouse heart has likewise resolved an inflammatory fibroblast cluster whose TAK1 dependence was established in isolated cardiac fibroblasts using bulk RNA sequencing and protein analysis (31). Spatial multi-omic mapping of the infarcted heart organizes these states into defined immune–fibroblast niches (3). The axes discussed below are therefore described together with the specific fibroblast response they are known or proposed to elicit.
+
+2.2.1 The IL-1b–IL-1R axis: a central inflammatory input
+
+The IL-1b–IL-1R axis has emerged as a central ligand–receptor pair driving post-infarction fibroblast activation. Amrute et al. (7) performed multi-omic profiling of human infarcted and chronically failing hearts and demonstrated that CCR2+ macrophages secrete IL-1b, which signals through IL-1R on cardiac fibroblasts to drive the emergence of FAP+/POSTN+ fibroblasts (Figure 1). Conditional deletion of IL-1b in CCR2+ monocytes/macrophages, conditional deletion of IL-1R in fibroblasts, and anti-IL-1b monoclonal anti- body treatment each reduced FAP+/POSTN+ fibroblast abundance, attenuated fibrosis, and improved cardiac function in mouse models of combined angiotensin II/phenylephrine infusion, establishing a requirement for this axis in that setting (7). Because these pertur- bations were not performed in infarct models, their extension to infarct healing remains an extrapolation supported so far by human spatial associations (3, 7).
+
+Mechanistically, IL-1b signaling activates NF-kB-dependent pathways in fibroblasts, promoting proliferation and extracellular
+
+FIGURE 1 Immune–fibroblast ligand–receptor crosstalk orchestrates cardiac fibroblast activation after myocardial infarction. (A) Spatial organization of immune–fibroblast communication niches in the infarcted heart. In the infarct core, CCR2+ monocyte-derived macrophages co-localize with FAP+/ POSTN+ activated fibroblasts, whereas in the remote myocardium, CCR2−resident macrophages associate with APOE+/AGT+ fibroblasts. (B) Key ligand–receptor axes and regulatory circuits of fibroblast activation after infarction. CCR2+ macrophages secrete IL-1b and TGF-b, which engage IL-1R (activating NF-kB) and TGFbR (activating Smad2/3) on cardiac fibroblasts to drive the FAP+/POSTN+ pro-fibrotic state and extracellular matrix (ECM) deposition. PDGF-C/D signaling from SPP1+ macrophages to fibroblasts (inferred from human spatial multi-omics) engages PDGFRa/b. Platelet-derived CXCL4 instructs the differentiation of SPP1+ macrophages, whose secreted SPP1 is predicted to engage CD44 on fibroblasts. Reparative macrophages clear apoptotic cardiomyocytes through GAS6–MERTK-mediated efferocytosis; the associated cytokine switch (reduced IL-1b and TNF-a, increased IL-10 and TGF-b) indirectly attenuates inflammatory fibroblast activation. Conversely, activated fibroblasts release CCL2, CXCL12 and IL-6 to recruit, retain and polarize monocytes that differentiate into macrophages, while macrophage-derived IL-1b, TNF-a and IL-6 feedback on fibroblasts, closing a proposed positive feedback loop; whether this loop operates in vivo as a single self-sustaining circuit remains to be tested. Solid arrows denote experimentally supported interactions; dashed arrows denote inferred or indirect effects.
+
+=== PAGE 4 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+matrix gene expression. In parallel, TGF-b, also supplied by macrophages in the infarcted heart (1, 3), activates Smad3-depen- dent pathways in fibroblasts that facilitate migration, myofibroblast transdifferentiation, and collagen synthesis. Macrophage-derived IL-6 acts on neighboring cells in a paracrine manner, and selective blockade of IL-6 trans-signaling attenuated inflammatory infiltra- tion and adverse remodeling after reperfused MI (32), supporting a contribution of IL-6 signaling to the fibrotic network, although its specific action on fibroblast STAT3 in vivo remains to be isolated (1, 6). Clinical evidence points in the same direction. In the CANTOS trial, canakinumab reduced recurrent cardiovascular events in atherosclerotic patients with residual inflammatory risk (33). That trial was not designed to measure post-infarction fibrosis or macrophage–fibroblast signaling. Separately, anakinra has been tested in small early-phase trials. The settings included prevention of adverse remodeling after acute MI and recently decompensated heart failure (34, 35). Results were encouraging on inflammatory markers and exploratory imaging endpoints. But there is no definitive evidence that Anakinra regresses fibrosis.
+
+2.2.2 The SPP1–CD44/integrin axis
+
+Osteopontin is a matricellular glycoprotein highly expressed by activated macrophages and implicated in tissue repair and fibrosis across multiple organs. SPP1-high macrophages are a conserved feature of the post-MI microenvironment, enriched early after injury and declining during the fibrotic transition (20, 21). A recent study identified CXCL4, released largely by platelets, as a master instructor of profibrotic SPP1+ macrophage differentiation, and showed that loss of CXCL4 ameliorated fibrosis after both heart and kidney injury, highlighting platelets as unexpected upstream regulators of this axis (36). SPP1 signals through multiple receptors, including CD44 and integrins, promoting fibroblast chemotaxis, activation, and extracellular matrix production (22, 37).
+
+Loss-of-function studies illustrate the context-dependent roles of osteopontin across cardiac disease models: osteopontin deficiency attenuates fibrosis and pathological remodeling in angiotensin II- induced cardiac hypertrophy (37), whereas osteopontin-producing reparative macrophages are required for optimal healing after MI (17); therapeutic SPP1 silencing in TREM2+ cardiac macrophages similarly suppresses atrial fibrillation in preclinical models (38). Within the post-MI heart, the interpretation of these findings requires care. Shirakawa et al. showed that the IL-10–STAT3–galectin-3 axis drives SPP1 expression in reparative CD206+ macrophages, and that SPP1 deficiency did not prevent the emergence of galectin-3hi CD206+
+
+macrophages but reduced collagen expression and impaired healing (17). SPP1 therefore marks and supports a reparative macrophage program rather than initiating inflammatory polarization. Whether sustained SPP1 expression causally maintains a profibrotic macrophage state, or merely marks macrophages already committed to that program, remains unresolved (17, 22).
+
+2.2.3 The TGF-b–TGFbR and PDGF–PDGFR axes
+
+TGF-b is the canonical pro-fibrotic cytokine in cardiac remod- eling, with roles in the infarcted heart established over decades of
+
+mechanistic work (29). Cardiac fibroblasts express TGFbR1/2, and TGF-b, produced in the injured heart by macrophages among other cellular sources, as shown by human spatial multi-omic mapping (1, 3), drives Smad2/3-dependent transdifferentiation into a-SMA+
+
+myofibroblasts, collagen synthesis, and extracellular matrix cross- linking (1, 29). The PDGF system provides complementary mito- genic signals. In human infarcts, spatial multi-omic analysis de- tected increased PDGF-C and PDGF-D signaling from SPP1+
+
+macrophages to fibroblasts in ischemic samples (3). In mice, PDGF-B/PDGFRa/b signaling is induced in healing infarcts, where receptor-level blockade reduces collagen deposition but impairs vascular maturation, indicating that mitogenic signals are tightly coupled to vascular repair (39), and genetic reduction of PDGFRa+ fibroblasts is tolerated at baseline while attenuating injury-induced matrix deposition (40). Together, these axes illus- trate a recurrent logic: a differentiation signal plus a mitogenic signal jointly convert a quiescent fibroblast into an expanding pool of matrix-producing effectors (1). In addition, macrophage-derived CCL24 promotes cardiac fibrosis through fibroblast CCR3, a direct chemokine-receptor axis linking myeloid cells to fibroblast recruit- ment in pressure-overload heart failure (41).
+
+2.2.4 The GAS6–MERTK axis: resolution-phase control of fibroblast activation
+
+The receptor tyrosine kinase MERTK and its ligand GAS6 play essential roles in macrophage efferocytosis and resolution of in- flammation. MERTK acts on macrophages, not on fibroblasts. So its influence on fibroblast activation is indirect. It works through the cytokine switch that comes with efferocytosis. During this switch, IL-1b and TNF-a fall, while IL-10 and TGF-b rise (42, 43). In the post-MI heart, MERTK on reparative macrophages is required for timely clearance of apoptotic cardiomyocytes, which in turn pro- motes an anti-inflammatory cytokine switch and facilitates fibro- blast-mediated tissue repair (42, 44). Loss of MERTK function leads to defective efferocytosis, secondary necrosis, and sustained pro- inflammatory signaling that perpetuates fibroblast activation, and ADAM17-mediated cleavage of MERTK during ischemia– reperfusion similarly compromises repair (43, 44). The efferocytosis axis extends beyond MERTK: macrophage AXL, a related TAM (tumor-associated macrophage)-family receptor tyrosine kinase, promotes inflammation rather than resolution after reperfused infarction (45). Efferocytosis-associated receptors are therefore not uniformly reparative and must be targeted with receptor- level precision.
+
+2.2.5 Bidirectional signaling: fibroblasts as immune regulators
+
+Activated cardiac fibroblasts themselves express immune-regu- lating ligands with distinct functions. CCL2 recruits CCR2+ mono- cytes, CXCL12 promotes retention of CXCR4+ myeloid cells, IL-6 acts on both myeloid cells and fibroblasts, and colony-stimulating factors support macrophage survival and differentiation (1, 46). Fibroblasts activated by pressure overload express CCL2 and recruit inflammatory Ly6Chi monocytes, a function demonstrated by
+
+=== PAGE 5 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+fibroblast-specific deletion of the NF-kB activator IKKb (47). Consistently, IL-1b blockade reduced CCL2 expression in fibro- blasts in the study that established the IL-1b axis (7). In the infarct model, fibroblast-specific deletion of TAK1, which propagates IL- 1b and TNF-a signaling, reduces immune cell recruitment after non-reperfused MI in male mice, whereas it did not alter remod- eling in pressure overload (31). Through these outputs fibroblasts can reinforce monocyte recruitment and macrophage polarization. Indeed, a complete self-amplifying fibroblast–macrophage signaling circuit has been identified in the infarcted heart. Within this cascade, macrophage-derived IFN-b triggers STAT1 signaling in fibroblasts to drive secretion of CCL2, CCL7 and CCL12; these chemokines recruit additional IFN-b-expressing macrophages (48), a finding also observed during in vivo cardiac reprogramming. Whether the IL-1b- and IL-6-centered loop highlighted here operates with the same circularity as a single circuit in vivo remains to be tested. Fibroblast-derived matrix remodeling products can also engage Toll-like receptors on macrophages and amplify immune activation (1). This bidirectional architecture has thera- peutic implications: interrupting a single direction of the loop may suffice to break the cycle when immune cells dominate early after injury, whereas established fibrosis may require simultaneous targeting of both directions—a concept paralleled by the co-target- ing of TAMs and CAFs in oncology (10).
+
+2.3 Cardiac fibroblasts versus cancer- associated fibroblasts: convergent mechanisms, divergent outcomes
+
+2.3.1 Shared molecular circuitry
+
+The parallels between cardiac fibrosis and tumor stroma are striking at the molecular level. Both contexts feature SPP1+ mac- rophages as key sources of pro-fibrotic ligands; FAP+ FSP1+
+
+activated fibroblasts as the effector population; TGF-b and IL-1b as central regulatory cytokines; and spatial co-localization of immune and fibroblast populations within defined niches (3, 10, 12). In colorectal cancer, spatial transcriptomics has revealed that SPP1+ macrophages and FAP+ FSP1+ CAFs form co-dependent niches that promote tumor invasion and immune evasion (12)—a cellular architecture remarkably similar to the CCR2+ macrophage– FAP+/POSTN+ fibroblast niche in the infarcted heart. Single-cell atlases of colorectal cancer and hepatocellular carcinoma, together with single-cell dissection of the cirrhotic liver, confirm that myeloid–stromal cellular niches are a general organizing principle of both injured and neoplastic tissues (13, 49, 50).
+
+CAF heterogeneity itself mirrors the emerging taxonomy of activated cardiac fibroblasts. In pancreatic cancer, inflammatory fibroblasts and myofibroblastic CAFs represent distinct functional states with different spatial distributions and secretomes (51), just as the post-MI heart harbors parallel myofibroblast and matrifibrocyte-like populations (4, 8). Both fields have therefore converged on the same conceptual framework: fibroblast activation is a spectrum of states shaped by the local ligand environment rather than a single binary transition (10, 11). Recent work on CAF plasticity in gastric cancer further shows that CAF states are
+
+dynamically remodeled by disease-associated signals and can con- tribute to therapeutic resistance, reinforcing the view that CAF identity is context-dependent rather than fixed (52). Metabolic programs, particularly lipid metabolism, can further couple CAF states to immune escape in the tumor microenvironment, suggest- ing that conserved ligand–receptor circuitry may be modulated by local nutrient and metabolic conditions (53). Recent studies further show that FAPa+ CAFs are closely integrated with immunoregu- latory tumor microenvironments (54), that the spatial positioning and matrix programs of CAFs can promote T-cell exclusion in human tumors (55), and that broader CAF–immune-cell crosstalk contributes to tumor immune regulation and therapeutic resistance (56). Certain aspects of this comparison are context-dependent. In pancreatic cancer, IL-1b-driven JAK/STAT signaling and TGF-b antagonize one another to generate inflammatory versus myofibroblastic CAF states (51, 57), indicating that the same ligands can yield distinct fibroblast programs depending on their balance. Conversely, depletion of CAFs can accelerate tumor progression and reduce survival, demonstrating that stromal populations may also restrain disease (58). A comparable antagonism between IL-1b- driven inflammatory activation and TGF-b-driven myofibroblast differentiation has been described in the injured heart (7, 29), but whether it controls fibroblast fate in the same manner remains unknown. Table 1 summarizes the principal ligand–receptor axes shared between the two settings.
+
+2.3.2 Critical divergences: temporal regulation and outcomes
+
+However, key differences exist. In the infarcted heart, fibroblast activation is adaptive at first. The scar it creates is necessary and stays as a stable structure containing long-lived matrifibrocyte-like cells (4). What normally resolves is the inflammatory drive. This happens through MERTK-mediated efferocytosis, IL-10 produc- tion, and macrophage polarization toward a reparative phenotype (1, 17). Together, these processes tone down fibroblast activity without erasing it. Maladaptive fibrosis appears when this attenu- ation fails in the surviving myocardium. In tumors, the opposite is true. Stromal activation is kept alive by persistent oncogenic and inflammatory signals (10). The TGF-b-driven ECM stiffening that is beneficial in cardiac wound healing becomes pathological in cancer by creating a physical barrier to T-cell infiltration (55), so identical molecular machinery yields opposite outcomes depending on whether the initiating injury is self-limiting or sustained.
+
+Furthermore, the therapeutic implications of targeting shared ligand–receptor axes differ fundamentally between the two contexts. In cardiac fibrosis, anti-IL-1b therapy has shown benefit in pre- clinical models (7), and canakinumab reduced recurrent cardiovas- cular events clinically (33), although event reduction should not be equated with antifibrotic efficacy against established myocardial fibrosis. In cancer, the same approach aims to disrupt the TAM– CAF axis and sensitize tumors to immunotherapy (54, 56). The most direct example of cross-pollination concerns fibroblast deple- tion: FAP-targeted CAR-T cells, originally developed to deplete CAFs and remodel tumor stroma (59), were repurposed for cardiac fibrosis, where FAP-directed engineered T cells reduced fibrosis and
+
+=== PAGE 6 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+TABLE 1 Comparison of key immune–fibroblast ligand–receptor axes in post-infarction cardiac fibrosis vs. cancer-associated fibroblast activation.
+
+Cardiac fibrosis (post-MI): findings and experimental
+
+Axis Sender →
+
+receiver
+
+context
+
+IL-1b required for expansion of FAP+/POSTN+ fibroblasts; conditional ligand and receptor deletion plus anti-IL-1b antibody in angiotensin II/phenylephrine- infusion mice; human spatial co- localization in infarct core (3, 7)
+
+CAF context Convergence/
+
+Evidence strength
+
+divergence
+
+(cardiac)
+
+TAM-derived IL-1b drives an inflammatory CAF program; antagonized by TGF-b-driven myofibroblastic differentiation (51, 57)
+
+CCR2+
+
+IL-1b–IL-1R
+
+macrophage → fibroblast
+
+SPP1–CD44/integrin signaling inferred from trajectory and spatial analyses; osteopontin-producing reparative macrophages (IL-10– STAT3 axis) required for optimal repair (17, 20–22)
+
+Partially convergent: myeloid→fibroblast direction conserved; downstream fibroblast programs context- dependent (51, 57)
+
+Strong in vivo perturbation, but in pressure-overload rather than infarct models; human evidence observational (3, 7)
+
+Moderate: computational inference and spatial association; no direct ligand-receptor perturbation in infarct models (17, 20, 22)
+
+SPP1+ TAMs →FAP+
+
+Similar cellular pairing; functional outcomes context-dependent (repair- supportive vs niche- forming)
+
+FSP1+ CAFs; immunosuppressive stromal niches in colorectal and other solid tumors (12, 13)
+
+SPP1-high macrophage → cardiac fibroblast
+
+SPP1–CD44/ integrin
+
+Smad2/3-dependent myofibroblast transdifferentiation, collagen synthesis and matrix cross-linking; established over decades of mechanistic work (1, 29)
+
+Convergent mechanism, divergent outcome: inflammatory drive resolves and scar persists in the heart, whereas CAF-driven stroma sustains tumor progression (4)
+
+TAM- and tumor-cell- derived TGF-b →CAF activation, ECM stiffening and immune exclusion (10, 55)
+
+Macrophage and other sources → fibroblast
+
+TGF-b– TGFbR
+
+Human infarcts: increased PDGF-C/ D signaling from SPP1+
+
+Strong: genetic and pharmacologic evidence across models (1, 29)
+
+Partially convergent: mitogenic and perivascular signals conserved; cardiac role constrained by vascular maturation requirements (39)
+
+Tumor-derived PDGF → stromal fibroblast recruitment and perivascular niche formation (11)
+
+Induced in healing infarcts →PDGFRa+/b+
+
+macrophages to fibroblasts (3); murine healing infarcts: PDGF-B/ PDGFRa/b induced, receptor blockade reduces collagen but impairs vascular maturation (39)
+
+PDGF– PDGFRa/b
+
+fibroblast and perivascular cells
+
+Efferocytosis-dependent resolution; MERTK acts on macrophages, curbing inflammatory fibroblast activation via the efferocytosis cytokine switch; ADAM17 cleavage compromises repair (42–44)
+
+Macrophage → macrophage (autocrine); indirect effect on fibroblasts
+
+Moderate-strong: human spatial inference plus murine receptor-level blockade (3, 39)
+
+MERTK on TAMs mediates efferocytosis of apoptotic tumor cells and may promote immune tolerance (68)
+
+GAS6– MERTK
+
+improved cardiac function in mouse models of cardiac injury (60); in vivo-generated CAR-T cells (61) and CD248-targeted BBIR-T cells that selectively eliminate late-activated cardiac fibroblasts (62) have further extended this approach, highlighting the translational value of the immune–fibroblast ligand–receptor framework.
+
+3 Therapeutic implications: targeting immune–fibroblast ligand–receptor axes
+
+3.1 Repurposing conserved axis-directed therapies
+
+The convergence of cardiac fibrosis and CAF biology on shared ligand–receptor axes suggests several actionable therapeutic strate- gies. First, anti-IL-1b agents could be repurposed for post-infarction fibrosis. Canakinumab reduced recurrent cardiovascular events and anakinra has been tested in early-phase studies after acute MI (33– 35), but no trial has used fibrosis-specific endpoints, so whether stage-stratified blockade modifies the fibroblast response itself remains untested. The remaining challenges are to define the
+
+Divergent: resolution-phase signal in the heart vs potential immune evasion in tumors
+
+Moderate: in vivo myeloid MERTK studies; fibroblast coupling indirect (42, 44)
+
+therapeutic window relative to infarct age, the dose that preserves scar integrity, and fibrosis-specific outcome measures (7). Evidence from pulmonary fibrosis indicates that macrophage-restricted se- cretin-receptor blockade can attenuate fibrotic remodeling, illus- trating the therapeutic value of cell-selective receptor modulation in another organ system (63). Second, fibroblast-depleting cell thera- pies—FAP-targeted or CD248-targeted CAR-T cells—can be adapted from oncology to cardiology (59–62); recent single-cell mapping identifies CD248 as a marker of late-activated cardiac fibroblasts and an organizer of immune–fibroblast interactions, providing a mechanistic and theranostic entry point for such approaches (64). Third, SPP1-neutralizing antibodies or SPP1- directed RNA silencing warrant evaluation for post-MI fibrosis, supported by preclinical studies in cardiac injury and atrial fibril- lation (36, 38). Fourth, MERTK agonists or strategies preventing its ADAM17-mediated cleavage could accelerate the transition from inflammatory to reparative macrophage states (43, 44).
+
+3.2 Biomarkers and therapeutic timing
+
+Beyond therapy, the ligand–receptor framework offers a ratio- nale for patient stratification and intervention timing. Circulating components of these axes—such as osteopontin, a validated
+
+=== PAGE 7 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+prognostic biomarker in chronic heart failure (65), and galectin-3 (1, 17)—may serve as surrogates of ongoing immune–fibroblast crosstalk and help identify patients with active pro-fibrotic signal- ing. Timing is equally decisive: preclinical evidence suggests that IL- 1b blockade is most effective during the inflammatory phase, before the FAP+/POSTN+ fibroblast state becomes entrenched, whereas fibroblast-depleting cell therapies target established fibrosis (7, 62); the optimal clinical timing has not been tested. Importantly, systemic inhibition of shared axes carries predictable on-target risks, as illustrated by dose-limiting toxicities encountered with global TGF-b pathway blockade in oncology trials (10), reinforcing the need for tissue-specific delivery.
+
+4 Future perspectives
+
+4.1 Temporal switches of resolution versus persistence
+
+The explicit comparison with CAF biology reveals that cardiac fibrosis and tumor stroma share more mechanistic commonalities than previously appreciated, but the critical divergence lies in temporal regulation. The inflammatory stimulus that drives cardiac fibroblast activation is self-limiting; the response normally transitioning from inflammation to repair and resolution, whereas tumor stroma is characterized by persistent, self-reinforcing activa- tion (1, 10). The infarct scar itself persists; what differs is whether the immune–fibroblast signaling that generates matrix remains active. Identifying the molecular switches that determine whether fibroblast activation resolves or persists may enable reprogramming of path- ological fibrosis toward a regenerative outcome. Candidate switches include efferocytosis-dependent macrophage reprogramming, the balance between IL-10-driven reparative and IL-1b-driven inflam- matory signals, and the availability of resolving ligands such as GAS6 (17, 44). Whether any single switch suffices, or whether coordinated multi-axis intervention is required, remains an open question of direct therapeutic relevance.
+
+production in the infarct lacks cell-type-specific loss-of-function support, and IL-1b perturbation has been performed in pressure- overload rather than infarct models. Future validation efforts should therefore combine refined co-culture and organoid systems with in vivo genetic models, including lineage-tracing of fibroblast progen- itors (5) and of resident versus recruited macrophage subsets (18, 19).
+
+4.3 Outstanding questions
+
+Several critical knowledge gaps persist in current research. First, it remains incompletely defined whether immune-fibroblast ligand- receptor networks uncovered in myocardial infarction are con- served across other non-neoplastic cardiac diseases. Preliminary data from heart failure with preserved ejection fraction nevertheless indicate partial overlap in fibroblast-activation programs among these pathological conditions (9). Second, lineage-tracing experi- ments covering successive disease stages are needed to disentangle the respective functional contributions of tissue-resident and monocyte-recruited macrophages to distinct ligand-receptor axes within the human heart (18, 19). Third, because cultured human fibroblasts fail to recapitulate disease-associated states (7), human- derived platforms such as immune-fibroblast co-culture assemblies and cardiac organoids are needed before clinical translation. Fourth, sex- and age-dependent modulators governing immune-fibroblast crosstalk have yet to be systematically investigated, even though clinical observations have established sexual dimorphism in patient outcomes following myocardial infarction. Fifth, how hypoxia modifies immune–fibroblast ligand–receptor communication in infarcted and tumorous tissue remains open.
+
+5 Conclusion
+
+4.2 Validating computationally inferred axes in vivo
+
+Many of the ligand–receptor axes discussed here were first nominated by computational inference tools such as CellChat and NicheNet (66, 67), which predict intercellular communication from single-cell transcriptomes but cannot by themselves establish cau- sality. The most convincing studies have therefore combined spatial co-localization with bidirectional genetic perturbation, conditional deletion of the ligand in immune cells and of the receptor in fibroblasts, as performed for the IL-1b–IL-1R axis, providing gold-standard evidence that a given ligand–receptor pair controls fibroblast phenotype in vivo (7). Several axes have not yet reached this standard: the SPP1–CD44/integrin axis rests on computational and spatial evidence, the macrophage contribution to TGF-b
+
+Immune–fibroblast ligand–receptor crosstalk is a central regu- latory principle of post-infarction cardiac remodeling. Single-cell and spatial multi-omic technologies now enable mechanistic map- ping of the tissue niches and signaling networks that coordinate immune-driven fibroblast activation. The co-localization of CCR2+
+
+macrophages with FAP+/POSTN+ fibroblasts in the infarct core provides anatomical evidence for niche-specific signaling (3, 7). Rather than occurring autonomously or uniformly, fibroblast acti- vation is shaped by immune-derived ligands acting through the IL-1b–IL-1R, SPP1–CD44, TGF-b–TGFbR, PDGF–PDGFRa/b, and GAS6–MERTK axes, directing fibroblasts toward distinct myofibroblast or matrifibrocyte-like states (4, 7). Fibrosis should therefore be understood and treated as a property of the immune– fibroblast interactome rather than of any single pathway. This framework also reveals important parallels with cancer-associated fibroblast biology, including SPP1+ macrophage–FAP+ fibroblast niches, shared regulatory cytokines, and therapeutic vulnerabilities. However, the immune stimulus that drives post-infarction fibro- blast activation is time-limited and normally attenuates after scar
+
+=== PAGE 8 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+formation, whereas tumor stroma is sustained by persistent, self- amplifying activation. This distinction determines therapeutic timing and safety. Future studies should prioritize genetic validation of inferred ligand–receptor axes, lineage-resolved profiling of immune and fibroblast subsets, and biomarker-stratified trials of anti-cytokine and fibroblast-directed therapies.
+
+Author contributions
+
+HL: Visualization, Writing – original draft, Conceptualization, Writing – review & editing. X-lT: Writing – review & editing, Writing – original draft. D-mS: Writing – review & editing. Y-bH: Writing – review & editing. L-zZ: Writing – review & editing.
+
+Funding
+
+The author(s) declared that financial support was not received for this work and/or its publication.
+
+Acknowledgments
+
+We utilized the Figdraw online platform (https://www.figdraw.com/) to create the figure in this manuscript and extend our heartfelt thanks for the support and functionality it offers.
+
+References
+
+1. Hilgendorf I, Frantz S, Frangogiannis NG. Repair of the infarcted heart: Cellular effectors, molecular mechanisms and therapeutic opportunities. Circ Res. (2024) 134:1718–51. doi: 10.1161/circresaha.124.323658
+
+2. Prabhu SD, Frangogiannis NG. The biological basis for cardiac repair after myocardial infarction: From inflammation to fibrosis. Circ Res. (2016) 119:91–112. doi: 10.1161/circresaha.116.303577
+
+3. Kuppe C, Ramirez Flores RO, Li Z, Hayat S, Levinson RT, Liao X, et al. Spatial multi- omic map of human myocardial infarction. Nature. (2022) 608:766–77. doi: 10.1038/ s41586-022-05060-x
+
+4. Fu X, Khalil H, Kanisicak O, Boyer JG, Vagnozzi RJ, Maliken BD, et al. Specialized fibroblast differentiated states underlie scar formation in the infarcted mouse heart. J Clin Invest. (2018) 128:2127–43. doi: 10.1172/jci98215
+
+5. Kramann R, Schneider RK, DiRocco DP, Machado F, Fleig S, Bondzie PA, et al. Perivascular Gli1+ progenitors are key contributors to injury-induced organ fibrosis. Cell Stem Cell. (2015) 16:51–66. doi: 10.1016/j.stem.2014.11.004
+
+6. Jian Y, Zhou X, Shan W, Chen C, Ge W, Cui J, et al. Crosstalk between macrophages and cardiac cells after myocardial infarction. Cell Commun Signal. (2023) 21:109. doi: 10.1186/s12964-023-01105-4
+
+7. Amrute JM, Luo X, Penna V, Yang S, Yamawaki T, Hayat S, et al. Targeting immune-fibroblast cell communication in heart failure. Nature. (2024) 635:423–33. doi: 10.1038/s41586-024-08008-5
+
+8. Koenig AL, Shchukina I, Amrute J, Andhey PS, Zaitsev K, Lai L, et al. Single-cell transcriptomics reveals cell-type-specific diversification in human heart failure. Nat Cardiovasc Res. (2022) 1:263–80. doi: 10.1038/s44161-022-00028-6
+
+9. Lanzer JD, Wienecke LM, Ramirez Flores RO, Zylla MM, Kley C, Hartmann N, et al. Single-cell transcriptomics reveal distinctive patterns of fibroblast activation in heart failure with preserved ejection fraction. Basic Res Cardiol. (2024) 119:1001–28. doi: 10.1007/s00395-024-01074-w
+
+Conflict of interest
+
+The author(s) declared that this work was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.
+
+Generative AI statement
+
+The author(s) declared that generative AI was used in the creation of this manuscript. The authors utilized DeepSeek-V4-Flash and ChatGPT- 5.6 to assist with language refinement during the preparation of this work. All content was subsequently reviewed and revised by the authors, who take full responsibility for the final version of the publication.
+
+Any alternative text (alt text) provided alongside figures in this article has been generated by Frontiers with the support of artificial intelligence and reasonable efforts have been made to ensure accuracy, including review by the authors wherever possible. If you identify any issues, please contact us.
+
+Publisher’s note
+
+All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+10. Sahai E, Astsaturov I, Cukierman E, DeNardo DG, Egeblad M, Evans RM, et al. A framework for advancing our understanding of cancer-associated fibroblasts. Nat Rev Cancer. (2020) 20:174–86. doi: 10.1038/s41568-019-0238-1
+
+11. BiffiG, Tuveson DA. Diversity and biology of cancer-associated fibroblasts. Physiol Rev. (2021) 101:147–76. doi: 10.1152/physrev.00048.2019
+
+12. Qi J, Sun H, Zhang Y, Wang Z, Xun Z, Li Z, et al. Single-cell and spatial analysis reveal interaction of Fap(+) fibroblasts and Spp1(+) macrophages in colorectal cancer. Nat Commun. (2022) 13:1742. doi: 10.1038/s41467-022-29366-6
+
+13. Zhang Q, He Y, Luo N, Patel SJ, Han Y, Gao R, et al. Landscape and dynamics of single immune cells in hepatocellular carcinoma. Cell. (2019) 179:829–845.e20. doi: 10.1016/j.cell.2019.10.003
+
+14. Bajpai G, Bredemeyer A, Li W, Zaitsev K, Koenig AL, Lokshina I, et al. Tissue resident Ccr2- and Ccr2+ cardiac macrophages differentially orchestrate monocyte recruitment and fate specification following myocardial injury. Circ Res. (2019) 124:263–78. doi: 10.1161/CIRCRESAHA.118.314028
+
+15. Litviňuková M, Talavera-López C, Maatz H, Reichart D, Worth CL, Lindberg EL, et al. Cells of the adult human heart. Nature. (2020) 588:466–72. doi: 10.1038/s41586- 020-2797-4
+
+16. Kanemaru K, Cranley J, Muraro D, Miranda AMA, Ho SY, Wilbrey-Clark A, et al. Spatially resolved multiomics of human cardiac niches. Nature. (2023) 619:801–10. doi: 10.1038/s41586-023-06311-1
+
+17. Shirakawa K, Endo J, Kataoka M, Katsumata Y, Yoshida N, Yamamoto T, et al. Il (interleukin)-10-Stat3-Galectin-3 axis is essential for osteopontin-producing reparative macrophage polarization after myocardial infarction. Circulation. (2018) 138:2021–35. doi: 10.1161/circulationaha.118.035047
+
+18. Dick SA, Macklin JA, Nejat S, Momen A, Clemente-Casares X, AlthagafiMG, et al. Self-renewing resident cardiac macrophages limit adverse remodeling following myo- cardial infarction. Nat Immunol. (2019) 20:29–39. doi: 10.1038/s41590-018-0272-2
+
+=== PAGE 9 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+19. Zaman R, Epelman S. Resident cardiac macrophages: Heterogeneity and function in health and disease. Immunity. (2022) 55:1549–63. doi: 10.1016/j.immuni.2022. 08.009
+
+20. Jin K, Gao S, Yang P, Guo R, Li D, Zhang Y, et al. Single-cell RNA sequencing reveals the temporal diversity and dynamics of cardiac immunity after myocardial infarction. Small Methods. (2022) 6:2100752. doi: 10.1002/smtd.202100752
+
+21. Rizzo G, Gropper J, Piollet M, Vafadarnejad E, Rizakou A, Bandi SR, et al. Dynamics of monocyte-derived macrophage diversity in experimental myocardial infarction. Cardiovasc Res. (2023) 119:772–85. doi: 10.1093/cvr/cvac113
+
+22. Ke D, Cao M, Ni J, Yuan Y, Deng J, Chen S, et al. Macrophage and fibroblast trajectory inference and crosstalk analysis during myocardial infarction using inte- grated single-cell transcriptomic datasets. J Transl Med. (2024) 22:560. doi: 10.1186/ s12967-024-05353-x
+
+23. Li S, Zhou X, Feng H, Huang K, Chen M, Lin M, et al. Deciphering the immunomodulatory function of Gsn (+) inflammatory cancer-associated fibroblasts in renal cell carcinoma immunotherapy: Insights from pan-cancer single-cell landscape and spatial transcriptomics analysis. Cell Prolif. (2025) 58:e70062. doi: 10.1111/ cpr.70062
+
+24. Zhao S, Xie J, Zhang Q, Ni T, Lin J, Gao W, et al. New anti-fibrotic strategies for keloids: Insights from single-cell multi-omics. Cell Prolif. (2025) 58:e13818. doi: 10.1111/cpr.13818
+
+25. Horckmans M, Ring L, Duchene J, Santovito D, Schloss MJ, Drechsler M, et al. Neutrophils orchestrate post-myocardial infarction healing by polarizing macrophages towards a reparative phenotype. Eur Heart J. (2017) 38:187–97. doi: 10.1093/eurheartj/ ehw002
+
+26. Wei X, Zou S, Xie Z, Wang Z, Huang N, Cen Z, et al. Edil3 deficiency ameliorates adverse cardiac remodelling by neutrophil extracellular traps (NET)-mediated macro- phage polarization. Cardiovasc Res. (2022) 118:2179–95. doi: 10.1093/cvr/cvab269
+
+27. Hofbauer TM, Mangold A, Scherz T, Seidl V, Panzenböck A, Ondracek AS, et al. Neutrophil extracellular traps and fibrocytes in ST-segment elevation myocardial infarction. Basic Res Cardiol. (2019) 114:33. doi: 10.1007/s00395-019-0740-3
+
+28. Martinod K, Witsch T, Erpenbeck L, Savchenko A, Hayashi H, Cherpokova D, et al. Peptidylarginine deiminase 4 promotes age-related organ fibrosis. J Exp Med. (2017) 214:439–58. doi: 10.1084/jem.20160530
+
+29. Bujak M, Frangogiannis NG. The role of Tgf-b signaling in myocardial infarction and cardiac remodeling. Cardiovasc Res. (2007) 74:184–95. doi: 10.1016/ j.cardiores.2006.10.002
+
+30. Khalil H, Kanisicak O, Prasad V, Correll RN, Fu X, Schips T, et al. Fibroblast- specific Tgf-b-Smad2/3 signaling underlies cardiac fibrosis. J Clin Invest. (2017) 127:3770–83. doi: 10.1172/jci94753
+
+31. Nguyen DC, Stephan JK, Luque LG, Brainard RE, Brittian KR, Wells CK, et al. Tak1 drives inflammatory fibroblast acquisition and shapes myocardial infarction responses in male mice. Nat Commun. (2026) 17:6861. doi: 10.1038/ s41467-026-73646-4
+
+32. George MJ, Jasmin NH, Cummings VT, Richard-Loendt A, Launchbury F, Woollard K, et al. Selective interleukin-6 trans-signaling blockade is more effective than panantagonism in reperfused myocardial infarction. JACC Basic Transl Sci. (2021) 6:431–43. doi: 10.1016/j.jacbts.2021.01.013
+
+33. Ridker PM, Everett BM, Thuren T, MacFadyen JG, Chang WH, Ballantyne C, et al. Antiinflammatory therapy with canakinumab for atherosclerotic disease. N Engl J Med. (2017) 377:1119–31. doi: 10.1056/NEJMoa1707914
+
+34. Abbate A, Kontos MC, Grizzard JD, Biondi-Zoccai GGL, Van Tassell BW, Robati R, et al. Interleukin-1 blockade with anakinra to prevent adverse cardiac remodeling after acute myocardial infarction (Virginia Commonwealth University Anakinra Remodeling Trial [VCU-ART] pilot study). Am J Cardiol. (2010) 105:1371–1377.e1. doi: 10.1016/j.amjcard.2009.12.059
+
+35. Van Tassell BW, Canada J, Carbone S, Trankle C, Buckley L, Oddi Erdle C, et al. Interleukin-1 blockade in recently decompensated systolic heart failure: Results from REDHART (Recently Decompensated Heart Failure Anakinra Response Trial). Circulation: Heart Failure. (2017) 10:e004373. doi: 10.1161/CIRCHEARTFAILURE.117.004373
+
+36. Hoeft K, Schaefer GJL, Kim H, Schumacher D, Bleckwehl T, Long Q, et al. Platelet- instructed Spp1+ macrophages drive myofibroblast activation in fibrosis in a Cxcl4- dependent manner. Cell Rep. (2023) 42:112131. doi: 10.1016/j.celrep.2023.112131
+
+37. Matsui Y, Jia N, Okamoto H, Kon S, Onozuka H, Akino M, et al. Role of osteopontin in cardiac fibrosis and remodeling in angiotensin II-induced cardiac hypertrophy. Hypertension. (2004) 43:1195–201. doi: 10.1161/01.HYP.0000128621.68160.dd
+
+38. Momin N, Pabel S, Rudra A, Kumowski N, Lee IH, Seung H, et al. Therapeutic Spp1 silencing in Trem2(+) cardiac macrophages suppresses atrial fibrillation. Nat Cardiovasc Res. (2026) 5:423–38. doi: 10.1038/s44161-026-00806-6
+
+39. Zymek P, Bujak M, Chatila K, Cieslak A, Thakker G, Entman ML, et al. The role of platelet-derived growth factor signaling in healing myocardial infarcts. JACC. (2006) 48:2315–23. doi: 10.1016/j.jacc.2006.07.060
+
+40. Kuwabara JT, Hara A, Bhutada S, Gojanovich GS, Chen J, Hokutan K, et al. Consequences of Pdgfra+ fibroblast reduction in adult murine hearts. eLife. (2022) 11: e69854. doi: 10.7554/eLife.69854
+
+41. Parthiban P, Barrow F, Wang H, Chalise U, Araujo N, Souza-Neto F, et al. Macrophage-derived Ccl24 promotes cardiac fibrosis via fibroblast Ccr3. Circ Res. (2025) 137:1140–56. doi: 10.1161/CIRCRESAHA.125.326599
+
+42. Wan E, Yeap XY, Dehn S, Terry R, Novak M, Zhang S, et al. Enhanced efferocytosis of apoptotic cardiomyocytes through myeloid-epithelial-reproductive tyrosine kinase links acute inflammation resolution to cardiac repair after infarction. Circ Res. (2013) 113:1004–12. doi: 10.1161/circresaha.113.301198
+
+43. Wynn TA, Vannella KM. Macrophages in tissue repair, regeneration, and fibrosis. Immunity. (2016) 44:450–62. doi: 10.1016/j.immuni.2016.02.015
+
+44. DeBerge M, Yeap XY, Dehn S, Zhang S, Grigoryeva L, Misener S, et al. Mertk cleavage on resident cardiac macrophages compromises repair after myocardial ischemia reperfusion injury. Circ Res. (2017) 121:930–40. doi: 10.1161/ CIRCRESAHA.117.311327
+
+45. DeBerge M, Glinton K, Subramanian M, Wilsbacher LD, Rothlin CV, Tabas I, et al. Macrophage Axl receptor tyrosine kinase inflames the heart after reperfused myocar- dial infarction. J Clin Invest. (2021) 131:e139576. doi: 10.1172/JCI139576
+
+46. Davidson S, Coles M, Thomas T, Kollias G, Ludewig B, Turley S, et al. Fibroblasts as immune regulators in infection, inflammation and cancer. Nat Rev Immunol. (2021) 21:704–17. doi: 10.1038/s41577-021-00540-z
+
+47. Abe H, Tanada Y, Omiya S, Podaru MN, Murakawa T, Ito J, et al. Nf-kb activation in cardiac fibroblasts results in the recruitment of inflammatory Ly6c(hi) monocytes in pressure-overloaded hearts. Sci Signal. (2021) 14:eabe4932. doi: 10.1126/ scisignal.abe4932
+
+48. Wang H, Yang J, Cai Y, Zhao Y. Macrophages suppress cardiac reprogramming of fibroblasts in vivo via IFN-mediated intercellular self-stimulating circuit. Protein Cell. (2024) 15:906–29. doi: 10.1093/procel/pwae013
+
+49. Zhang L, Li Z, Skrzypczynska KM, Fang Q, Zhang W, O’Brien SA, et al. Single-cell analyses inform mechanisms of myeloid-targeted therapies in colon cancer. Cell. (2020) 181:442–459.e29. doi: 10.1016/j.cell.2020.03.048
+
+50. Ramachandran P, Dobie R, Wilson-Kanamori JR, Dora EF, Henderson BEP, Luu NT, et al. Resolving the fibrotic niche of human liver cirrhosis at single-cell level. Nature. (2019) 575:512–8. doi: 10.1038/s41586-019-1631-3
+
+51. Öhlund D, Handly-Santana A, BiffiG, Elyada E, Almeida AS, Ponz-Sarvise M, et al. Distinct populations of inflammatory fibroblasts and myofibroblasts in pancreatic cancer. J Exp Med. (2017) 214:579–96. doi: 10.1084/jem.20162024
+
+52. Deng S, Chen YZ, Du J. Decoding the plasticity of cancer-associated fibroblasts: Mechanistic insights and precision targeting strategies in gastric cancer progression and therapeutic resistance. Cell Prolif. (2025) 58:e70094. doi: 10.1111/cpr.70094
+
+53. Zhan Q, Ni H, Zhou M, Mao X, Ouyang Y, Shi T, et al. Recent advances in understanding the relationship between lipid metabolism and immune escape in the tumor microenvironment of gastric cancer. Med Rev (2021). (2025) 5:378–99. doi: 10.1515/mr-2025-0035
+
+54. Kraxner A, Braun F, Cheng W-Y, Yang T-H, Pipaliya S, Canamero M, et al. Investigating the complex interplay between fibroblast activation protein A-positive cancer associated fibroblasts and the tumor microenvironment in the context of cancer immunotherapy. Front Immunol. (2024) 15:1352632. doi: 10.3389/fimmu.2024. 1352632
+
+55. Grout JA, Sirven P, Leader AM, Maskey S, Hector E, Puisieux I, et al. Spatial positioning and matrix programs of cancer-associated fibroblasts promote T-cell exclusion in human lung tumors. Cancer Discov. (2022) 12:2606–25. doi: 10.1158/ 2159-8290.Cd-21-1714
+
+56. Mao X, Xu J, Wang W, Liang C, Hua J, Liu J, et al. Crosstalk between cancer- associated fibroblasts and immune cells in the tumor microenvironment: New findings and future perspectives. Mol Cancer. (2021) 20:131. doi: 10.1186/s12943-021-01428-1
+
+57. BiffiG, Oni TE, Spielman B, Hao Y, Elyada E, Park Y, et al. Il1-induced Jak/Stat signaling is antagonized by Tgfb to shape Caf heterogeneity in pancreatic ductal adenocarcinoma. Cancer Discov. (2019) 9:282–301. doi: 10.1158/2159-8290.Cd-18- 0710
+
+58. Özdemir BC, Pentcheva-Hoang T, Carstens JL, Zheng X, Wu CC, Simpson TR, et al. Depletion of carcinoma-associated fibroblasts and fibrosis induces immunosup- pression and accelerates pancreas cancer with reduced survival. Cancer Cell. (2014) 25:719–34. doi: 10.1016/j.ccr.2014.04.005
+
+59. Wang LC, Lo A, Scholler J, Sun J, Majumdar RS, Kapoor V, et al. Targeting fibroblast activation protein in tumor stroma with chimeric antigen receptor T cells can inhibit tumor growth and augment host immunity without severe toxicity. Cancer Immunol Res. (2014) 2:154–66. doi: 10.1158/2326-6066.Cir-13-0027
+
+60. Aghajanian H, Kimura T, Rurik JG, Hancock AS, Leibowitz MS, Li L, et al. Targeting cardiac fibrosis with engineered T cells. Nature. (2019) 573:430–3. doi: 10.1038/s41586-019-1546-z
+
+61. Rurik JG, Tombácz I, Yadegari A, Méndez Fernández PO, Shewale SV, Li L, et al. Car T cells produced in vivo to treat cardiac injury. Science. (2022) 375:91–6. doi: 10.1126/science.abm0594
+
+62. Chen H, Hu K, Tang Q, Wang J, Gu Q, Chen J, et al. Cd248-targeted Bbir-T cell therapy against late-activated fibroblasts in cardiac repair after myocardial infarction. Nat Commun. (2025) 16:2895. doi: 10.1038/s41467-025-56703-2
+
+=== PAGE 10 ===
+Lu et al. 10.3389/fimmu.2026.1992368
+
+63. Li Y, Li T, Jin F, Liu S, Xu D, Wei Z, et al. Targeting the secretin receptor in macrophages attenuates silica-induced pulmonary fibrosis. Cell Prolif. (2025) 58: e70131. doi: 10.1111/cpr.70131
+
+64. Li G, Ni C, Wang J, Zhang F, Fu Z, Wang L, et al. Dynamic molecular atlas of cardiac fibrosis at single-cell resolution shows Cd248 in cardiac fibroblasts orchestrates interactions with immune cells. Nat Cardiovasc Res. (2025) 4:380–96. doi: 10.1038/ s44161-025-00617-1
+
+65. Rosenberg M, Zugck C, Nelles M, Juenger C, Frank D, Remppis A, et al. Osteopontin, a new prognostic biomarker in patients with chronic heart failure. Circulation: Heart Failure. (2008) 1:43–9. doi: 10.1161/CIRCHEARTFAILURE.107.746172
+
+66. Jin S, Plikus MV, Nie Q. Cellchat for systematic analysis of cell–cell communica- tion from single-cell transcriptomics. Nat Protoc. (2025) 20:180–219. doi: 10.1038/ s41596-024-01045-4
+
+67. Sang-aram C, Browaeys R, Seurinck R, Saeys Y. Unraveling cell–cell communica- tion with Nichenet by inferring active ligands from transcriptomics data. Nat Protoc. (2025) 20:1439–67. doi: 10.1038/s41596-024-01121-9
+
+68. Zhou Y, Fei M, Zhang G, Liang WC, Lin W, Wu Y, et al. Blockade of the phagocytic receptor MerTK on tumor-associated macrophages enhances P2x7r-dependent Sting activation by tumor-derived cGAMP. Immunity. (2020) 52:357–373.e9. doi: 10.1016/ j.immuni.2020.01.014

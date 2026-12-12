@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+pymongo
+google-genai
+python-dotenv
+defusedxml
+pytest
+httpx
+anthropic
+boto3

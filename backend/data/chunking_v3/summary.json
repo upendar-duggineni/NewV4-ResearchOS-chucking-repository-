@@ -1,0 +1,341 @@
+{
+  "papers": [
+    {
+      "filename": "PMC11121464.1.pdf",
+      "pages": 20,
+      "parents": 28,
+      "chunks": 63,
+      "types": {
+        "child": 33,
+        "micro": 21,
+        "caption": 9
+      },
+      "deferred": 27,
+      "errors": [],
+      "parent_bytes": 61768,
+      "chunk_bytes_with_vectors": 290835,
+      "deferred_bytes": 43471
+    },
+    {
+      "filename": "PMC11351818.1.pdf",
+      "pages": 20,
+      "parents": 59,
+      "chunks": 108,
+      "types": {
+        "child": 78,
+        "micro": 25,
+        "caption": 5
+      },
+      "deferred": 71,
+      "errors": [],
+      "parent_bytes": 85203,
+      "chunk_bytes_with_vectors": 467640,
+      "deferred_bytes": 93669
+    },
+    {
+      "filename": "PMC11728141.1.pdf",
+      "pages": 23,
+      "parents": 22,
+      "chunks": 72,
+      "types": {
+        "child": 46,
+        "caption": 6,
+        "micro": 20
+      },
+      "deferred": 14,
+      "errors": [],
+      "parent_bytes": 73128,
+      "chunk_bytes_with_vectors": 337276,
+      "deferred_bytes": 82579
+    },
+    {
+      "filename": "PMC11985341.1.pdf",
+      "pages": 33,
+      "parents": 70,
+      "chunks": 121,
+      "types": {
+        "child": 91,
+        "micro": 24,
+        "caption": 6
+      },
+      "deferred": 853,
+      "errors": [],
+      "parent_bytes": 88774,
+      "chunk_bytes_with_vectors": 510162,
+      "deferred_bytes": 314371
+    },
+    {
+      "filename": "PMC12032538.1.pdf",
+      "pages": 14,
+      "parents": 31,
+      "chunks": 68,
+      "types": {
+        "child": 48,
+        "micro": 17,
+        "caption": 3
+      },
+      "deferred": 33,
+      "errors": [],
+      "parent_bytes": 66088,
+      "chunk_bytes_with_vectors": 309886,
+      "deferred_bytes": 35551
+    },
+    {
+      "filename": "PMC12583478.1.pdf",
+      "pages": 16,
+      "parents": 70,
+      "chunks": 130,
+      "types": {
+        "child": 102,
+        "micro": 22,
+        "caption": 6
+      },
+      "deferred": 287,
+      "errors": [],
+      "parent_bytes": 102693,
+      "chunk_bytes_with_vectors": 555837,
+      "deferred_bytes": 108104
+    },
+    {
+      "filename": "PMC12681555.1.pdf",
+      "pages": 16,
+      "parents": 27,
+      "chunks": 70,
+      "types": {
+        "child": 50,
+        "micro": 14,
+        "caption": 6
+      },
+      "deferred": 16,
+      "errors": [],
+      "parent_bytes": 80193,
+      "chunk_bytes_with_vectors": 329504,
+      "deferred_bytes": 43030
+    },
+    {
+      "filename": "PMC12913529.1.pdf",
+      "pages": 22,
+      "parents": 48,
+      "chunks": 151,
+      "types": {
+        "child": 94,
+        "micro": 53,
+        "caption": 4
+      },
+      "deferred": 176,
+      "errors": [],
+      "parent_bytes": 144809,
+      "chunk_bytes_with_vectors": 701492,
+      "deferred_bytes": 106183
+    },
+    {
+      "filename": "PMC13026035.1.pdf",
+      "pages": 19,
+      "parents": 61,
+      "chunks": 95,
+      "types": {
+        "child": 67,
+        "micro": 17,
+        "caption": 11
+      },
+      "deferred": 138,
+      "errors": [],
+      "parent_bytes": 84888,
+      "chunk_bytes_with_vectors": 415071,
+      "deferred_bytes": 71115
+    },
+    {
+      "filename": "PMC13183181.1.pdf",
+      "pages": 15,
+      "parents": 44,
+      "chunks": 100,
+      "types": {
+        "child": 81,
+        "caption": 6,
+        "micro": 13
+      },
+      "deferred": 51,
+      "errors": [],
+      "parent_bytes": 126803,
+      "chunk_bytes_with_vectors": 477128,
+      "deferred_bytes": 15782
+    },
+    {
+      "filename": "PMC13332116.1.pdf",
+      "pages": 38,
+      "parents": 183,
+      "chunks": 277,
+      "types": {
+        "child": 228,
+        "caption": 13,
+        "micro": 36
+      },
+      "deferred": 774,
+      "errors": [],
+      "parent_bytes": 252016,
+      "chunk_bytes_with_vectors": 1202722,
+      "deferred_bytes": 370997
+    },
+    {
+      "filename": "PMC13562571.1.pdf",
+      "pages": 18,
+      "parents": 37,
+      "chunks": 99,
+      "types": {
+        "child": 68,
+        "micro": 21,
+        "caption": 10
+      },
+      "deferred": 66,
+      "errors": [],
+      "parent_bytes": 109871,
+      "chunk_bytes_with_vectors": 464270,
+      "deferred_bytes": 60608
+    },
+    {
+      "filename": "PMC13582753.1.pdf",
+      "pages": 25,
+      "parents": 15,
+      "chunks": 50,
+      "types": {
+        "child": 35,
+        "micro": 13,
+        "caption": 2
+      },
+      "deferred": 360,
+      "errors": [],
+      "parent_bytes": 58429,
+      "chunk_bytes_with_vectors": 240939,
+      "deferred_bytes": 284494
+    },
+    {
+      "filename": "PMC13612773.1.pdf",
+      "pages": 37,
+      "parents": 181,
+      "chunks": 274,
+      "types": {
+        "child": 225,
+        "micro": 42,
+        "caption": 7
+      },
+      "deferred": 811,
+      "errors": [],
+      "parent_bytes": 217160,
+      "chunk_bytes_with_vectors": 1160996,
+      "deferred_bytes": 363763
+    },
+    {
+      "filename": "PMC13741208.1.pdf",
+      "pages": 34,
+      "parents": 102,
+      "chunks": 176,
+      "types": {
+        "child": 141,
+        "micro": 25,
+        "caption": 10
+      },
+      "deferred": 618,
+      "errors": [],
+      "parent_bytes": 176790,
+      "chunk_bytes_with_vectors": 786186,
+      "deferred_bytes": 284498
+    },
+    {
+      "filename": "PMC13752721.1.pdf",
+      "pages": 10,
+      "parents": 26,
+      "chunks": 49,
+      "types": {
+        "child": 39,
+        "micro": 8,
+        "caption": 2
+      },
+      "deferred": 102,
+      "errors": [],
+      "parent_bytes": 57833,
+      "chunk_bytes_with_vectors": 230196,
+      "deferred_bytes": 58714
+    },
+    {
+      "filename": "PMC6927666.1.pdf",
+      "pages": 47,
+      "parents": 54,
+      "chunks": 168,
+      "types": {
+        "child": 118,
+        "micro": 48,
+        "caption": 2
+      },
+      "deferred": 190,
+      "errors": [],
+      "parent_bytes": 166868,
+      "chunk_bytes_with_vectors": 778727,
+      "deferred_bytes": 115689
+    },
+    {
+      "filename": "PMC8509789.1.pdf",
+      "pages": 18,
+      "parents": 30,
+      "chunks": 78,
+      "types": {
+        "child": 48,
+        "micro": 24,
+        "caption": 6
+      },
+      "deferred": 29,
+      "errors": [],
+      "parent_bytes": 67808,
+      "chunk_bytes_with_vectors": 350816,
+      "deferred_bytes": 68597
+    },
+    {
+      "filename": "PMC9663424.1.pdf",
+      "pages": 15,
+      "parents": 38,
+      "chunks": 88,
+      "types": {
+        "child": 56,
+        "micro": 25,
+        "caption": 7
+      },
+      "deferred": 518,
+      "errors": [],
+      "parent_bytes": 75112,
+      "chunk_bytes_with_vectors": 389798,
+      "deferred_bytes": 177223
+    },
+    {
+      "filename": "PMC9857213.1.pdf",
+      "pages": 13,
+      "parents": 21,
+      "chunks": 46,
+      "types": {
+        "child": 27,
+        "micro": 14,
+        "caption": 5
+      },
+      "deferred": 16,
+      "errors": [],
+      "parent_bytes": 42840,
+      "chunk_bytes_with_vectors": 207432,
+      "deferred_bytes": 24953
+    },
+    {
+      "filename": "PMC9980296.1.pdf",
+      "pages": 42,
+      "parents": 22,
+      "chunks": 92,
+      "types": {
+        "child": 63,
+        "micro": 29
+      },
+      "deferred": 358,
+      "errors": [],
+      "parent_bytes": 93932,
+      "chunk_bytes_with_vectors": 435067,
+      "deferred_bytes": 236195
+    }
+  ],
+  "projected_200_parent_chunk_mib": 116.94,
+  "scope": "BSON parents and embedded chunks only; excludes pages, deferred records, indexes and operational overhead"
+}

@@ -1,0 +1,30 @@
+{
+  "document_id": "9a3da805516fa19b1d04e880d8aa6235948fbc0d8bc98511af2cb80786b00bfa",
+  "primary_chunks": 34,
+  "short_primary_under_40": 5,
+  "short_child_under_40": 4,
+  "mean_primary_words": 146.56,
+  "repeated_text_occurrences": 0,
+  "deferred_candidate_count": 1,
+  "deferred_candidates": [
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "65. Rosenberg M, Zugck C, Nelles M, Juenger C, Frank D, Remppis A, et al. Osteopontin, a new prognostic biomarker in patients with chronic heart failure. Circulation: Heart Failure. (2008) 1:43–9. doi: 10.1161/CIRCHEARTFAILURE.107.746172",
+      "sources": [
+        {
+          "page": 10,
+          "block_id": "p10:b2",
+          "bbox": [
+            49.03871154785156,
+            139.25457763671875,
+            290.19647216796875,
+            162.2422637939453
+          ],
+          "raw_text": "65. Rosenberg M, Zugck C, Nelles M, Juenger C, Frank D, Remppis A, et al. Osteopontin,\na new prognostic biomarker in patients with chronic heart failure. Circulation: Heart\nFailure. (2008) 1:43–9. doi: 10.1161/CIRCHEARTFAILURE.107.746172"
+        }
+      ],
+      "reference_marker": false
+    }
+  ]
+}

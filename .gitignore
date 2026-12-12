@@ -1,0 +1,34 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Credential testing scripts
+test_credentials.py
+test_anthropic.py
+test_anthropic_direct.py
+test_mongodb.py
+test_mongodb_write.py
+test_atlas_vectors.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Logs
+*.log

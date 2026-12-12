@@ -1,0 +1,106 @@
+{
+  "document_id": "92e856296ab8b4f1d3e1c8c87d0904e2c8105e391237f6910957ac62fed88da1",
+  "primary_chunks": 117,
+  "short_primary_under_40": 0,
+  "short_child_under_40": 0,
+  "mean_primary_words": 168.25,
+  "repeated_text_occurrences": 0,
+  "deferred_candidate_count": 5,
+  "deferred_candidates": [
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "8. Morrell NW, Yang X, Upton PD, Jourdan KB, Morgan N, Sheares KK, et al. Altered growth responses of pulmonary artery smooth muscle cells from patients with primary pulmonary hypertension to trans-forming growth factor-beta(1) and bone morphogenetic proteins. Circulation. 2001; 104(7):790–5. https://doi.org/10.1161/hc3201.094152 PMID: 11502704",
+      "sources": [
+        {
+          "page": 41,
+          "block_id": "p41:b10",
+          "bbox": [
+            209.36692810058594,
+            374.6318054199219,
+            570.9271850585938,
+            410.97857666015625
+          ],
+          "raw_text": "8.\nMorrell NW, Yang X, Upton PD, Jourdan KB, Morgan N, Sheares KK, et al. Altered growth responses\nof pulmonary artery smooth muscle cells from patients with primary pulmonary hypertension to trans-\nforming growth factor-beta(1) and bone morphogenetic proteins. Circulation. 2001; 104(7):790–5.\nhttps://doi.org/10.1161/hc3201.094152 PMID: 11502704"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "27. Frump AL, Lowery JW, Hamid R, Austin ED, de Caestecker M. Abnormal Trafficking of Endogenously Expressed BMPR2 Mutant Allelic Products in Patients with Heritable Pulmonary Arterial Hypertension. Plos ONE. 2013; 8(11). e80319. https://doi.org/10.1371/journal.pone.0080319",
+      "sources": [
+        {
+          "page": 42,
+          "block_id": "p42:b8",
+          "bbox": [
+            205.05796813964844,
+            322.2477722167969,
+            575.9781494140625,
+            349.1258544921875
+          ],
+          "raw_text": "27.\nFrump AL, Lowery JW, Hamid R, Austin ED, de Caestecker M. Abnormal Trafficking of Endogenously\nExpressed BMPR2 Mutant Allelic Products in Patients with Heritable Pulmonary Arterial Hypertension.\nPlos ONE. 2013; 8(11). e80319. https://doi.org/10.1371/journal.pone.0080319"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "56. Yeh YC, Wei WC, Wang YK, Lin SC, Sung JM, Tang MJ. Transforming growth factor-{beta}1 induces Smad3-dependent {beta}1 integrin gene expression in epithelial-to-mesenchymal transition during chronic tubulointerstitial fibrosis. Am J Pathol. 2010; 177(4):1743–54. https://doi.org/10.2353/ajpath. 2010.091183 PMID: 20709799",
+      "sources": [
+        {
+          "page": 43,
+          "block_id": "p43:b17",
+          "bbox": [
+            205.05770874023438,
+            656.1107177734375,
+            571.7003784179688,
+            692.4566650390625
+          ],
+          "raw_text": "56.\nYeh YC, Wei WC, Wang YK, Lin SC, Sung JM, Tang MJ. Transforming growth factor-{beta}1 induces\nSmad3-dependent {beta}1 integrin gene expression in epithelial-to-mesenchymal transition during\nchronic tubulointerstitial fibrosis. Am J Pathol. 2010; 177(4):1743–54. https://doi.org/10.2353/ajpath.\n2010.091183 PMID: 20709799"
+        }
+      ],
+      "reference_marker": true
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "87. Sakao S, Taraseviciene-Stewart L, Lee JD, Wood K, Cool CD, Voelkel NF. Initial apoptosis is followed by increased proliferation of apoptosis-resistant endothelial cells. Faseb Journal. 2005; 19(7):1178–+.",
+      "sources": [
+        {
+          "page": 45,
+          "block_id": "p45:b10",
+          "bbox": [
+            205.05792236328125,
+            367.034423828125,
+            574.5869750976562,
+            384.502197265625
+          ],
+          "raw_text": "87.\nSakao S, Taraseviciene-Stewart L, Lee JD, Wood K, Cool CD, Voelkel NF. Initial apoptosis is followed\nby increased proliferation of apoptosis-resistant endothelial cells. Faseb Journal. 2005; 19(7):1178–+."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "97. Soon E, Crosby A, Southwood M, Yang P, Tajsic T, Toshner M, et al. Bone morphogenetic protein receptor type II deficiency and increased inflammatory cytokine production. A gateway to pulmonary arterial hypertension. Am J Respir Crit Care Med. 2015; 192(7):859–72. https://doi.org/10.1164/rccm. 201408-1509OC PMID: 26073741",
+      "sources": [
+        {
+          "page": 45,
+          "block_id": "p45:b20",
+          "bbox": [
+            205.0579071044922,
+            666.6553955078125,
+            572.8004760742188,
+            703.0013427734375
+          ],
+          "raw_text": "97.\nSoon E, Crosby A, Southwood M, Yang P, Tajsic T, Toshner M, et al. Bone morphogenetic protein\nreceptor type II deficiency and increased inflammatory cytokine production. A gateway to pulmonary\narterial hypertension. Am J Respir Crit Care Med. 2015; 192(7):859–72. https://doi.org/10.1164/rccm.\n201408-1509OC PMID: 26073741"
+        }
+      ],
+      "reference_marker": true
+    }
+  ]
+}

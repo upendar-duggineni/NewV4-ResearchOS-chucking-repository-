@@ -1,0 +1,709 @@
+{
+  "document_id": "630db2e45839839ea682a72e490113768ecbf0b13af066536ad00f11124a31ed",
+  "primary_chunks": 37,
+  "short_primary_under_40": 4,
+  "short_child_under_40": 3,
+  "mean_primary_words": 157.38,
+  "repeated_text_occurrences": 0,
+  "deferred_candidate_count": 35,
+  "deferred_candidates": [
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "ECM synthesis, degradation, and cross‑linking Profibrotic signaling disrupts ECM homeostasis. Cardiac fibrosis involves a coordinated sequence of matrix alterations, including increased ECM synthesis, impaired degradation, enhanced collagen cross-linking, and progressive matrix stiffening [134]. These changes not only determine scar formation and tissue stability but also influence myocardial compliance, electrical conduction, and ventricular remodeling.",
+      "sources": [
+        {
+          "page": 11,
+          "block_id": "p11:b1",
+          "bbox": [
+            56.692901611328125,
+            365.0713195800781,
+            292.8680725097656,
+            476.4478759765625
+          ],
+          "raw_text": "ECM synthesis, degradation, and cross‑linking\nProfibrotic signaling disrupts ECM homeostasis. \nCardiac fibrosis involves a coordinated sequence of \nmatrix alterations, including increased ECM synthesis, \nimpaired degradation, enhanced collagen cross-linking, \nand progressive matrix stiffening [134]. These changes \nnot only determine scar formation and tissue stability \nbut also influence myocardial compliance, electrical \nconduction, and ventricular remodeling."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Following acute myocardial injury, particularly MI, increased ECM synthesis initially serves an essential reparative function [138]. Lineage-tracing studies have demonstrated that periostin-positive myofibroblasts in the injured heart arise predominantly from tissue-resident Tcf21-lineage fibroblasts [6, 26]. Depletion of these cells reduces collagen production and scar forma-tion within the infarcted region but increases the risk of ventricular wall rupture. These findings demonstrate that fibroblast-derived ECM production is required for",
+      "sources": [
+        {
+          "page": 11,
+          "block_id": "p11:b3",
+          "bbox": [
+            56.692901611328125,
+            606.4384155273438,
+            292.8796691894531,
+            728.9718017578125
+          ],
+          "raw_text": "Following acute myocardial injury, particularly MI, \nincreased ECM synthesis initially serves an essential \nreparative function [138]. Lineage-tracing studies have \ndemonstrated that periostin-positive myofibroblasts \nin the injured heart arise predominantly from tissue-\nresident Tcf21-lineage fibroblasts [6, 26]. Depletion of \nthese cells reduces collagen production and scar forma-\ntion within the infarcted region but increases the risk \nof ventricular wall rupture. These findings demonstrate \nthat fibroblast-derived ECM production is required for"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "When matrix synthesis fails to resolve appropriately after injury, or is repeatedly stimulated by conditions such as pressure overload, hypertensive heart failure, and chronic ischemic cardiomyopathy, ECM turnover can shift from dynamic equilibrium toward persistent net accumulation. An endomyocardial biopsy study in patients with hypertensive heart failure demonstrated increased myocardial collagen content, enhanced type I collagen deposition, and elevated markers of type I col-lagen synthesis compared with controls [139]. These indi-ces were also higher than those observed in hypertensive patients without heart failure. Similarly, quantitative pro-teomic analysis of myocardial tissue from patients with chronic ischemic cardiomyopathy revealed increased abundance of type I and type III collagens, suggesting that fibrillar collagen accumulation may further reinforce pathological ECM deposition [140].",
+      "sources": [
+        {
+          "page": 11,
+          "block_id": "p11:b5",
+          "bbox": [
+            304.7243957519531,
+            389.459228515625,
+            540.914306640625,
+            595.9782104492188
+          ],
+          "raw_text": "When matrix synthesis fails to resolve appropriately \nafter injury, or is repeatedly stimulated by conditions \nsuch as pressure overload, hypertensive heart failure, \nand chronic ischemic cardiomyopathy, ECM turnover \ncan shift from dynamic equilibrium toward persistent \nnet accumulation. An endomyocardial biopsy study in \npatients with hypertensive heart failure demonstrated \nincreased myocardial collagen content, enhanced type I \ncollagen deposition, and elevated markers of type I col-\nlagen synthesis compared with controls [139]. These indi-\nces were also higher than those observed in hypertensive \npatients without heart failure. Similarly, quantitative pro-\nteomic analysis of myocardial tissue from patients with \nchronic ischemic cardiomyopathy revealed increased \nabundance of type I and type III collagens, suggesting \nthat fibrillar collagen accumulation may further reinforce \npathological ECM deposition [140]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Imbalance in ECM degradation Pathological ECM accumulation results not only from increased matrix synthesis but also from impaired matrix degradation and turnover. The matrix metalloproteinase/ tissue inhibitor of metalloproteinase (MMP/TIMP) sys-tem is a major regulatory axis controlling cardiac ECM degradation and remodeling [141, 142]. Following myo-cardial injury, this system undergoes rapid reorganiza-tion, shifting matrix turnover away from physiological renewal toward either excessive degradation or patho-logical stabilization.",
+      "sources": [
+        {
+          "page": 11,
+          "block_id": "p11:b6",
+          "bbox": [
+            304.7243957519531,
+            618.3316650390625,
+            540.9190673828125,
+            728.4974365234375
+          ],
+          "raw_text": "Imbalance in ECM degradation\nPathological ECM accumulation results not only from \nincreased matrix synthesis but also from impaired matrix \ndegradation and turnover. The matrix metalloproteinase/\ntissue inhibitor of metalloproteinase (MMP/TIMP) sys-\ntem is a major regulatory axis controlling cardiac ECM \ndegradation and remodeling [141, 142]. Following myo-\ncardial injury, this system undergoes rapid reorganiza-\ntion, shifting matrix turnover away from physiological"
+        },
+        {
+          "page": 12,
+          "block_id": "p12:b1",
+          "bbox": [
+            56.692901611328125,
+            85.730712890625,
+            290.5513000488281,
+            112.26411437988281
+          ],
+          "raw_text": "renewal toward either excessive degradation or patho-\nlogical stabilization."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "During acute MI, excessive ECM degradation is an important early component of ventricular remodeling. Early studies showed that inhibition of plasminogen acti-vators or MMPs can reduce the incidence of post-infarc-tion cardiac rupture, although such interventions may also impair angiogenesis and compromise cardiac recov-ery [143]. Individual MMPs exert distinct effects during this process. Deletion of MMP-9 reduces left ventricular dilation and abnormal collagen accumulation after exper-imental MI [144]. More recent preclinical work showed that sustained local delivery of the MMP-9 inhibitory protein C9 improved cardiac function and ventricular geometry after MI [145]. Targeted deletion or pharmaco-logical inhibition of MMP-2 also reduces cardiac rupture following acute MI [146] and delays subsequent remod-eling by preserving ECM components such as laminin and fibronectin while limiting macrophage infiltration. In human myocardial tissue obtained from patients with infarct rupture, both the abundance and activity of MMP-8 and MMP-9 were substantially higher than in non-ruptured infarct tissue and were accompanied by more pronounced inflammatory-cell infiltration. Exces-sive local MMP activation after acute MI may therefore accelerate ECM degradation within the infarcted region, destabilize the matrix scaffold, and increase mechanical vulnerability of the ventricular wall [147].",
+      "sources": [
+        {
+          "page": 12,
+          "block_id": "p12:b2",
+          "bbox": [
+            56.692901611328125,
+            109.72589111328125,
+            292.8787841796875,
+            424.249755859375
+          ],
+          "raw_text": "During acute MI, excessive ECM degradation is an \nimportant early component of ventricular remodeling. \nEarly studies showed that inhibition of plasminogen acti-\nvators or MMPs can reduce the incidence of post-infarc-\ntion cardiac rupture, although such interventions may \nalso impair angiogenesis and compromise cardiac recov-\nery [143]. Individual MMPs exert distinct effects during \nthis process. Deletion of MMP-9 reduces left ventricular \ndilation and abnormal collagen accumulation after exper-\nimental MI [144]. More recent preclinical work showed \nthat sustained local delivery of the MMP-9 inhibitory \nprotein C9 improved cardiac function and ventricular \ngeometry after MI [145]. Targeted deletion or pharmaco-\nlogical inhibition of MMP-2 also reduces cardiac rupture \nfollowing acute MI [146] and delays subsequent remod-\neling by preserving ECM components such as laminin \nand fibronectin while limiting macrophage infiltration. \nIn human myocardial tissue obtained from patients \nwith infarct rupture, both the abundance and activity of \nMMP-8 and MMP-9 were substantially higher than in \nnon-ruptured infarct tissue and were accompanied by \nmore pronounced inflammatory-cell infiltration. Exces-\nsive local MMP activation after acute MI may therefore \naccelerate ECM degradation within the infarcted region, \ndestabilize the matrix scaffold, and increase mechanical \nvulnerability of the ventricular wall [147]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "The lysyl oxidase family (LOX/LOXLs) constitutes a major enzymatic system responsible for covalent cross-linking of collagen and elastin [154]. Following MI, sev-eral LOX family members, including LOX and LOXL1-4, are markedly upregulated in association with accumu-lation of mature collagen fibers within the infarcted region [155]. Non-enzymatic cross-linking mediated by advanced glycation end products (AGEs) may also con-tribute substantially to myocardial stiffening in diabetes, aging, and metabolic disease. In an aged diabetic dog model, the AGE cross-link breaker ALT-711 reduced aor-tic stiffness, reversed increases in myocardial collagen, and improved left ventricular function [156]. Beyond AGE-mediated cross-linking, transglutaminases may also contribute to collagen stabilization. In vitro studies using neonatal rat ventricular fibroblasts showed that knock-down of TG1 or TG2 reduced insoluble collagen accu-mulation and decreased the collagen cross-linking ratio [157].",
+      "sources": [
+        {
+          "page": 12,
+          "block_id": "p12:b6",
+          "bbox": [
+            304.7210998535156,
+            121.69537353515625,
+            540.9112548828125,
+            352.25933837890625
+          ],
+          "raw_text": "The lysyl oxidase family (LOX/LOXLs) constitutes a \nmajor enzymatic system responsible for covalent cross-\nlinking of collagen and elastin [154]. Following MI, sev-\neral LOX family members, including LOX and LOXL1-4, \nare markedly upregulated in association with accumu-\nlation of mature collagen fibers within the infarcted \nregion [155]. Non-enzymatic cross-linking mediated by \nadvanced glycation end products (AGEs) may also con-\ntribute substantially to myocardial stiffening in diabetes, \naging, and metabolic disease. In an aged diabetic dog \nmodel, the AGE cross-link breaker ALT-711 reduced aor-\ntic stiffness, reversed increases in myocardial collagen, \nand improved left ventricular function [156]. Beyond \nAGE-mediated cross-linking, transglutaminases may also \ncontribute to collagen stabilization. In vitro studies using \nneonatal rat ventricular fibroblasts showed that knock-\ndown of TG1 or TG2 reduced insoluble collagen accu-\nmulation and decreased the collagen cross-linking ratio \n[157]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Matrix stiffening is not merely a consequence of fibrotic remodeling but also acts as a mechanical stimulus that further reinforces fibroblast activation [158]. A stiff-ened ECM increases intracellular tension through mech-anotransduction pathways, thereby promoting α-SMA expression, stress-fiber formation, and additional matrix synthesis. In vitro models with controlled substrate stiff-ness have shown that rigid matrices activate YAP sign-aling in cardiac fibroblasts and promote their transition toward an activated phenotype [159]. Three-dimensional hydrogel systems similarly demonstrate that matrix stiff-ening promotes fibroblast-to-myofibroblast differentia-tion, whereas matrix softening can partially reverse this phenotypic transition. Integrin β1 signaling and focal adhesion formation contribute to these stiffness-depend-ent responses [160].",
+      "sources": [
+        {
+          "page": 12,
+          "block_id": "p12:b7",
+          "bbox": [
+            304.7243957519531,
+            349.7211608886719,
+            540.9025268554688,
+            544.2640991210938
+          ],
+          "raw_text": "Matrix stiffening is not merely a consequence of \nfibrotic remodeling but also acts as a mechanical stimulus \nthat further reinforces fibroblast activation [158]. A stiff-\nened ECM increases intracellular tension through mech-\nanotransduction pathways, thereby promoting α-SMA \nexpression, stress-fiber formation, and additional matrix \nsynthesis. In vitro models with controlled substrate stiff-\nness have shown that rigid matrices activate YAP sign-\naling in cardiac fibroblasts and promote their transition \ntoward an activated phenotype [159]. Three-dimensional \nhydrogel systems similarly demonstrate that matrix stiff-\nening promotes fibroblast-to-myofibroblast differentia-\ntion, whereas matrix softening can partially reverse this \nphenotypic transition. Integrin β1 signaling and focal \nadhesion formation contribute to these stiffness-depend-\nent responses [160]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "context of cardiac fibrosis. In addition to their associa-tions with matrix remodeling, these biomarkers reflect inflammatory signaling and myocardial stress. They may therefore help identify patients with active fibrotic remodeling and an unfavorable prognosis, particularly among those with heart failure or cardiomyopathy.",
+      "sources": [
+        {
+          "page": 13,
+          "block_id": "p13:b3",
+          "bbox": [
+            304.7210998535156,
+            85.730712890625,
+            540.9024047851562,
+            160.2448272705078
+          ],
+          "raw_text": "context of cardiac fibrosis. In addition to their associa-\ntions with matrix remodeling, these biomarkers reflect \ninflammatory signaling and myocardial stress. They \nmay therefore help identify patients with active fibrotic \nremodeling and an unfavorable prognosis, particularly \namong those with heart failure or cardiomyopathy."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Clinical value and limitations of SIRT3 as a potential biomarker Patients with cardiovascular diseases, particularly hyper-tension and dilated cardiomyopathy, have been reported to exhibit lower SIRT3 levels than healthy controls, supporting its potential as a candidate cardiovascular biomarker [180]. In experimental models of pressure overload-induced cardiac remodeling, SIRT3 expres-sion also changes dynamically during disease progres-sion [181]. Together, these findings suggest that reduced SIRT3 expression may be associated with greater fibrotic burden and worsening cardiac function, raising the possi-bility that SIRT3 could serve as an adjunctive marker for disease stratification and clinical assessment.",
+      "sources": [
+        {
+          "page": 14,
+          "block_id": "p14:b4",
+          "bbox": [
+            56.692901611328125,
+            542.0983276367188,
+            292.87774658203125,
+            712.2593383789062
+          ],
+          "raw_text": "Clinical value and limitations of SIRT3 as a potential \nbiomarker\nPatients with cardiovascular diseases, particularly hyper-\ntension and dilated cardiomyopathy, have been reported \nto exhibit lower SIRT3 levels than healthy controls, \nsupporting its potential as a candidate cardiovascular \nbiomarker [180]. In experimental models of pressure \noverload-induced cardiac remodeling, SIRT3 expres-\nsion also changes dynamically during disease progres-\nsion [181]. Together, these findings suggest that reduced \nSIRT3 expression may be associated with greater fibrotic \nburden and worsening cardiac function, raising the possi-\nbility that SIRT3 could serve as an adjunctive marker for \ndisease stratification and clinical assessment."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "However, several important limitations currently pre-clude the use of SIRT3 as a routine clinical biomarker. First, SIRT3 is predominantly localized to mitochondria, and clinical studies evaluating its concentration in the peripheral circulation remain scarce. Standardized ana-lytical methods and validated cutoff values have not yet been established. Second, SIRT3 expression measured in peripheral blood mononuclear cells can be influenced by dietary interventions [182] and acute inflammatory stim-ulation [183], complicating extrapolation from peripheral measurements to myocardial SIRT3 status. More broadly, the evidence supporting circulating SIRT3 as a biomarker remains limited and fragmented, and large prospective studies in patients with cardiac fibrosis or heart failure are lacking.",
+      "sources": [
+        {
+          "page": 14,
+          "block_id": "p14:b5",
+          "bbox": [
+            304.7243957519531,
+            85.7257080078125,
+            540.9229736328125,
+            268.239990234375
+          ],
+          "raw_text": "However, several important limitations currently pre-\nclude the use of SIRT3 as a routine clinical biomarker. \nFirst, SIRT3 is predominantly localized to mitochondria, \nand clinical studies evaluating its concentration in the \nperipheral circulation remain scarce. Standardized ana-\nlytical methods and validated cutoff values have not yet \nbeen established. Second, SIRT3 expression measured in \nperipheral blood mononuclear cells can be influenced by \ndietary interventions [182] and acute inflammatory stim-\nulation [183], complicating extrapolation from peripheral \nmeasurements to myocardial SIRT3 status. More broadly, \nthe evidence supporting circulating SIRT3 as a biomarker \nremains limited and fragmented, and large prospective \nstudies in patients with cardiac fibrosis or heart failure \nare lacking."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Therapeutic strategies and translational advances Clinical management of cardiac fibrosis continues to rely largely on established therapies for heart failure and adverse cardiac remodeling [184] (Fig. 3). Among these treatments, inhibition of the RAAS has the most direct mechanistic connection to neurohumoral profibrotic signaling, although fibrosis-specific clinical evidence remains less extensive than evidence supporting its broader cardiovascular benefits. In chronic heart failure, RAAS activation increases Ang II and aldosterone sign-aling. Ang II exerts potent profibrotic effects predomi-nantly through AT1R-dependent pathways [53, 185]. In cardiac fibroblasts, AT1R activation stimulates fibroblast growth, collagen synthesis, and myofibroblast differen-tiation through downstream pathways involving TGF-β1, Smad signaling, and ERK [53, 185]. Accordingly, angio-tensin-converting enzyme inhibitors (ACEi) and angio-tensin receptor blockers (ARBs) may influence fibrotic remodeling in addition to their established hemodynamic and neurohumoral effects. Direct fibrosis-specific evi-dence has been obtained from small human endomyocar-dial biopsy studies. Lisinopril treatment was associated with reductions in myocardial collagen volume fraction and hydroxyproline content in patients with hyperten-sive heart disease, whereas losartan was associated with regression of severe myocardial fibrosis and reduced left ventricular chamber stiffness in patients with a high baseline collagen burden [186, 187].",
+      "sources": [
+        {
+          "page": 14,
+          "block_id": "p14:b7",
+          "bbox": [
+            304.724365234375,
+            374.09832763671875,
+            540.9131469726562,
+            712.2496948242188
+          ],
+          "raw_text": "Therapeutic strategies and translational advances\nClinical management of cardiac fibrosis continues to \nrely largely on established therapies for heart failure and \nadverse cardiac remodeling [184] (Fig. 3). Among these \ntreatments, inhibition of the RAAS has the most direct \nmechanistic connection to neurohumoral profibrotic \nsignaling, although fibrosis-specific clinical evidence \nremains less extensive than evidence supporting its \nbroader cardiovascular benefits. In chronic heart failure, \nRAAS activation increases Ang II and aldosterone sign-\naling. Ang II exerts potent profibrotic effects predomi-\nnantly through AT1R-dependent pathways [53, 185]. In \ncardiac fibroblasts, AT1R activation stimulates fibroblast \ngrowth, collagen synthesis, and myofibroblast differen-\ntiation through downstream pathways involving TGF-β1, \nSmad signaling, and ERK [53, 185]. Accordingly, angio-\ntensin-converting enzyme inhibitors (ACEi) and angio-\ntensin receptor blockers (ARBs) may influence fibrotic \nremodeling in addition to their established hemodynamic \nand neurohumoral effects. Direct fibrosis-specific evi-\ndence has been obtained from small human endomyocar-\ndial biopsy studies. Lisinopril treatment was associated \nwith reductions in myocardial collagen volume fraction \nand hydroxyproline content in patients with hyperten-\nsive heart disease, whereas losartan was associated with \nregression of severe myocardial fibrosis and reduced \nleft ventricular chamber stiffness in patients with a high \nbaseline collagen burden [186, 187]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "however, fibrosis-specific evidence for MRAs is derived predominantly from circulating biomarkers. In the ran-domized HOMAGE trial, spironolactone reduced serum PICP and the PICP/CITP ratio, whereas PIIINP was not significantly altered. A pooled analysis of randomized spironolactone trials similarly demonstrated a reduction in circulating PICP, supporting an effect on collagen syn-thesis and remodeling rather than providing direct evi-dence of histological fibrosis regression [189, 190].",
+      "sources": [
+        {
+          "page": 15,
+          "block_id": "p15:b2",
+          "bbox": [
+            304.7210998535156,
+            585.6127319335938,
+            540.8971557617188,
+            696.171142578125
+          ],
+          "raw_text": "however, fibrosis-specific evidence for MRAs is derived \npredominantly from circulating biomarkers. In the ran-\ndomized HOMAGE trial, spironolactone reduced serum \nPICP and the PICP/CITP ratio, whereas PIIINP was not \nsignificantly altered. A pooled analysis of randomized \nspironolactone trials similarly demonstrated a reduction \nin circulating PICP, supporting an effect on collagen syn-\nthesis and remodeling rather than providing direct evi-\ndence of histological fibrosis regression [189, 190]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Angiotensin receptor-neprilysin inhibitors (ARNIs) represent another established anti-remodeling strategy with potential effects on myocardial fibrosis. Sacubitril/ valsartan combines AT1R blockade with neprilysin inhi-bition, thereby suppressing Ang II-AT1R signaling while augmenting natriuretic peptide activity. More direct fibrosis-related evidence has emerged from the rand-omized phase 2 REVERSE-LVH trial. In patients with hypertension and left ventricular hypertrophy, 52 weeks of sacubitril/valsartan produced a greater reduction in CMR-derived myocardial interstitial volume than val-sartan alone [191]. This finding provides human imag-ing-based evidence that sacubitril/valsartan may reduce diffuse interstitial remodeling, although the relatively small sample size limits conclusions regarding clinical significance. In HFpEF, the larger PARAGON-HF trial demonstrated clinical outcome effects of sacubitril/vals-artan but did not specifically assess myocardial fibrosis as a primary endpoint [192].",
+      "sources": [
+        {
+          "page": 15,
+          "block_id": "p15:b3",
+          "bbox": [
+            304.7243957519531,
+            693.6329345703125,
+            540.8925170898438,
+            720.1614990234375
+          ],
+          "raw_text": "Angiotensin receptor-neprilysin inhibitors (ARNIs) \nrepresent another established anti-remodeling strategy"
+        },
+        {
+          "page": 16,
+          "block_id": "p16:b1",
+          "bbox": [
+            56.692901611328125,
+            85.730712890625,
+            292.88079833984375,
+            292.2593078613281
+          ],
+          "raw_text": "with potential effects on myocardial fibrosis. Sacubitril/\nvalsartan combines AT1R blockade with neprilysin inhi-\nbition, thereby suppressing Ang II-AT1R signaling while \naugmenting natriuretic peptide activity. More direct \nfibrosis-related evidence has emerged from the rand-\nomized phase 2 REVERSE-LVH trial. In patients with \nhypertension and left ventricular hypertrophy, 52 weeks \nof sacubitril/valsartan produced a greater reduction in \nCMR-derived myocardial interstitial volume than val-\nsartan alone [191]. This finding provides human imag-\ning-based evidence that sacubitril/valsartan may reduce \ndiffuse interstitial remodeling, although the relatively \nsmall sample size limits conclusions regarding clinical \nsignificance. In HFpEF, the larger PARAGON-HF trial \ndemonstrated clinical outcome effects of sacubitril/vals-\nartan but did not specifically assess myocardial fibrosis as \na primary endpoint [192]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Sodium–glucose cotransporter 2 (SGLT2) inhibitors are now established therapies for heart failure and meta-bolic cardiovascular disease, but fibrosis-specific clinical evidence remains considerably more limited than their overall cardiovascular outcome data. In a biomarker analysis of the EMPEROR-Preserved and EMPEROR-Reduced trials, empagliflozin reduced circulating PICP at 12 and 52 weeks and PRO-C3 at 52 weeks, whereas several other markers of collagen synthesis and degrada-tion remained unchanged [193]. These findings are con-sistent with an effect on collagen turnover but do not directly demonstrate regression of myocardial fibrosis. More recently, a small randomized study in patients with HFpEF and type 2 diabetes reported a greater reduction in CMR-derived extracellular volume with dapagliflozin than with placebo over 12 months [194]. Thus, imag-ing evidence supporting a potential antifibrotic effect of SGLT2 inhibition is beginning to emerge, but remains confined to selected patient populations and requires confirmation in larger studies.",
+      "sources": [
+        {
+          "page": 16,
+          "block_id": "p16:b2",
+          "bbox": [
+            56.692901611328125,
+            289.72113037109375,
+            292.88177490234375,
+            532.249755859375
+          ],
+          "raw_text": "Sodium–glucose cotransporter 2 (SGLT2) inhibitors \nare now established therapies for heart failure and meta-\nbolic cardiovascular disease, but fibrosis-specific clinical \nevidence remains considerably more limited than their \noverall cardiovascular outcome data. In a biomarker \nanalysis of the EMPEROR-Preserved and EMPEROR-\nReduced trials, empagliflozin reduced circulating PICP \nat 12 and 52  weeks and PRO-C3 at 52  weeks, whereas \nseveral other markers of collagen synthesis and degrada-\ntion remained unchanged [193]. These findings are con-\nsistent with an effect on collagen turnover but do not \ndirectly demonstrate regression of myocardial fibrosis. \nMore recently, a small randomized study in patients with \nHFpEF and type 2 diabetes reported a greater reduction \nin CMR-derived extracellular volume with dapagliflozin \nthan with placebo over 12  months [194]. Thus, imag-\ning evidence supporting a potential antifibrotic effect of \nSGLT2 inhibition is beginning to emerge, but remains \nconfined to selected patient populations and requires \nconfirmation in larger studies."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Pirfenidone is among the few emerging antifibrotic agents to have been evaluated using a direct imaging end-point related to myocardial fibrosis. In the randomized, double-blind, phase 2 PIROUETTE trial, 94 patients with HFpEF and CMR-defined myocardial fibrosis were assigned to pirfenidone or placebo for 52 weeks. Pirfe-nidone produced a greater reduction in CMR-derived myocardial extracellular volume than placebo, with a between-group difference of −1.21% (95% CI, −2.12 to −0.31; P = 0.009) [195]. However, the trial was relatively small, and no significant differences were observed in several secondary functional outcomes, including dias-tolic function, 6-min walk distance, and health-status measures. These results therefore provide phase 2 human imaging evidence that pirfenidone can reduce myocardial interstitial fibrosis, but whether this translates into mean-ingful clinical benefit remains to be established in larger outcome trials.",
+      "sources": [
+        {
+          "page": 16,
+          "block_id": "p16:b5",
+          "bbox": [
+            304.7243957519531,
+            145.7210693359375,
+            540.9122314453125,
+            364.25933837890625
+          ],
+          "raw_text": "Pirfenidone is among the few emerging antifibrotic \nagents to have been evaluated using a direct imaging end-\npoint related to myocardial fibrosis. In the randomized, \ndouble-blind, phase 2 PIROUETTE trial, 94 patients \nwith HFpEF and CMR-defined myocardial fibrosis were \nassigned to pirfenidone or placebo for 52  weeks. Pirfe-\nnidone produced a greater reduction in CMR-derived \nmyocardial extracellular volume than placebo, with a \nbetween-group difference of −1.21% (95% CI, −2.12 to \n−0.31; P = 0.009) [195]. However, the trial was relatively \nsmall, and no significant differences were observed in \nseveral secondary functional outcomes, including dias-\ntolic function, 6-min walk distance, and health-status \nmeasures. These results therefore provide phase 2 human \nimaging evidence that pirfenidone can reduce myocardial \ninterstitial fibrosis, but whether this translates into mean-\ningful clinical benefit remains to be established in larger \noutcome trials."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Targeting ECM cross-linking represents another emerging antifibrotic approach. SNT-5382 is a small-molecule inhibitor of lysyl oxidase-like 2 (LOXL2), an enzyme involved in collagen cross-linking and matrix stabilization. In a mouse model of MI, SNT-5382 reduced cardiac fibrosis and improved cardiac function [196]. The compound subsequently entered phase 1 clinical evaluation, in which single- and multiple-ascending-dose studies in healthy volunteers demonstrated acceptable tolerability, favorable pharmacokinetic characteristics, and sustained LOXL2 target engagement. Importantly, these phase 1 studies were designed to assess safety, pharmacokinetics, and target engagement rather than antifibrotic efficacy in patients with heart failure. Thus, although SNT-5382 has demonstrated preclinical antifi-brotic activity and early clinical feasibility, its therapeutic efficacy against cardiac fibrosis in patients remains to be determined.",
+      "sources": [
+        {
+          "page": 16,
+          "block_id": "p16:b6",
+          "bbox": [
+            304.7243957519531,
+            361.7211608886719,
+            540.9200439453125,
+            580.2545166015625
+          ],
+          "raw_text": "Targeting ECM cross-linking represents another \nemerging antifibrotic approach. SNT-5382 is a small-\nmolecule inhibitor of lysyl oxidase-like 2 (LOXL2), an \nenzyme involved in collagen cross-linking and matrix \nstabilization. In a mouse model of MI, SNT-5382 reduced \ncardiac fibrosis and improved cardiac function [196]. \nThe compound subsequently entered phase 1 clinical \nevaluation, in which single- and multiple-ascending-dose \nstudies in healthy volunteers demonstrated acceptable \ntolerability, favorable pharmacokinetic characteristics, \nand sustained LOXL2 target engagement. Importantly, \nthese phase 1 studies were designed to assess safety, \npharmacokinetics, and target engagement rather than \nantifibrotic efficacy in patients with heart failure. Thus, \nalthough SNT-5382 has demonstrated preclinical antifi-\nbrotic activity and early clinical feasibility, its therapeutic \nefficacy against cardiac fibrosis in patients remains to be \ndetermined."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Alagebrium, an advanced glycation end-product (AGE) cross-link breaker, has also been investigated as a means of modifying ECM cross-linking and myocar-dial stiffness. In the randomized, double-blind, placebo-controlled BENEFICIAL trial, 102 patients with chronic heart failure and left ventricular systolic dysfunction received alagebrium or placebo for 36 weeks. Alagebrium did not improve the primary endpoint of exercise capac-ity, and no significant benefits were observed across sev-eral secondary measures of cardiac function [197]. Thus, although disruption of AGE-mediated matrix cross-linking remains mechanistically relevant, this trial did",
+      "sources": [
+        {
+          "page": 16,
+          "block_id": "p16:b7",
+          "bbox": [
+            304.7243957519531,
+            577.71630859375,
+            540.9111938476562,
+            724.2545166015625
+          ],
+          "raw_text": "Alagebrium, an advanced glycation end-product \n(AGE) cross-link breaker, has also been investigated as \na means of modifying ECM cross-linking and myocar-\ndial stiffness. In the randomized, double-blind, placebo-\ncontrolled BENEFICIAL trial, 102 patients with chronic \nheart failure and left ventricular systolic dysfunction \nreceived alagebrium or placebo for 36 weeks. Alagebrium \ndid not improve the primary endpoint of exercise capac-\nity, and no significant benefits were observed across sev-\neral secondary measures of cardiac function [197]. Thus, \nalthough disruption of AGE-mediated matrix cross-\nlinking remains mechanistically relevant, this trial did"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Transglutaminase 2 (TG2) represents another potential ECM-related therapeutic target because of its involve-ment in protein cross-linking, matrix deposition, and TGF-β1 signaling. In vitro, the selective TG2 inhibitor 1–155 attenuated TGF-β1-induced fibroblast-to-myofi-broblast transition, endothelial-to-mesenchymal tran-sition, and matrix deposition. In vivo, TG2 inhibition reduced collagen deposition and TG2-mediated protein cross-linking in mouse models of both Ang II-induced interstitial fibrosis and MI [198]. These findings support TG2 inhibition as a potential preclinical antifibrotic strat-egy, although its efficacy and safety in patients with car-diac fibrosis remain to be established.",
+      "sources": [
+        {
+          "page": 17,
+          "block_id": "p17:b2",
+          "bbox": [
+            56.692901611328125,
+            447.12823486328125,
+            292.8816833496094,
+            605.6712036132812
+          ],
+          "raw_text": "Transglutaminase 2 (TG2) represents another potential \nECM-related therapeutic target because of its involve-\nment in protein cross-linking, matrix deposition, and \nTGF-β1 signaling. In  vitro, the selective TG2 inhibitor \n1–155 attenuated TGF-β1-induced fibroblast-to-myofi-\nbroblast transition, endothelial-to-mesenchymal tran-\nsition, and matrix deposition. In  vivo, TG2 inhibition \nreduced collagen deposition and TG2-mediated protein \ncross-linking in mouse models of both Ang II-induced \ninterstitial fibrosis and MI [198]. These findings support \nTG2 inhibition as a potential preclinical antifibrotic strat-\negy, although its efficacy and safety in patients with car-\ndiac fibrosis remain to be established."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "improved cardiac function, providing proof of con-cept that activated fibroblasts can be therapeutically targeted [199]. A subsequent study developed a tran-sient in vivo CAR-T strategy using modified mRNA encapsulated in T-cell-targeted lipid nanoparticles. This approach generated transient FAP-directed CAR T cells in vivo, reduced cardiac fibrosis, and improved cardiac function in a mouse model of cardiac injury [200]. Together, these studies demonstrate the feasibil-ity of FAP-directed cellular immunotherapy in preclini-cal models of cardiac fibrosis; however, its safety, target specificity, and therapeutic efficacy in humans remain unknown. Vaccination against FAP represents an alter-native strategy for targeting activated fibroblasts. In a murine model of chronic cardiac stress induced by con-tinuous administration of angiotensin II and phenyle-phrine, a FAP peptide vaccine combined with a CpG K3 adjuvant increased anti-FAP antibody titers, reduced the accumulation of FAP-positive myofibroblasts, and decreased cardiac fibrosis [201]. No systemic or organ-specific inflammation attributable to antibody-dependent cytotoxicity was detected, and no adverse effects were observed in additional models of MI or skin injury. These findings provide preclinical proof of concept for FAP-directed vaccination, although its long-term safety, specificity, and therapeutic efficacy in humans remain to be determined.",
+      "sources": [
+        {
+          "page": 17,
+          "block_id": "p17:b4",
+          "bbox": [
+            304.7210998535156,
+            423.11883544921875,
+            540.9102783203125,
+            725.6326904296875
+          ],
+          "raw_text": "improved cardiac function, providing proof of con-\ncept that activated fibroblasts can be therapeutically \ntargeted [199]. A subsequent study developed a tran-\nsient in  vivo CAR-T strategy using modified mRNA \nencapsulated in T-cell-targeted lipid nanoparticles. \nThis approach generated transient FAP-directed CAR \nT cells in vivo, reduced cardiac fibrosis, and improved \ncardiac function in a mouse model of cardiac injury \n[200]. Together, these studies demonstrate the feasibil-\nity of FAP-directed cellular immunotherapy in preclini-\ncal models of cardiac fibrosis; however, its safety, target \nspecificity, and therapeutic efficacy in humans remain \nunknown. Vaccination against FAP represents an alter-\nnative strategy for targeting activated fibroblasts. In a \nmurine model of chronic cardiac stress induced by con-\ntinuous administration of angiotensin II and phenyle-\nphrine, a FAP peptide vaccine combined with a CpG K3 \nadjuvant increased anti-FAP antibody titers, reduced \nthe accumulation of FAP-positive myofibroblasts, \nand decreased cardiac fibrosis [201]. No systemic or \norgan-specific inflammation attributable to antibody-\ndependent cytotoxicity was detected, and no adverse \neffects were observed in additional models of MI or \nskin injury. These findings provide preclinical proof \nof concept for FAP-directed vaccination, although its"
+        },
+        {
+          "page": 18,
+          "block_id": "p18:b1",
+          "bbox": [
+            56.692901611328125,
+            85.730712890625,
+            292.8493347167969,
+            112.25929260253906
+          ],
+          "raw_text": "long-term safety, specificity, and therapeutic efficacy in \nhumans remain to be determined."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "In a small clinical study of patients with stable heart failure with reduced ejection fraction (HFrEF), nicotina-mide riboside (NR) was well tolerated and approximately doubled whole-blood ­NAD+ levels [207]. However, the study did not assess myocardial fibrosis or establish that any clinical effects were mediated through SIRT3. By contrast, evidence for exogenous NADPH remains pre-dominantly preclinical. In experimental models of path-ological cardiac hypertrophy and heart failure, NADPH increased SIRT3 expression and activity, enhanced mito-chondrial protein deacetylation, and improved cardiac energetics and function [208]. Targeted gene delivery represents another experimental strategy. Ultrasound-targeted microbubble destruction (UTMD)-mediated SIRT3 delivery increased cardiac SIRT3 expression and attenuated adverse remodeling in a porcine model of pathological cardiac hypertrophy [181]. Thus, although",
+      "sources": [
+        {
+          "page": 18,
+          "block_id": "p18:b6",
+          "bbox": [
+            304.7200927734375,
+            253.72589111328125,
+            540.9033813476562,
+            460.2353820800781
+          ],
+          "raw_text": "In a small clinical study of patients with stable heart \nfailure with reduced ejection fraction (HFrEF), nicotina-\nmide riboside (NR) was well tolerated and approximately \ndoubled whole-blood ­NAD+ levels [207]. However, the \nstudy did not assess myocardial fibrosis or establish that \nany clinical effects were mediated through SIRT3. By \ncontrast, evidence for exogenous NADPH remains pre-\ndominantly preclinical. In experimental models of path-\nological cardiac hypertrophy and heart failure, NADPH \nincreased SIRT3 expression and activity, enhanced mito-\nchondrial protein deacetylation, and improved cardiac \nenergetics and function [208]. Targeted gene delivery \nrepresents another experimental strategy. Ultrasound-\ntargeted microbubble destruction (UTMD)-mediated \nSIRT3 delivery increased cardiac SIRT3 expression and \nattenuated adverse remodeling in a porcine model of \npathological cardiac hypertrophy [181]. Thus, although"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Conclusion and outlook Cardiac fibrosis is not simply a static endpoint character-ized by excessive ECM deposition; rather, it is a dynamic remodeling response to diverse pathological stimuli [1, 210]. In some settings, fibrotic remodeling is essential for maintaining tissue integrity and facilitating repair. Under persistent pathological stress, however, this response can become maladaptive and contribute to increased myo-cardial stiffness, electrical conduction abnormalities, and progression of heart failure. The central challenge is therefore not merely to identify profibrotic pathways, but to determine when fibrosis becomes pathological, in which disease contexts it is most consequential, and at what stage therapeutic intervention is likely to be most effective [211].",
+      "sources": [
+        {
+          "page": 19,
+          "block_id": "p19:b3",
+          "bbox": [
+            56.692901611328125,
+            329.5713195800781,
+            292.8807373046875,
+            512.9526977539062
+          ],
+          "raw_text": "Conclusion and outlook\nCardiac fibrosis is not simply a static endpoint character-\nized by excessive ECM deposition; rather, it is a dynamic \nremodeling response to diverse pathological stimuli [1, \n210]. In some settings, fibrotic remodeling is essential for \nmaintaining tissue integrity and facilitating repair. Under \npersistent pathological stress, however, this response can \nbecome maladaptive and contribute to increased myo-\ncardial stiffness, electrical conduction abnormalities, \nand progression of heart failure. The central challenge \nis therefore not merely to identify profibrotic pathways, \nbut to determine when fibrosis becomes pathological, in \nwhich disease contexts it is most consequential, and at \nwhat stage therapeutic intervention is likely to be most \neffective [211]."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Lis K, et al. Single-cell expression profiling reveals dynamic flux of cardiac stromal, vascular and immune cells in health and injury. Elife. 2019;8:e43882. https://​doi.​org/​10.​7554/​eLife.​43882. 25. Fu X, Khalil H, Kanisicak O, Boyer JG, Vagnozzi RJ, Maliken BD, et al.",
+      "sources": [
+        {
+          "page": 20,
+          "block_id": "p20:b22",
+          "bbox": [
+            304.89794921875,
+            339.01593017578125,
+            529.8378295898438,
+            374.513427734375
+          ],
+          "raw_text": "Lis K, et al. Single-cell expression profiling reveals dynamic flux of \ncardiac stromal, vascular and immune cells in health and injury. Elife. \n2019;8:e43882. https://​doi.​org/​10.​7554/​eLife.​43882.\n\t 25.\t Fu X, Khalil H, Kanisicak O, Boyer JG, Vagnozzi RJ, Maliken BD, et al."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "of mineralocorticoid receptors from macrophages protects against deoxycorticosterone/salt-induced cardiac fibrosis and increased blood pressure. Hypertension. 2009;54(3):537–43. https://​doi.​org/​10.​1161/​ HYPER​TENSI​ONAHA.​109.​131110. 60. Li C, Sun X-N, Zeng M-R, Zheng X-J, Zhang Y-Y, Wan Q, et al. Mineralo‑",
+      "sources": [
+        {
+          "page": 21,
+          "block_id": "p21:b27",
+          "bbox": [
+            304.9129638671875,
+            294.0150146484375,
+            536.7904663085938,
+            338.51251220703125
+          ],
+          "raw_text": "of mineralocorticoid receptors from macrophages protects against \ndeoxycorticosterone/salt-induced cardiac fibrosis and increased blood \npressure. Hypertension. 2009;54(3):537–43. https://​doi.​org/​10.​1161/​\nHYPER​TENSI​ONAHA.​109.​131110.\n\t 60.\t Li C, Sun X-N, Zeng M-R, Zheng X-J, Zhang Y-Y, Wan Q, et al. Mineralo‑"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "et al. Evidence for intramyocardial disruption of lipid metabolism and increased myocardial ketone utilization in advanced human heart failure. Circulation. 2016;133(8):706–16. https://​doi.​org/​10.​1161/​CIRCU​ LATIO​NAHA.​115.​017545. 112. Ho KL, Zhang L, Wagg C, Al Batran R, Gopal K, Levasseur J, et al.",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b4",
+          "bbox": [
+            56.71540069580078,
+            168.0150146484375,
+            286.53045654296875,
+            212.51251220703125
+          ],
+          "raw_text": "et al. Evidence for intramyocardial disruption of lipid metabolism and \nincreased myocardial ketone utilization in advanced human heart \nfailure. Circulation. 2016;133(8):706–16. https://​doi.​org/​10.​1161/​CIRCU​\nLATIO​NAHA.​115.​017545.\n\t112.\t Ho KL, Zhang L, Wagg C, Al Batran R, Gopal K, Levasseur J, et al."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Increased ketone body oxidation provides additional energy for the failing heart without improving cardiac efficiency. Cardiovasc Res. 2019;115(11):1606–16. https://​doi.​org/​10.​1093/​cvr/​cvz045. 113. Kim J, Kundu M, Viollet B, Guan K-L. AMPK and mTOR regulate",
+      "sources": [
+        {
+          "page": 23,
+          "block_id": "p23:b5",
+          "bbox": [
+            56.722900390625,
+            213.0150146484375,
+            279.7353820800781,
+            248.51251220703125
+          ],
+          "raw_text": "Increased ketone body oxidation provides additional energy for the \nfailing heart without improving cardiac efficiency. Cardiovasc Res. \n2019;115(11):1606–16. https://​doi.​org/​10.​1093/​cvr/​cvz045.\n\t113.\t Kim J, Kundu M, Viollet B, Guan K-L. AMPK and mTOR regulate"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Smits JFM, Daemen MJAP, et al. Increased matrix metalloproteinase-8 and -9 activity in patients with infarct rupture after myocardial infarc‑ tion. Cardiovasc Pathol. 2009;18(1):37–43. https://​doi.​org/​10.​1016/j.​ carpa​th.​2007.​12.​012. 148. Heymans S, Schroen B, Vermeersch P, Milting H, Gao F, Kassner A,",
+      "sources": [
+        {
+          "page": 24,
+          "block_id": "p24:b4",
+          "bbox": [
+            56.71540832519531,
+            177.0150146484375,
+            291.0003967285156,
+            221.51251220703125
+          ],
+          "raw_text": "Smits JFM, Daemen MJAP, et al. Increased matrix metalloproteinase-8 \nand -9 activity in patients with infarct rupture after myocardial infarc‑\ntion. Cardiovasc Pathol. 2009;18(1):37–43. https://​doi.​org/​10.​1016/j.​\ncarpa​th.​2007.​12.​012.\n\t148.\t Heymans S, Schroen B, Vermeersch P, Milting H, Gao F, Kassner A,"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "et al. Increased cardiac expression of tissue inhibitor of metallopro‑ teinase-1 and tissue inhibitor of metalloproteinase-2 is related to cardiac fibrosis and dysfunction in the chronic pressure-overloaded human heart. Circulation. 2005;112(8):1136–44. https://​doi.​org/​10.​ 1161/​CIRCU​LATIO​NAHA.​104.​516963. 149. Creemers EEJM, Davis JN, Parkhurst AM, Leenders P, Dowdy KB,",
+      "sources": [
+        {
+          "page": 24,
+          "block_id": "p24:b5",
+          "bbox": [
+            56.722900390625,
+            222.0150146484375,
+            286.28289794921875,
+            275.51251220703125
+          ],
+          "raw_text": "et al. Increased cardiac expression of tissue inhibitor of metallopro‑\nteinase-1 and tissue inhibitor of metalloproteinase-2 is related to \ncardiac fibrosis and dysfunction in the chronic pressure-overloaded \nhuman heart. Circulation. 2005;112(8):1136–44. https://​doi.​org/​10.​\n1161/​CIRCU​LATIO​NAHA.​104.​516963.\n\t149.\t Creemers EEJM, Davis JN, Parkhurst AM, Leenders P, Dowdy KB,"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "et al. Myocardial collagen cross-linking is associated with heart failure hospitalization in patients with hypertensive heart failure. J Am Coll Cardiol. 2016;67(3):251–60. https://​doi.​org/​10.​1016/j.​jacc.​2015.​10.​063. 153. González A, López B, Ravassa S, San José G, Díez J. The complex",
+      "sources": [
+        {
+          "page": 24,
+          "block_id": "p24:b9",
+          "bbox": [
+            56.752891540527344,
+            384.0150146484375,
+            292.26556396484375,
+            419.51251220703125
+          ],
+          "raw_text": "et al. Myocardial collagen cross-linking is associated with heart failure \nhospitalization in patients with hypertensive heart failure. J Am Coll \nCardiol. 2016;67(3):251–60. https://​doi.​org/​10.​1016/j.​jacc.​2015.​10.​063.\n\t153.\t González A, López B, Ravassa S, San José G, Díez J. The complex"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "toxin modulates the expression of sirtuin proteins in PBMC in humans. Mediators Inflamm. 2013. https://​doi.​org/​10.​1155/​2013/​876943. 184. de Boer RA, De Keulenaer G, Bauersachs J, Brutsaert D, Cleland JG, Diez J,",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b5",
+          "bbox": [
+            56.72540283203125,
+            222.0150146484375,
+            285.8429870605469,
+            248.51251220703125
+          ],
+          "raw_text": "toxin modulates the expression of sirtuin proteins in PBMC in humans. \nMediators Inflamm. 2013. https://​doi.​org/​10.​1155/​2013/​876943.\n\t184.\t de Boer RA, De Keulenaer G, Bauersachs J, Brutsaert D, Cleland JG, Diez J,"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "tors in cultured adult rat cardiac fibroblasts. Coupling to signaling systems and gene expression. J Clin Invest. 1994;93(6):2372–8. https://​doi.​org/​10.​ 1172/​JCI11​7243. 186. Brilla CG, Funck RC, Rupp H. Lisinopril-mediated regression of myocar‑",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b7",
+          "bbox": [
+            56.740386962890625,
+            303.0150146484375,
+            290.7786865234375,
+            338.51251220703125
+          ],
+          "raw_text": "tors in cultured adult rat cardiac fibroblasts. Coupling to signaling systems \nand gene expression. J Clin Invest. 1994;93(6):2372–8. https://​doi.​org/​10.​\n1172/​JCI11​7243.\n\t186.\t Brilla CG, Funck RC, Rupp H. Lisinopril-mediated regression of myocar‑"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "dial fibrosis in patients with hypertensive heart disease. Circulation. 2000;102(12):1388–93. https://​doi.​org/​10.​1161/​01.​cir.​102.​12.​1388. 187. Díez J, Querejeta R, López B, González A, Larman M, Martínez Ubago JL.",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b8",
+          "bbox": [
+            56.74787902832031,
+            339.0150146484375,
+            282.4004211425781,
+            365.51251220703125
+          ],
+          "raw_text": "dial fibrosis in patients with hypertensive heart disease. Circulation. \n2000;102(12):1388–93. https://​doi.​org/​10.​1161/​01.​cir.​102.​12.​1388.\n\t187.\t Díez J, Querejeta R, López B, González A, Larman M, Martínez Ubago JL."
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "Losartan-dependent regression of myocardial fibrosis is associated with reduction of left ventricular chamber stiffness in hypertensive patients. Circulation. 2002;105(21):2512–7. https://​doi.​org/​10.​1161/​01.​cir.​00000​ 17264.​66561.​3d. 188. McCurley A, Jaffe IZ. Mineralocorticoid receptors in vascular function and",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b9",
+          "bbox": [
+            56.75536346435547,
+            366.0150146484375,
+            288.2660827636719,
+            410.51251220703125
+          ],
+          "raw_text": "Losartan-dependent regression of myocardial fibrosis is associated with \nreduction of left ventricular chamber stiffness in hypertensive patients. \nCirculation. 2002;105(21):2512–7. https://​doi.​org/​10.​1161/​01.​cir.​00000​\n17264.​66561.​3d.\n\t188.\t McCurley A, Jaffe IZ. Mineralocorticoid receptors in vascular function and"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "et al. The effect of spironolactone on cardiovascular function and markers of fibrosis in people at increased risk of developing heart failure: the heart “OMics” in AGEing (HOMAGE) randomized clinical trial. Eur Heart J. 2021;42(6):684–96. https://​doi.​org/​10.​1093/​eurhe​artj/​ehaa7​58. 191. Lee V, Dalakoti M, Zheng Q, Toh D-F, Boubertakh R, Bryant JA, et al. Effects",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b12",
+          "bbox": [
+            56.77784729003906,
+            474.0150146484375,
+            289.79534912109375,
+            518.5125122070312
+          ],
+          "raw_text": "et al. The effect of spironolactone on cardiovascular function and markers \nof fibrosis in people at increased risk of developing heart failure: the \nheart “OMics” in AGEing (HOMAGE) randomized clinical trial. Eur Heart J. \n2021;42(6):684–96. https://​doi.​org/​10.​1093/​eurhe​artj/​ehaa7​58.\n\t191.\t Lee V, Dalakoti M, Zheng Q, Toh D-F, Boubertakh R, Bryant JA, et al. Effects"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "AL, et al. Effects of empagliflozin on collagen biomarkers in patients with heart failure: findings from the EMPEROR trials. Eur J Heart Fail. 2024;26(2):274–84. https://​doi.​org/​10.​1002/​ejhf.​3101. 194. Albulushi A, Askari KM, Al-Abedi AM, Al-Kulaibi MA, Hasan MS, Hosseini Z,",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b15",
+          "bbox": [
+            56.80035400390625,
+            591.0150146484375,
+            288.36444091796875,
+            626.5125122070312
+          ],
+          "raw_text": "AL, et al. Effects of empagliflozin on collagen biomarkers in patients \nwith heart failure: findings from the EMPEROR trials. Eur J Heart Fail. \n2024;26(2):274–84. https://​doi.​org/​10.​1002/​ejhf.​3101.\n\t194.\t Albulushi A, Askari KM, Al-Abedi AM, Al-Kulaibi MA, Hasan MS, Hosseini Z,"
+        }
+      ],
+      "reference_marker": false
+    },
+    {
+      "section": "References",
+      "reason": "non_evidence_section",
+      "text": "mel YM, et al. Effects of alagebrium, an advanced glycation endproduct breaker, on exercise tolerance and cardiac function in patients with chronic heart failure. Eur J Heart Fail. 2011;13(8):899–908. https://​doi.​org/​ 10.​1093/​eurjhf/​hfr067. 198. Wang Z, Stuckey DJ, Murdoch CE, Camelliti P, Lip GYH, Griffin M. Cardiac",
+      "sources": [
+        {
+          "page": 25,
+          "block_id": "p25:b20",
+          "bbox": [
+            304.8628845214844,
+            96.0150146484375,
+            534.6629028320312,
+            140.51251220703125
+          ],
+          "raw_text": "mel YM, et al. Effects of alagebrium, an advanced glycation endproduct \nbreaker, on exercise tolerance and cardiac function in patients with \nchronic heart failure. Eur J Heart Fail. 2011;13(8):899–908. https://​doi.​org/​\n10.​1093/​eurjhf/​hfr067.\n\t198.\t Wang Z, Stuckey DJ, Murdoch CE, Camelliti P, Lip GYH, Griffin M. Cardiac"
+        }
+      ],
+      "reference_marker": false
+    }
+  ]
+}

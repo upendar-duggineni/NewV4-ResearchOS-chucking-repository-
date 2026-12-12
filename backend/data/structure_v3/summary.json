@@ -1,0 +1,335 @@
+[
+  {
+    "filename": "PMC11121464.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "2. Results",
+      "4. Materials and Methods",
+      "References"
+    ],
+    "paragraphs": 103,
+    "captions": 9,
+    "cross_page_joins": 3,
+    "excluded": 26,
+    "review": 22
+  },
+  {
+    "filename": "PMC11351818.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "8. Conclusions",
+      "References"
+    ],
+    "paragraphs": 213,
+    "captions": 5,
+    "cross_page_joins": 6,
+    "excluded": 26,
+    "review": 63
+  },
+  {
+    "filename": "PMC11728141.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "6. Conclusions",
+      "References"
+    ],
+    "paragraphs": 87,
+    "captions": 6,
+    "cross_page_joins": 7,
+    "excluded": 29,
+    "review": 5
+  },
+  {
+    "filename": "PMC11985341.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Results",
+      "Discussion",
+      "References",
+      "Methods",
+      "Data availability",
+      "References",
+      "Acknowledgements"
+    ],
+    "paragraphs": 994,
+    "captions": 6,
+    "cross_page_joins": 2,
+    "excluded": 51,
+    "review": 781
+  },
+  {
+    "filename": "PMC12032538.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "Discussion",
+      "Conclusions",
+      "References"
+    ],
+    "paragraphs": 107,
+    "captions": 3,
+    "cross_page_joins": 6,
+    "excluded": 13,
+    "review": 31
+  },
+  {
+    "filename": "PMC12583478.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Results",
+      "Discussion",
+      "Methods",
+      "Data availability",
+      "References",
+      "Acknowledgements"
+    ],
+    "paragraphs": 461,
+    "captions": 6,
+    "cross_page_joins": 5,
+    "excluded": 38,
+    "review": 266
+  },
+  {
+    "filename": "PMC12681555.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Introduction",
+      "Materials and methods",
+      "Results",
+      "Discussion",
+      "Acknowledgments",
+      "Conclusions",
+      "References"
+    ],
+    "paragraphs": 137,
+    "captions": 6,
+    "cross_page_joins": 4,
+    "excluded": 17,
+    "review": 9
+  },
+  {
+    "filename": "PMC12913529.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1 Introduction",
+      "3 Conclusions",
+      "References"
+    ],
+    "paragraphs": 392,
+    "captions": 4,
+    "cross_page_joins": 13,
+    "excluded": 43,
+    "review": 25
+  },
+  {
+    "filename": "PMC13026035.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "1. Introduction",
+      "2. Materials and Methods",
+      "12. Conclusions",
+      "References"
+    ],
+    "paragraphs": 306,
+    "captions": 11,
+    "cross_page_joins": 6,
+    "excluded": 42,
+    "review": 133
+  },
+  {
+    "filename": "PMC13183181.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "Introduction",
+      "Data Availability",
+      "References",
+      "Conclusion"
+    ],
+    "paragraphs": 225,
+    "captions": 6,
+    "cross_page_joins": 0,
+    "excluded": 0,
+    "review": 49
+  },
+  {
+    "filename": "PMC13332116.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "5. Conclusions",
+      "Acknowledgements",
+      "Data availability",
+      "References"
+    ],
+    "paragraphs": 1260,
+    "captions": 16,
+    "cross_page_joins": 11,
+    "excluded": 74,
+    "review": 481
+  },
+  {
+    "filename": "PMC13562571.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Results",
+      "Discussion",
+      "Methods",
+      "Data availability",
+      "References",
+      "Acknowledgements"
+    ],
+    "paragraphs": 325,
+    "captions": 10,
+    "cross_page_joins": 4,
+    "excluded": 41,
+    "review": 41
+  },
+  {
+    "filename": "PMC13582753.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "Introduction",
+      "References",
+      "Acknowledgements",
+      "Data availability",
+      "References"
+    ],
+    "paragraphs": 423,
+    "captions": 7,
+    "cross_page_joins": 11,
+    "excluded": 25,
+    "review": 27
+  },
+  {
+    "filename": "PMC13612773.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "Introduction",
+      "Conclusion",
+      "Data availability",
+      "Acknowledgements",
+      "References"
+    ],
+    "paragraphs": 1256,
+    "captions": 11,
+    "cross_page_joins": 9,
+    "excluded": 37,
+    "review": 493
+  },
+  {
+    "filename": "PMC13741208.1.pdf",
+    "sections": [
+      "Unclassified",
+      "ABSTRACT",
+      "Acknowledgments",
+      "References"
+    ],
+    "paragraphs": 926,
+    "captions": 10,
+    "cross_page_joins": 7,
+    "excluded": 36,
+    "review": 343
+  },
+  {
+    "filename": "PMC13752721.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1 Introduction",
+      "5 Conclusion",
+      "Acknowledgments",
+      "References"
+    ],
+    "paragraphs": 211,
+    "captions": 2,
+    "cross_page_joins": 4,
+    "excluded": 19,
+    "review": 29
+  },
+  {
+    "filename": "PMC6927666.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "Introduction",
+      "Results",
+      "Discussion",
+      "Materials and methods",
+      "Acknowledgments",
+      "References"
+    ],
+    "paragraphs": 337,
+    "captions": 9,
+    "cross_page_joins": 13,
+    "excluded": 99,
+    "review": 36
+  },
+  {
+    "filename": "PMC8509789.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "References"
+    ],
+    "paragraphs": 128,
+    "captions": 6,
+    "cross_page_joins": 8,
+    "excluded": 23,
+    "review": 23
+  },
+  {
+    "filename": "PMC9663424.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Results",
+      "Discussion",
+      "Limitations",
+      "Methods",
+      "Data availability",
+      "References",
+      "Acknowledgements"
+    ],
+    "paragraphs": 623,
+    "captions": 7,
+    "cross_page_joins": 3,
+    "excluded": 37,
+    "review": 495
+  },
+  {
+    "filename": "PMC9857213.1.pdf",
+    "sections": [
+      "Unclassified",
+      "1. Introduction",
+      "2. Methods",
+      "3. Results",
+      "4. Discussion",
+      "References"
+    ],
+    "paragraphs": 81,
+    "captions": 5,
+    "cross_page_joins": 2,
+    "excluded": 19,
+    "review": 12
+  },
+  {
+    "filename": "PMC9980296.1.pdf",
+    "sections": [
+      "Unclassified",
+      "Abstract",
+      "1. Introduction",
+      "9. Conclusions",
+      "References"
+    ],
+    "paragraphs": 471,
+    "captions": 2,
+    "cross_page_joins": 16,
+    "excluded": 82,
+    "review": 11
+  }
+]
