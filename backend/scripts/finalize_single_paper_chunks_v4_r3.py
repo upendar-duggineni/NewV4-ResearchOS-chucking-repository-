@@ -287,10 +287,17 @@ def main():
         raise ValueError("Missing parent")
     # Rebuild a canonical reverse mapping from final child IDs.
     child_map={p["id"]:[] for p in parents}
+    standalone_figures=[]
     for c in prose+tables:
-        if not c.get("parent_id") or c["parent_id"] not in child_map:
+        parent_id=c.get("parent_id")
+        if not parent_id and c.get("type")=="figure_caption":
+            standalone_figures.append(c["id"])
+            continue
+        if not parent_id or parent_id not in child_map:
             raise ValueError("Missing parent for "+c["id"])
-        child_map[c["parent_id"]].append(c["id"])
+        child_map[parent_id].append(c["id"])
+    if sum(map(len,child_map.values()))+len(standalone_figures)!=len(prose)+len(tables):
+        raise ValueError("Child accounting mismatch")
     for parent in parents:
         parent["child_ids"]=child_map[parent["id"]]
         if "chunk_ids" in parent:
@@ -311,6 +318,7 @@ def main():
         section_kinds=dict(section_kind_counts),
         parents=len(parents),
         parent_child_links=sum(len(v) for v in child_map.values()),
+        standalone_figure_chunks=len(standalone_figures),
         table_section_paths_resolved=sum(bool(c["section_path"]) for c in tables),
         table_cells=len(cells),
         normalized_field_occurrences=changes,
