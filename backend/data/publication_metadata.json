@@ -1,0 +1,550 @@
+{
+ "31535829": {
+  "pmid": "31535829",
+  "pmcid": null,
+  "doi": "10.1056/nejmoa1911303",
+  "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction",
+  "authors": [
+   "McMurray JJV",
+   "Solomon SD",
+   "Inzucchi SE",
+   "Køber L",
+   "Kosiborod MN",
+   "Martinez FA",
+   "Ponikowski P",
+   "Sabatine MS",
+   "Anand IS",
+   "Bělohlávek J",
+   "Böhm M",
+   "Chiang CE",
+   "Chopra VK",
+   "de Boer RA",
+   "Desai AS",
+   "Diez M",
+   "Drozdz J",
+   "Dukát A",
+   "Ge J",
+   "Howlett JG",
+   "Katova T",
+   "Kitakaze M",
+   "Ljungman CEA",
+   "Merkely B",
+   "Nicolau JC",
+   "O'Meara E",
+   "Petrie MC",
+   "Vinh PN",
+   "Schou M",
+   "Tereshchenko S",
+   "Verma S",
+   "Held C",
+   "DeMets DL",
+   "Docherty KF",
+   "Jhund PS",
+   "Bengtsson O",
+   "Sjöstrand M",
+   "Langkilde AM"
+  ],
+  "journal": "The New England journal of medicine",
+  "year": "2019",
+  "pubdate": "2019 Nov 21",
+  "article_types": [
+   "Clinical Trial, Phase III",
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "31535829.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "32133741": {
+  "pmid": "32133741",
+  "pmcid": null,
+  "doi": "10.1002/ejhf.1741",
+  "title": "How to diagnose heart failure with preserved ejection fraction: the HFA-PEFF diagnostic algorithm: a consensus recommendation from the Heart Failure Association (HFA) of the European Society of Cardiology (ESC)",
+  "authors": [
+   "Pieske B",
+   "Tschöpe C",
+   "de Boer RA",
+   "Fraser AG",
+   "Anker SD",
+   "Donal E",
+   "Edelmann F",
+   "Fu M",
+   "Guazzi M",
+   "Lam CSP",
+   "Lancellotti P",
+   "Melenovsky V",
+   "Morris DA",
+   "Nagel E",
+   "Pieske-Kraigher E",
+   "Ponikowski P",
+   "Solomon SD",
+   "Vasan RS",
+   "Rutten FH",
+   "Voors AA",
+   "Ruschitzka F",
+   "Paulus WJ",
+   "Seferovic P",
+   "Filippatos G"
+  ],
+  "journal": "European journal of heart failure",
+  "year": "2020",
+  "pubdate": "2020 Mar",
+  "article_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Consensus Statement"
+  ],
+  "pdf_file": "32133741.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "32717061": {
+  "pmid": "32717061",
+  "pmcid": null,
+  "doi": "10.1093/cvr/cvaa228",
+  "title": "Heart failure with preserved ejection fraction: insights into diagnosis and pathophysiology",
+  "authors": [
+   "Nagueh SF"
+  ],
+  "journal": "Cardiovascular research",
+  "year": "2021",
+  "pubdate": "2021 Mar 21",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Video-Audio Media"
+  ],
+  "pdf_file": "32717061.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "33399862": {
+  "pmid": "33399862",
+  "pmcid": "PMC8479804",
+  "doi": "10.1093/cvr/cvaa350",
+  "title": "Approaches to treat pulmonary arterial hypertension by targeting BMPR2: from cell membrane to nucleus",
+  "authors": [
+   "Dunmore BJ",
+   "Jones RJ",
+   "Toshner MR",
+   "Upton PD",
+   "Morrell NW"
+  ],
+  "journal": "Cardiovascular research",
+  "year": "2021",
+  "pubdate": "2021 Sep 28",
+  "article_types": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't",
+   "Review"
+  ],
+  "pdf_file": "33399862.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "34353451": {
+  "pmid": "34353451",
+  "pmcid": null,
+  "doi": "10.1016/j.ccm.2021.04.006",
+  "title": "Sex Differences and the Role of Sex Hormones in Pulmonary Hypertension",
+  "authors": [
+   "Oakland HT",
+   "Joseph P"
+  ],
+  "journal": "Clinics in chest medicine",
+  "year": "2021",
+  "pubdate": "2021 Sep",
+  "article_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "pdf_file": "34353451.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "34449189": {
+  "pmid": "34449189",
+  "pmcid": null,
+  "doi": "10.1056/nejmoa2107038",
+  "title": "Empagliflozin in Heart Failure with a Preserved Ejection Fraction",
+  "authors": [
+   "Anker SD",
+   "Butler J",
+   "Filippatos G",
+   "Ferreira JP",
+   "Bocchi E",
+   "Böhm M",
+   "Brunner-La Rocca HP",
+   "Choi DJ",
+   "Chopra V",
+   "Chuquiure-Valenzuela E",
+   "Giannetti N",
+   "Gomez-Mesa JE",
+   "Janssens S",
+   "Januzzi JL",
+   "Gonzalez-Juanatey JR",
+   "Merkely B",
+   "Nicholls SJ",
+   "Perrone SV",
+   "Piña IL",
+   "Ponikowski P",
+   "Senni M",
+   "Sim D",
+   "Spinar J",
+   "Squire I",
+   "Taddei S",
+   "Tsutsui H",
+   "Verma S",
+   "Vinereanu D",
+   "Zhang J",
+   "Carson P",
+   "Lam CSP",
+   "Marx N",
+   "Zeller C",
+   "Sattar N",
+   "Jamal W",
+   "Schnaidt S",
+   "Schnee JM",
+   "Brueckmann M",
+   "Pocock SJ",
+   "Zannad F",
+   "Packer M"
+  ],
+  "journal": "The New England journal of medicine",
+  "year": "2021",
+  "pubdate": "2021 Oct 14",
+  "article_types": [
+   "Journal Article",
+   "Multicenter Study",
+   "Randomized Controlled Trial",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "34449189.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "34640448": {
+  "pmid": "34640448",
+  "pmcid": "PMC8509789",
+  "doi": "10.3390/jcm10194430",
+  "title": "A Review of the Molecular Mechanisms Underlying Cardiac Fibrosis and Atrial Fibrillation",
+  "authors": [
+   "Sygitowicz G",
+   "Maciejak-Jastrzębska A",
+   "Sitkiewicz D"
+  ],
+  "journal": "Journal of clinical medicine",
+  "year": "2021",
+  "pubdate": "2021 Sep 27",
+  "article_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "pdf_file": "34640448.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "36017548": {
+  "pmid": "36017548",
+  "pmcid": null,
+  "doi": "10.1093/eurheartj/ehac237",
+  "title": "2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension",
+  "authors": [
+   "Humbert M",
+   "Kovacs G",
+   "Hoeper MM",
+   "Badagliacca R",
+   "Berger RMF",
+   "Brida M",
+   "Carlsen J",
+   "Coats AJS",
+   "Escribano-Subias P",
+   "Ferrari P",
+   "Ferreira DS",
+   "Ghofrani HA",
+   "Giannakoulas G",
+   "Kiely DG",
+   "Mayer E",
+   "Meszaros G",
+   "Nagavci B",
+   "Olsson KM",
+   "Pepke-Zaba J",
+   "Quint JK",
+   "Rådegran G",
+   "Simonneau G",
+   "Sitbon O",
+   "Tonia T",
+   "Toshner M",
+   "Vachiery JL",
+   "Vonk Noordegraaf A",
+   "Delcroix M",
+   "Rosenkranz S"
+  ],
+  "journal": "European heart journal",
+  "year": "2022",
+  "pubdate": "2022 Oct 11",
+  "article_types": [
+   "Journal Article"
+  ],
+  "pdf_file": "36017548.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "36041474": {
+  "pmid": "36041474",
+  "pmcid": null,
+  "doi": "10.1016/s0140-6736(22)01429-5",
+  "title": "SGLT-2 inhibitors in patients with heart failure: a comprehensive meta-analysis of five randomised controlled trials",
+  "authors": [
+   "Vaduganathan M",
+   "Docherty KF",
+   "Claggett BL",
+   "Jhund PS",
+   "de Boer RA",
+   "Hernandez AF",
+   "Inzucchi SE",
+   "Kosiborod MN",
+   "Lam CSP",
+   "Martinez F",
+   "Shah SJ",
+   "Desai AS",
+   "McMurray JJV",
+   "Solomon SD"
+  ],
+  "journal": "Lancet (London, England)",
+  "year": "2022",
+  "pubdate": "2022 Sep 3",
+  "article_types": [
+   "Journal Article",
+   "Meta-Analysis"
+  ],
+  "pdf_file": "36041474.pdf",
+  "verified_by": "title_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "36603064": {
+  "pmid": "36603064",
+  "pmcid": null,
+  "doi": "10.1161/circresaha.122.321554",
+  "title": "BMPR2 Mutation and Metabolic Reprogramming in Pulmonary Arterial Hypertension",
+  "authors": [
+   "Cuthbertson I",
+   "Morrell NW",
+   "Caruso P"
+  ],
+  "journal": "Circulation research",
+  "year": "2023",
+  "pubdate": "2023 Jan 6",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "36603064.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "37087081": {
+  "pmid": "37087081",
+  "pmcid": null,
+  "doi": "10.1016/j.cpcardiol.2023.101745",
+  "title": "Literature Review: Pathophysiology of Heart Failure with Preserved Ejection Fraction",
+  "authors": [
+   "Ahmed F",
+   "Kahlon T",
+   "Mohamed TMA",
+   "Ghafghazi S",
+   "Settles D"
+  ],
+  "journal": "Current problems in cardiology",
+  "year": "2023",
+  "pubdate": "2023 Sep",
+  "article_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "pdf_file": "37087081.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "37939796": {
+  "pmid": "37939796",
+  "pmcid": null,
+  "doi": "10.1111/bph.16277",
+  "title": "Pulmonary arterial hypertension: Sex matters",
+  "authors": [
+   "Dignam JP",
+   "Sharma S",
+   "Stasinopoulos I",
+   "MacLean MR"
+  ],
+  "journal": "British journal of pharmacology",
+  "year": "2024",
+  "pubdate": "2024 Apr",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "37939796.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "38676892": {
+  "pmid": "38676892",
+  "pmcid": null,
+  "doi": "10.1007/978-1-0716-3846-0_12",
+  "title": "The Sugen/Hypoxia Rat Model for Pulmonary Hypertension and Right Heart Failure",
+  "authors": [
+   "Bikou O",
+   "Sassi Y"
+  ],
+  "journal": "Methods in molecular biology (Clifton, N.J.)",
+  "year": "2024",
+  "pubdate": "2024",
+  "article_types": [
+   "Journal Article",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "pdf_file": "38676892.pdf",
+  "verified_by": "title_found_on_page_8",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "38716930": {
+  "pmid": "38716930",
+  "pmcid": "PMC11346422",
+  "doi": "10.1042/bst20231547",
+  "title": "Bone morphogenetic protein signalling in pulmonary arterial hypertension: revisiting the BMPRII connection",
+  "authors": [
+   "Li W",
+   "Quigley K"
+  ],
+  "journal": "Biochemical Society transactions",
+  "year": "2024",
+  "pubdate": "2024 Jun 26",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "38716930.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "38944348": {
+  "pmid": "38944348",
+  "pmcid": null,
+  "doi": "10.1016/j.ijcard.2024.132304",
+  "title": "Heart failure with preserved ejection fraction epidemiology, pathophysiology, diagnosis and treatment strategies",
+  "authors": [
+   "Abdin A",
+   "Böhm M",
+   "Shahim B",
+   "Karlström P",
+   "Kulenthiran S",
+   "Skouri H",
+   "Lund LH"
+  ],
+  "journal": "International journal of cardiology",
+  "year": "2024",
+  "pubdate": "2024 Oct 1",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "38944348.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "39388691": {
+  "pmid": "39388691",
+  "pmcid": "PMC11502635",
+  "doi": "10.1089/jamp.2024.0016",
+  "title": "Current Overview of the Biology and Pharmacology in Sugen/Hypoxia-Induced Pulmonary Hypertension in Rats",
+  "authors": [
+   "Corboz MR",
+   "Nguyen TL",
+   "Stautberg A",
+   "Cipolla D",
+   "Perkins WR",
+   "Chapman RW"
+  ],
+  "journal": "Journal of aerosol medicine and pulmonary drug delivery",
+  "year": "2024",
+  "pubdate": "2024 Oct",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "pdf_file": "39388691.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "40544252": {
+  "pmid": "40544252",
+  "pmcid": "PMC12181927",
+  "doi": "10.1186/s12931-025-03290-x",
+  "title": "Insights from precision-cut lung slices-investigating mechanisms and therapeutics for pulmonary hypertension",
+  "authors": [
+   "Studley WR",
+   "Lamanna E",
+   "Nold-Petry CA",
+   "Qin CX",
+   "Bourke JE"
+  ],
+  "journal": "Respiratory research",
+  "year": "2025",
+  "pubdate": "2025 Jun 21",
+  "article_types": [
+   "Journal Article",
+   "Review"
+  ],
+  "pdf_file": "40544252.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ },
+ "40767089": {
+  "pmid": "40767089",
+  "pmcid": "PMC12331139",
+  "doi": "10.1097/mcp.0000000000001197",
+  "title": "Sex differences in pulmonary (arterial) hypertension: does it matter?",
+  "authors": [
+   "Ventetuolo CE",
+   "Sherman-Roe AE"
+  ],
+  "journal": "Current opinion in pulmonary medicine",
+  "year": "2025",
+  "pubdate": "2025 Sep 1",
+  "article_types": [
+   "Journal Article",
+   "Review",
+   "Research Support, N.I.H., Extramural"
+  ],
+  "pdf_file": "40767089.pdf",
+  "verified_by": "doi_on_page1",
+  "source": "PubMed (E-utilities) + PDF first page DOI check",
+  "retrieved": "2026-12-17"
+ }
+}

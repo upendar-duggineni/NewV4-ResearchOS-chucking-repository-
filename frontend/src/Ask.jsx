@@ -3,13 +3,26 @@ import React,{useState,useEffect,useRef} from 'react';
 const SECTIONS=[['established','Established evidence'],['emerging','Emerging / experimental evidence'],['contradictions_limitations','Contradictions and limitations']];
 
 function Refs({nums,citations,t}){
- return <>{nums.map(n=>{const c=citations.find(x=>x.ref===n);return <a key={n} className="cite" href={'#cite-'+t+'-'+n} title={c?('PMID '+c.pmid):''}>[{n}]</a>})}</>
+ return <>{nums.map(n=>{const c=citations.find(x=>x.ref===n);return <a key={n} className="cite" href={'#cite-'+t+'-'+n} title={c?((c.metadata&&c.metadata.title?c.metadata.title+' — ':'')+'PMID '+c.pmid):''}>[{n}]</a>})}</>
 }
 
 function plain(r){
  const sec=Object.fromEntries(SECTIONS);let out=r.question+'\n';
  for(const [k,title] of SECTIONS){const it=(r.claims||[]).filter(c=>c.section===k);if(it.length)out+='\n'+title+'\n'+it.map(c=>'- '+c.text+' '+c.citations.map(n=>'['+n+']').join('')).join('\n')+'\n'}
- out+='\nSources\n'+(r.citations||[]).map(c=>'['+c.ref+'] PMID '+c.pmid+' ('+c.source_file+')').join('\n');return out}
+ out+='\nSources\n'+(r.citations||[]).map(c=>'['+c.ref+'] '+(c.metadata?authorsText(c.metadata.authors)+'. '+c.metadata.title+'. '+c.metadata.journal+', '+c.metadata.year+'. '+(c.metadata.doi?'DOI '+c.metadata.doi+'. ':''):'')+'PMID '+c.pmid).join('\n');return out}
+function authorsText(a){if(!a||!a.length)return '';return a.length>3?a.slice(0,3).join(', ')+', et al.':a.join(', ')}
+function Source({c}){
+ const m=c.metadata;
+ return <>
+  {m?<><div className="src-title">{m.title}</div>
+   <div className="src-meta">{authorsText(m.authors)}{m.authors&&m.authors.length?' · ':''}{m.journal}{m.year?', '+m.year:''}</div></>
+   :<div className="src-meta">Bibliographic details unavailable</div>}
+  <div className="src-ids"><a href={'https://pubmed.ncbi.nlm.nih.gov/'+c.pmid+'/'} target="_blank" rel="noreferrer">PMID {c.pmid}</a>
+   {m&&m.pmcid?<> · <a href={'https://pmc.ncbi.nlm.nih.gov/articles/'+m.pmcid+'/'} target="_blank" rel="noreferrer">{m.pmcid}</a></>:null}
+   {m&&m.doi?<> · DOI <a href={'https://doi.org/'+m.doi} target="_blank" rel="noreferrer">{m.doi}</a></>:null}
+   <small> · {c.passages.length} passage{c.passages.length>1?'s':''} used</small></div>
+ </>
+}
 function Result({r,t}){
  if(!r)return null;
  const cites=r.citations||[];
@@ -23,8 +36,7 @@ function Result({r,t}){
     {c.text} {c.evidence_type&&<span className="etype">{c.evidence_type}</span>} <Refs nums={c.citations} citations={cites} t={t}/>
     <details><summary>Supporting quotes</summary>{c.evidence.map((e,j)=><blockquote key={j}>{e.quote}</blockquote>)}</details></li>)}</ul></section>})}
   {cites.length>0&&<section><h3>Sources</h3><ol className="sources">{cites.map(c=><li key={c.ref} id={'cite-'+t+'-'+c.ref} value={c.ref}>
-   <a href={'https://pubmed.ncbi.nlm.nih.gov/'+c.pmid+'/'} target="_blank" rel="noreferrer">PMID {c.pmid}</a> · {c.source_file}
-   <small> · {c.passages.length} passage{c.passages.length>1?'s':''} used</small>
+   <Source c={c}/>
    <details><summary>Passages</summary><ul className="passages">{c.passages.map((p,i)=><li key={i}><small>{p.kind.replace(/_/g,' ')}{p.section?' · '+p.section:''}{p.page_candidates?' · page ≈ '+p.page_candidates.join(', ')+' (unverified)':''}</small></li>)}</ul></details></li>)}</ol></section>}
   <div className="actions"><button onClick={()=>navigator.clipboard.writeText(plain(r))}>Copy answer</button><button onClick={()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(r,null,2)],{type:'application/json'}));a.download='answer.json';a.click()}}>Download JSON</button></div>
   <details><summary>How this was retrieved</summary><p className="hint">Search queries:</p><ul>{(r.queries||[]).map((q,i)=><li key={i}>{q}</li>)}</ul></details>

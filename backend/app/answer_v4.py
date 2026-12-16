@@ -101,6 +101,25 @@ _CACHE = {}
 CACHE_MAX = 100
 
 
+@lru_cache(maxsize=1)
+def _metadata():
+    """Bibliographic records by PMID (built by scripts/pipeline/fetch_publication_metadata.py).
+    Citation metadata always comes from here, never from the model. Missing file/record -> None."""
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / "data" / "publication_metadata.json"
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def citation_metadata(pmid):
+    m = _metadata().get(str(pmid)) if pmid else None
+    if not m:
+        return None
+    return {k: m.get(k) for k in ("title", "authors", "journal", "year", "doi", "pmcid", "article_types")}
+
+
 def condense(question, history):
     """Rewrite a follow-up into a standalone question using the last few turns."""
     turns = [{"question": h.get("question", "")[:500], "answer_summary": h.get("answer", "")[:700]}
@@ -194,7 +213,8 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
             if k not in pub_ref:
                 pub_ref[k] = len(order) + 1
                 order.append({"ref": pub_ref[k], "pmid": src["pmid"], "publication_id": src["publication_id"],
-                              "source_file": src["source_file"], "passages": [], "_seen": set()})
+                              "source_file": src["source_file"], "metadata": citation_metadata(src["pmid"]),
+                              "passages": [], "_seen": set()})
             entry = order[pub_ref[k] - 1]
             if src["chunk_id"] not in entry["_seen"]:
                 entry["_seen"].add(src["chunk_id"])

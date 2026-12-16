@@ -22,3 +22,7 @@
 .passages{margin:4px 0 6px;padding-left:18px}.sources details{display:inline-block;margin-left:8px;vertical-align:top}.sources details>summary{font-size:12px}
 
 .turn{margin-bottom:28px}.ghost{background:white;color:#174b85}.askgrid .conversation{max-height:calc(100vh - 230px);overflow:auto;padding-right:6px}
+
+.sources .src-title{font-weight:600;line-height:1.3}
+.sources .src-meta{color:#555;font-size:.9em}
+.sources .src-ids{font-size:.9em;margin:.15rem 0}
