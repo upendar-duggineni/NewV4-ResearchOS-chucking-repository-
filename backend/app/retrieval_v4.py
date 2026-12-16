@@ -1,0 +1,231 @@
+"""V4 retrieval over researchos_mvp: text, table and image collections.
+
+Hybrid = Atlas vector search per collection + local BM25 (no extra Atlas search
+indexes needed), fused with reciprocal rank fusion. Cross-document
+relationships from relationships_v4 are attached as related evidence.
+"""
+import math
+import os
+from concurrent.futures import ThreadPoolExecutor
+import re
+from collections import Counter, defaultdict
+from functools import lru_cache
+from pathlib import Path
+
+from dotenv import dotenv_values
+from google import genai
+from google.genai import types
+from pymongo import MongoClient
+
+BASE = Path(__file__).resolve().parents[1]
+COLLECTIONS = {"text_v4": "text_vector_index",
+               "tables_v4": "tables_vector_index",
+               "images_v4": "images_vector_index"}
+CROSS_KIND = "cross_document_combined"  # blends papers; not citable to one publication
+TOKEN = re.compile(r"[a-z0-9][a-z0-9\-β]*", re.I)
+STOP = set("the of and in to a is for with on by as an are was were be at or from that this these those it its which".split())
+
+
+AUTHOR_LIST = re.compile(r"\b[A-Z][A-Za-z\u00c0-\u017f'\-]+ [A-Z]{1,3}(?:,|\.(?:\s|$))")
+JOURNAL_REF = re.compile(r"\b(?:19|20)\d{2}\s*;\s*\d+|\b\d{4};\d+[:(]|\bdoi:|\bdoi\.org|\bet al\.,?\s+[A-Z][\w ]+\.\s*(?:19|20)\d{2}")
+BOILERPLATE = re.compile(r"^\s*(?:all authors\b|the authors? (?:declare|have no|report)|conflicts? of interest|competing interests?|"
+                         r"declaration of|funding\b|acknowledg|author contributions?|data availability|ethics|"
+                         r"supplementary (?:data|material)|this (?:article|work) is licensed|open access|copyright|correspondence)", re.I)
+
+
+def is_noise(d):
+    """Reference-list entries and publication boilerplate (prose only). Conservative:
+    tables and figure captions are never filtered."""
+    if d.get("kind") != "scientific_prose":
+        return False
+    t = d.get("text") or ""
+    if BOILERPLATE.match(t) and len(t.split()) < 120:
+        return True
+    if len(AUTHOR_LIST.findall(t)) >= 5 or len(JOURNAL_REF.findall(t)) >= 3:
+        return True
+    if len(t.split()) < 12:
+        return True
+    return False
+
+
+def cfg():
+    return {**dotenv_values(BASE / ".env"), **os.environ}
+
+
+@lru_cache(maxsize=1)
+def _db():
+    c = cfg()
+    uri = c.get("MONGODB_URI") or c.get("MONGO_URI")
+    if not uri:
+        raise RuntimeError("MONGODB_URI is not configured")
+    return MongoClient(uri, serverSelectionTimeoutMS=15000)[c.get("V4_DB") or "researchos_mvp"]
+
+
+def kb_id():
+    return cfg().get("V4_KNOWLEDGE_BASE_ID") or "research_mvp_18"
+
+
+def tokens(text):
+    return [t.lower() for t in TOKEN.findall(text) if t.lower() not in STOP]
+
+
+class _Bm25:
+    """In-memory BM25 over chunk text (~3k chunks; loaded once, no embeddings)."""
+    def __init__(self, docs, k1=1.5, b=0.75):
+        self.docs, self.k1, self.b = docs, k1, b
+        self.tf = [Counter(tokens(d["text"])) for d in docs]
+        self.len = [sum(t.values()) or 1 for t in self.tf]
+        self.avg = sum(self.len) / max(len(docs), 1)
+        df = Counter(w for t in self.tf for w in t)
+        n = len(docs)
+        self.idf = {w: math.log(1 + (n - f + .5) / (f + .5)) for w, f in df.items()}
+
+    def search(self, query, limit, allowed=None):
+        q = set(tokens(query))
+        scored = []
+        for i, t in enumerate(self.tf):
+            if allowed is not None and self.docs[i]["publication_id"] not in allowed:
+                continue
+            s = sum(self.idf.get(w, 0) * t[w] * (self.k1 + 1) /
+                    (t[w] + self.k1 * (1 - self.b + self.b * self.len[i] / self.avg))
+                    for w in q if w in t)
+            if s > 0:
+                scored.append((s, i))
+        scored.sort(reverse=True)
+        return [self.docs[i] for _, i in scored[:limit]]
+
+
+@lru_cache(maxsize=1)
+def _corpus():
+    db, kb = _db(), kb_id()
+    docs = []
+    for name in COLLECTIONS:
+        for d in db[name].find({"knowledge_base_id": kb, "searchable": True, "kind": {"$ne": CROSS_KIND}},
+                               {"embedding": 0, "embedding_text": 0}):
+            d["collection"] = name
+            if not is_noise(d):
+                docs.append(d)
+    pubs = {}
+    for d in docs:
+        if d.get("source_file"):
+            pubs.setdefault(d["publication_id"], d["source_file"].removesuffix(".pdf"))
+    return _Bm25(docs), pubs
+
+
+def publications():
+    """publication_id (PMC) -> PMID derived from source_file."""
+    return dict(_corpus()[1])
+
+
+@lru_cache(maxsize=1)
+def _ai():
+    return genai.Client(api_key=cfg()["GEMINI_API_KEY"])
+
+
+def embed(text):
+    c = cfg()
+    dims = int(c.get("EMBEDDING_DIMENSIONS") or 768)
+    r = _ai().models.embed_content(
+        model=c.get("GEMINI_EMBEDDING_MODEL") or "gemini-embedding-2", contents=text,
+        config=types.EmbedContentConfig(output_dimensionality=dims))
+    v = list(r.embeddings[0].values)
+    if len(v) != dims:
+        raise ValueError("Embedding dimension mismatch")
+    return v
+
+
+def embed_many(texts):
+    """One batched API call for all queries; falls back to parallel single calls."""
+    c = cfg()
+    dims = int(c.get("EMBEDDING_DIMENSIONS") or 768)
+    try:
+        r = _ai().models.embed_content(
+            model=c.get("GEMINI_EMBEDDING_MODEL") or "gemini-embedding-2", contents=list(texts),
+            config=types.EmbedContentConfig(output_dimensionality=dims))
+        vecs = [list(e.values) for e in r.embeddings]
+        if len(vecs) == len(texts) and all(len(v) == dims for v in vecs):
+            return vecs
+    except Exception:
+        pass
+    with ThreadPoolExecutor(max_workers=len(texts)) as ex:
+        return list(ex.map(embed, texts))
+
+
+def rrf(rankings, k=60):
+    score, rec = defaultdict(float), {}
+    for ranking in rankings:
+        for rank, d in enumerate(ranking, 1):
+            score[d["chunk_id"]] += 1 / (k + rank)
+            rec.setdefault(d["chunk_id"], d)
+    return [dict(rec[c], rrf_score=s) for c, s in sorted(score.items(), key=lambda x: -x[1])]
+
+
+def _vector(vec, limit, publication_ids):
+    db, kb = _db(), kb_id()
+    flt = {"knowledge_base_id": kb, "searchable": True, "kind": {"$ne": CROSS_KIND}}
+    if publication_ids:
+        flt["publication_id"] = {"$in": list(publication_ids)}
+    out = []
+    for name, index in COLLECTIONS.items():
+        rows = db[name].aggregate([
+            {"$vectorSearch": {"index": index, "path": "embedding", "queryVector": vec,
+                               "numCandidates": limit * 20, "limit": limit, "filter": flt}},
+            {"$project": {"embedding": 0, "embedding_text": 0}}])
+        for d in rows:
+            d["collection"] = name
+            if not is_noise(d):
+                out.append(d)
+    return out
+
+
+def related(chunk_ids, per_chunk=2):
+    """Cross-document relationships touching the given chunks (model-reviewed, not verified)."""
+    db, kb = _db(), kb_id()
+    ids = list(chunk_ids)
+    rels = db.relationships_v4.find({"knowledge_base_id": kb, "quote_gate_passed": True,
+        "$or": [{"source_chunk_id": {"$in": ids}}, {"target_chunk_id": {"$in": ids}}]})
+    out, count = [], Counter()
+    for r in rels:
+        mine, other = (("source", "target") if r["source_chunk_id"] in chunk_ids else ("target", "source"))
+        key = r[mine + "_chunk_id"]
+        if count[key] >= per_chunk:
+            continue
+        count[key] += 1
+        out.append({"chunk_id": key, "relation": r["relation"], "reason": r["reason"],
+                    "other_publication_id": r[other]["publication_id"],
+                    "other_chunk_id": r[other + "_chunk_id"], "other_text": r[other]["text"],
+                    "other_kind": r[other]["kind"], "verification_status": r["verification_status"]})
+    return out
+
+
+def diversify(ranked, limit, per_pub):
+    """First pass caps chunks per publication; second pass fills by rank (so a
+    single-paper topic is not starved)."""
+    picked, n = [], Counter()
+    for d in ranked:
+        if len(picked) < limit and n[d["publication_id"]] < per_pub:
+            picked.append(d); n[d["publication_id"]] += 1
+    ids = {d["chunk_id"] for d in picked}
+    for d in ranked:
+        if len(picked) >= limit: break
+        if d["chunk_id"] not in ids:
+            picked.append(d)
+    return picked
+
+
+def retrieve_v4(queries, limit=12, publication_ids=None, per_pub=None):
+    """queries: str or list of str (original first). Returns fused chunks across all collections."""
+    queries = [queries] if isinstance(queries, str) else list(queries)
+    if not queries or not any(q.strip() for q in queries) or not 1 <= limit <= 50:
+        raise ValueError("Invalid retrieval request")
+    bm25, _ = _corpus()
+    allowed = set(publication_ids) if publication_ids else None
+    n = max(limit * 2, 20)
+    vecs = embed_many(queries)                      # 1 API call
+    with ThreadPoolExecutor(max_workers=min(8, len(vecs))) as ex:   # searches in parallel
+        vector_rankings = list(ex.map(lambda v: _vector(v, n, allowed), vecs))
+    rankings = []
+    for q, vr in zip(queries, vector_rankings):
+        rankings.append(vr)
+        rankings.append(bm25.search(q, n, allowed))
+    return diversify(rrf(rankings), limit, per_pub or max(3, limit // 4))

@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 from dotenv import dotenv_values
 from pymongo import MongoClient
 from .scientific_qa import ask
+from . import retrieval_v4
 from .s3_ingestion import process_document, s3_client
 from .document_upload import store_pdf, public_record, MAX_BYTES
 
@@ -43,9 +44,10 @@ def enqueue(db, record, kb, background_tasks):
 
 def get_db():
     cfg = load_config()
-    if not cfg.get("MONGO_URI"):
+    uri = cfg.get("MONGO_URI") or cfg.get("MONGODB_URI")
+    if not uri:
         raise HTTPException(503, "Database configuration missing")
-    with MongoClient(cfg["MONGO_URI"], serverSelectionTimeoutMS=10000) as client:
+    with MongoClient(uri, serverSelectionTimeoutMS=10000) as client:
         yield client[cfg.get("MONGO_DB") or "researchos"]
 
 def ready_scope(kb):
@@ -53,6 +55,22 @@ def ready_scope(kb):
     return {"knowledge_base_id":kb,"status":"ready","chunking_version":"research-v2",
             "embedding_model":cfg.get("GEMINI_EMBEDDING_MODEL") or "gemini-embedding-2",
             "embedding_dimensions":int(cfg.get("EMBEDDING_DIMENSIONS") or 768)}
+
+@app.on_event("startup")
+def warm_up():
+    """Load the keyword index and publication map in the background so the first question is not slow."""
+    import threading
+    def go():
+        try:
+            retrieval_v4.publications()
+        except Exception:
+            log.exception("V4 warm-up failed (will retry on first question)")
+    threading.Thread(target=go, daemon=True).start()
+
+@app.get("/", include_in_schema=False)
+def root():
+    return {"service":"ResearchOS API","status":"ok","docs":"/docs","health":"/health",
+            "ui":"http://localhost:5173"}
 
 @app.api_route("/health", methods=["GET","HEAD"])
 def health():
@@ -88,6 +106,43 @@ def original(doc_id: str, knowledge_base_id: str, db=Depends(get_db)):
     if not path.is_file() or path.resolve().parent != (BASE / "data").resolve():
         raise HTTPException(404,"PDF not available locally")
     return FileResponse(path, media_type="application/pdf", filename=p["filename"], content_disposition_type="inline")
+
+@app.get("/v4/publications", dependencies=[Depends(require_team)])
+def v4_publications():
+    return [{"publication_id": pid, "pmid": pmid, "filename": f"{pmid}.pdf"}
+            for pid, pmid in sorted(retrieval_v4.publications().items(), key=lambda x: x[1])]
+
+class V4Question(BaseModel):
+    question: str = Field(min_length=1, max_length=4000)
+    pmids: list[str] | None = Field(default=None, max_length=50)
+    history: list[dict] | None = Field(default=None, max_length=6)
+
+@app.post("/v4/chat", dependencies=[Depends(require_team)])
+def v4_chat(body: V4Question):
+    """Cited, evidence-grounded answer over the V4 knowledge base (text, tables, figures)."""
+    from .answer_v4 import answer_question
+    question = body.question.strip()
+    if not question:
+        raise HTTPException(422, "Question cannot be blank")
+    pub_ids = None
+    if body.pmids:
+        by_pmid = {v: k for k, v in retrieval_v4.publications().items()}
+        unknown = [p for p in body.pmids if p not in by_pmid]
+        if unknown:
+            raise HTTPException(422, f"Unknown PMIDs: {unknown}")
+        pub_ids = [by_pmid[p] for p in body.pmids]
+    try:
+        return answer_question(question, publication_ids=pub_ids, history=body.history)
+    except Exception as exc:
+        text = str(exc)
+        if "RESOURCE_EXHAUSTED" in text or "spending cap" in text or "429" in text[:40]:
+            log.error("LLM provider quota/spend cap reached")
+            raise HTTPException(503, "The AI provider's usage limit has been reached (Gemini monthly spending cap). Raise the cap at aistudio.google.com/spend or use a key from another project, then try again.")
+        if "PERMISSION_DENIED" in text or "UNAUTHENTICATED" in text or "401" in text[:60] or "403" in text[:60]:
+            log.error("LLM provider rejected the API key")
+            raise HTTPException(503, "The AI provider rejected the API key. Check GEMINI_API_KEY (or ANTHROPIC_API_KEY) in backend/.env and billing for that project.")
+        log.exception("V4 question answering failed")
+        raise HTTPException(502, "Question answering failed; check backend configuration and provider availability")
 
 class Question(BaseModel):
     question: str = Field(min_length=1,max_length=4000)
