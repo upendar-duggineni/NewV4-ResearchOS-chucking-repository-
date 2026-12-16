@@ -33,6 +33,9 @@ This is the only `.env` the running app reads (secrets; git-ignored). The fronte
 | `V4_LLM_PROVIDER` | `gemini` (default) or `anthropic` |
 | `V4_THINKING` | Gemini thinking level, default `low` (faster, cheaper) |
 | `V4_EVIDENCE_LIMIT` | Passages sent to the model, default 30 (lower = cheaper) |
+| `V4_PROMPT_VERSION` | `v1` (default, original prompts) or `v2` (upgraded prompts, not yet benchmarked) |
+| `V4_MAX_QUERIES` | Maximum planned search queries, default 5 |
+| `V4_KB_DESCRIPTION` | One-line description of the knowledge base, used by the v2 prompts |
 | `TEAM_ACCESS_PASSWORD` | Password for the Basic-auth login |
 | `CORS_ORIGINS` | Allowed UI origins, default `localhost:5173` |
 
@@ -42,6 +45,8 @@ Never print or commit this file.
 ```
 backend/app/retrieval_v4.py     search: vector + BM25, fusion, noise filter
 backend/app/answer_v4.py        answer pipeline: plan, claims, verify, assemble
+backend/app/prompts.py          every LLM prompt (v1 original, v2 upgraded)
+backend/data/publication_metadata.json   title/authors/journal/year/DOI/PMCID for the 18 PMIDs
 backend/app/main.py             FastAPI routes (/v4/chat, /v4/publications, /health)
 backend/benchmarks/             researcher's 10 questions + scored run results
 backend/scripts/benchmark_researcher_qa.py   scores the system against the 10 questions
@@ -50,6 +55,20 @@ backend/scripts/archive/        older experiments and audits (history, not used)
 backend/app/ (other files)      legacy V2/V3 code, unused by the UI
 frontend/src/                   Ask.jsx (the app), main.jsx (connection + login)
 ```
+
+## Source PDFs and citation metadata
+- The 18 source PDFs (named `<PMID>.pdf`) are **not** in this project. They are in the old folder
+  `ResearchOS-V4\backend\knowledge_base`. Do not delete that folder; copy the PDFs here first.
+  (`backend/knowledge_base` in this project holds 21 PDFs from an older, different set.)
+- Citations show title, authors, journal, year, DOI and PMCID from `backend/data/publication_metadata.json`,
+  never from the model. To rebuild it (sends only the 18 public PMIDs to PubMed; no LLM calls):
+  `python scripts/pipeline/fetch_publication_metadata.py --pdf-dir <folder with the PMID PDFs>`.
+  Each record is verified against its PDF (DOI or title) and shows how in `verified_by`.
+
+## Prompts
+All prompts are in `backend/app/prompts.py`. `v1` is the original text; `v2` adds project context, question-type
+guidance, table/figure rules and a stricter verifier. Both return the same JSON, so switching is only
+`V4_PROMPT_VERSION` in `backend/.env`. Keep `v1` until the benchmark shows `v2` is better.
 
 ## Benchmark
 ```powershell

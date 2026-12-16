@@ -14,6 +14,7 @@ Only `searchable: True` chunks are used (1,960 of 3,000); `cross_document_combin
 because they cannot be cited to one paper. Source file name gives the PMID (e.g. `34640448.pdf`).
 
 ## 2. Request flow (`POST /v4/chat`)
+0. **Prompts** come from `backend/app/prompts.py`; the version (`v1`/`v2`) is chosen by `V4_PROMPT_VERSION` and is part of the cache key and the result (`prompt_version`).
 1. **Condense** (only with history): rewrite the follow-up as a standalone question.
 2. **Plan**: the LLM writes up to 5 search queries; the original question is always included.
 3. **Retrieve** (`retrieval_v4.py`): one batched embedding call, parallel Atlas vector searches over the three
@@ -26,7 +27,7 @@ because they cannot be cited to one paper. Source file name gives the PMID (e.g.
 6. **Verify**: a local check that every quote appears verbatim in its passage; then a batched LLM entailment
    check (does the quote support the claim?). Rejected claims get one repair pass and a re-check; remaining
    failures are dropped and reported in `dropped_*` fields.
-7. **Assemble**: citations grouped by publication (one numbered source per PMID with a `passages` list).
+7. **Assemble**: citations grouped by publication (one numbered source per PMID with a `passages` list and a `metadata` block: title, authors, journal, year, DOI, PMCID, article types, read from `backend/data/publication_metadata.json`; `null` if the PMID has no record).
 8. **Cache**: in memory, 100 entries, only for questions without history.
 
 ## 3. Key decisions and why
@@ -38,6 +39,8 @@ because they cannot be cited to one paper. Source file name gives the PMID (e.g.
 | Group citations by PMID | A paper used by several claims appears once. |
 | Gemini now, Anthropic later | Team has a Gemini key now; switch with `V4_LLM_PROVIDER`. Embeddings stay on Gemini. |
 | `thinking_level=low` | Large latency cut with no visible quality loss. |
+| Prompts centralised, two versions | Allows a fair v1-vs-v2 comparison; v1 stays default until v2 is proven. v2 keeps the 3 section names and JSON contracts so the UI and checks are unchanged. |
+| Citation metadata from PubMed, verified against the PDFs | The researcher's pack requires title/DOI/authors; the model never writes them. Each record is linked to its PDF by DOI or title (`verified_by`). |
 | Reference answers never used at query time | Benchmark is for evaluation only; the system must generalize. |
 | Removed ingestion UI, sidebar, preset questions | Single-purpose app on a fixed corpus; any question allowed. |
 | No "evidence is limited" message | Team decision. |
@@ -57,11 +60,18 @@ evidence-type tags and expandable quotes, sources grouped by PMID, copy/download
 - Chunk text: some lost characters ("ejection raction"), ~19% of prose chunks were reference lists (filtered at
   query time, not removed), 69 chunks start mid-sentence, `section_path` often empty, uneven coverage per paper.
   Root cause is believed to be PDF extraction (unverified). Fixing needs re-extraction and re-embedding.
-- No tests for the new modules; no token or latency logging yet.
+- No tests for the new modules (offline checks exist only in a scratch folder); no token or latency logging yet.
+- v2 prompts are untested on real answers; the abstract, MeSH, licence and full-text URL are not stored.
 - Single shared password, no HTTPS or rate limiting; in-memory cache lost on restart.
 - Legacy V2/V3 modules in `backend/app/` remain; `main.py` still imports some of them.
 
-## 7. Rebuilding or extending the data
+## 7. Source PDFs and metadata
+The 18 source PDFs (`<PMID>.pdf`) live only in the old `ResearchOS-V4\backend\knowledge_base` folder; this project's own
+`backend/knowledge_base` holds 21 PDFs from an older set. Do not delete the old folder before copying the 18 PDFs.
+One PDF (38676892) is a 261-page book in which the paper is a chapter (title found on page 8).
+`scripts/pipeline/fetch_publication_metadata.py` rebuilds the metadata file (PubMed E-utilities, only PMIDs sent).
+
+## 8. Rebuilding or extending the data
 No single "add a PDF" command exists. The scripts that built the data are in `backend/scripts/pipeline/`
 (chunk, embed, index, load); older experiments are in `backend/scripts/archive/`. Adding documents needs a
 merged pipeline, PMID mapping and re-embedding.

@@ -25,12 +25,13 @@ It must work for any question, not only the 10 below.
 | F2 | Claims are grouped into established / emerging / contradictions & limitations. |
 | F3 | Each claim carries at least one verbatim quote that exists in a retrieved passage. |
 | F4 | Each claim is checked for support by its quotes; unsupported claims are repaired once, then dropped. |
-| F5 | Citations are one entry per paper (PMID), listing its passages. Page numbers shown as unverified. |
+| F5 | Citations are one entry per paper (PMID), listing its passages. Each shows title, authors, journal, year, DOI and PMCID from verified metadata (never written by the model; "unavailable" if missing). Page numbers shown as unverified. |
 | F6 | Follow-up questions are rewritten as standalone using recent history. |
 | F7 | The UI keeps earlier questions on screen; any free-text question is accepted. |
 | F8 | Repeated identical questions are served from cache. |
 | F9 | Quota or key errors return HTTP 503 with a readable message. |
 | F10 | The 10 benchmark questions and their answers are used for evaluation only, never given to retrieval or answer stages. |
+| F11 | Prompts live in one module with selectable versions (`V4_PROMPT_VERSION`); all versions return the same JSON contract. |
 
 ## 5. Non-functional requirements
 - Latency: a new answer in under about 45 s (measured 21-45 s); cached repeat under 1 s.
@@ -50,14 +51,29 @@ Measured by `backend/scripts/benchmark_researcher_qa.py` against `backend/benchm
 
 Run-to-run noise is large; compare averages over several runs, not single runs.
 
-## 7. Known limits
+## 7. Coverage of the researcher's knowledge pack
+| Requirement | Status |
+|---|---|
+| Expected answers used for evaluation only | Done |
+| Exact evidence span per claim, nothing fabricated, labels (6 types), contradictions shown | Done |
+| Metadata per paper (PMID, PMCID, DOI, title, authors, journal, date, article type) | Done for these fields (18 of 18 verified against the PDFs). Not stored: abstract, MeSH terms, license/OA status, full-text URL |
+| Chunks keep PMID/DOI, section, page, chunk id | Partial: section often empty, page unverified |
+| Per-claim fields: disease, model/species, cell/tissue, target, intervention, comparator, outcome, limitations | Not structured; only in claim text |
+| Trials, approvals, guidelines need live sources | Not flagged in v1; v2 prompt states the corpus is dated |
+| Separate scores incl. evidence-type classification and contradiction handling | Not yet in the benchmark |
+| Manual audit of every citation; at least one conflicting-evidence test | Not done |
+| Licence to store and process the PDFs | Team to confirm |
+| Expansion to 90 questions and other specialties | Design is disease-agnostic; adding documents is manual |
+
+## 8. Known limits
 - Q7 (HFpEF metabolic aspects) and Q10 (fatty infiltration, trigger vs substrate): the 18 papers cover these
   thinly (keyword-count evidence); the researcher's own notes say to add primary studies. Low coverage there
   is partly a corpus limit.
 - Page numbers unverified (`verified_page_provenance: false`); all records `production_approved: False`.
 - Cross-document relationship links are model-reviewed, not independently verified; used as hints only.
 
-## 8. Open items
+## 9. Open items
+- Benchmark v1 against v2 prompts on the same retrieved evidence (needs a benchmark option that saves evidence); keep v1 default until v2 wins.
 - Token and latency logging (deferred to last by decision).
 - Anthropic key to replace the invalid one; then `V4_LLM_PROVIDER=anthropic` is optional.
 - Researcher sign-off on answer quality; extra generalization and out-of-scope question set; unit tests.
