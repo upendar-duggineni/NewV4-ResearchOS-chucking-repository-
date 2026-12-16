@@ -18,7 +18,7 @@ def main():
     db=sqlite3.connect(a.output/"embedding_cache.sqlite3")
     db.execute("CREATE TABLE IF NOT EXISTS vectors (key TEXT PRIMARY KEY, vector BLOB NOT NULL)")
     db.commit()
-    env=dotenv_values(Path(__file__).resolve().parents[1]/".env")
+    env=dotenv_values(Path(__file__).resolve().parents[2]/".env")
     key=os.getenv("GEMINI_API_KEY") or env.get("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or env.get("GOOGLE_API_KEY")
     session=requests.Session()
     url="https://generativelanguage.googleapis.com/v1beta/models/"+model+":embedContent"

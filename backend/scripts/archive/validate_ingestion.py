@@ -5,7 +5,7 @@ from dotenv import dotenv_values
 from pymongo import MongoClient
 
 def main():
-    base = Path(__file__).resolve().parents[1]
+    base = Path(__file__).resolve().parents[2]
     cfg = dotenv_values(base / ".env")
     kb = cfg.get("KNOWLEDGE_BASE_ID") or "cardiovascular_kb_001"
     dims = int(cfg.get("EMBEDDING_DIMENSIONS") or 768)

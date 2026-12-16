@@ -4,7 +4,7 @@ from pymongo import MongoClient
 from pymongo.operations import SearchIndexModel
 
 def main():
-    cfg = dotenv_values(Path(__file__).resolve().parents[1]/".env")
+    cfg = dotenv_values(Path(__file__).resolve().parents[2]/".env")
     db = MongoClient(cfg["MONGO_URI"])[cfg.get("MONGO_DB") or "researchos"]
     dims = int(cfg.get("EMBEDDING_DIMENSIONS") or 768)
     definitions = [
