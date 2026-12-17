@@ -23,6 +23,12 @@ DEFAULT_KB = "a controlled set of biomedical research publications"
 MIN_QUOTE_CHARS = 20
 
 
+def planner_version(cfg):
+    """Which query-planner prompt to use (V4_PLANNER=v1|v2, default v1). Independent of V4_PROMPT_VERSION."""
+    v = (cfg.get("V4_PLANNER") or DEFAULT_VERSION).strip().lower()
+    return v if v in VERSIONS else DEFAULT_VERSION
+
+
 def settings(cfg):
     """(version, max_queries, kb_description) from a config mapping."""
     version = (cfg.get("V4_PROMPT_VERSION") or DEFAULT_VERSION).strip().lower()
@@ -46,6 +52,23 @@ def _plan_v1(max_queries):
     return (RULES_V1 + f"Write {min(3, max_queries)} to {max_queries} distinct search queries that together cover the question: "
             "expand abbreviations, add scientific synonyms, and split multi-part questions "
             "into sub-topics. Do not answer. Return {\"queries\": [string]}.")
+
+
+def _plan_v2(max_queries):
+    """Planner v2: one query per distinct aspect, plus queries for quantitative details and named mechanisms.
+    Generic by design - it must work for any biomedical question (no question- or answer-specific content)."""
+    return (RULES_V1 + "Task: plan evidence retrieval for the question. Silently work out first: its objective and type "
+            "(mechanism, clinical evidence, diagnosis or classification, experimental model or method, comparison, therapy); "
+            "the diseases, molecules, pathways, cell types, populations, interventions and outcomes it involves; and the "
+            "distinct aspects that each need their own evidence. Then write one query per aspect, using precise terminology, "
+            "synonyms, abbreviations and their expansions, and keep the disease, species and model context in each query. "
+            "In addition: when the question concerns clinical evidence, trials, diagnosis, classification, scoring or "
+            "comparing effects, write a query aimed at the quantitative details (for example hazard ratio, confidence interval, "
+            "threshold or cut-off, number of participants, follow-up, score points); when it concerns mechanisms, write queries "
+            "that name specific pathways, molecules and cell types and not only general terms; when it concerns models or "
+            "methods, write queries for their applications, readouts, advantages and limitations. Do not write near-duplicate "
+            "queries. Do not add assumptions or findings that are not in the question: synonyms are for retrieval only. "
+            f"Use between 3 and {max_queries} queries. Do not answer. Return {{\"queries\": [string]}}.")
 
 
 _CONDENSE_V1 = (RULES_V1 + "Rewrite the new question as a complete standalone question, resolving pronouns and references "
@@ -93,8 +116,8 @@ _CLAIMS_V2 = _CLAIMS_V1.replace(_RETURN_MARK, _COVERAGE_V2 + _RETURN_MARK)
 
 
 # --------------------------------------------------------------------------- accessors
-def plan(version, max_queries=5, kb=DEFAULT_KB):
-    return _plan_v1(max_queries)
+def plan(version, max_queries=5, kb=DEFAULT_KB, planner="v1"):
+    return _plan_v2(max_queries) if planner == "v2" else _plan_v1(max_queries)
 
 
 def condense(version):

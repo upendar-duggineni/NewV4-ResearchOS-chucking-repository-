@@ -91,10 +91,13 @@ def norm(s):
     return " ".join(s.split()).lower()
 
 
-def plan_queries(question, version=None):
-    cfg_version, max_queries, kb = prompts.settings(rv.cfg())
+def plan_queries(question, version=None, planner=None, max_queries=None):
+    cfg = rv.cfg()
+    cfg_version, cfg_max, kb = prompts.settings(cfg)
     version = version if version in prompts.VERSIONS else cfg_version
-    plan = llm(prompts.plan(version, max_queries, kb), {"question": question}, 1024, step="plan")
+    planner = planner if planner in prompts.VERSIONS else prompts.planner_version(cfg)
+    max_queries = max_queries or cfg_max
+    plan = llm(prompts.plan(version, max_queries, kb, planner), {"question": question}, 1024, step="plan")
     qs = [q for q in plan.get("queries", []) if isinstance(q, str) and q.strip()][:max_queries]
     return [question] + [q for q in qs if q != question]
 
@@ -119,7 +122,8 @@ def _cache_key(question, publication_ids, limit, version):
     cfg = rv.cfg()
     model = cfg.get("GEMINI_MODEL") if provider() == "gemini" else cfg.get("ANTHROPIC_MODEL")
     return json.dumps([norm(question), sorted(publication_ids or []), limit, version, provider(), model,
-                       cfg.get("V4_PER_PUB") or ""], ensure_ascii=False)
+                       cfg.get("V4_PER_PUB") or "", prompts.planner_version(cfg), cfg.get("V4_MAX_QUERIES") or ""],
+                      ensure_ascii=False)
 
 
 @lru_cache(maxsize=1)
