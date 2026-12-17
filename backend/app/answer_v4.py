@@ -8,6 +8,7 @@ import json
 import re
 import time
 import unicodedata
+from collections import Counter
 from functools import lru_cache
 
 from . import diag_v4
@@ -120,11 +121,12 @@ def build_evidence(chunks, pmid_of):
 _CACHE = usage_v4.CACHE      # persistent (backend/cache/answers.json); see usage_v4.py
 
 
-def _cache_key(question, publication_ids, limit, version):
+def _cache_key(question, publication_ids, limit, version, coverage=False):
     cfg = rv.cfg()
     model = cfg.get("GEMINI_MODEL") if provider() == "gemini" else cfg.get("ANTHROPIC_MODEL")
     return json.dumps([norm(question), sorted(publication_ids or []), limit, version, provider(), model,
-                       cfg.get("V4_PER_PUB") or "", prompts.planner_version(cfg), cfg.get("V4_MAX_QUERIES") or ""],
+                       cfg.get("V4_PER_PUB") or "", prompts.planner_version(cfg), cfg.get("V4_MAX_QUERIES") or "",
+                       bool(coverage)],
                       ensure_ascii=False)
 
 
@@ -176,15 +178,100 @@ def gather_evidence(question, limit=None, publication_ids=None, version=None):
     return {"queries": queries, "chunks": [slim_chunk(c) for c in chunks]}
 
 
+# Conversation, not research: a greeting or thanks must not trigger a search (it would retrieve random passages and the
+# model would write claims about them). Language-level only; no subject-matter words.
+_SMALL_TALK = set("hi hii hiii hello hey heya hola yo greetings good morning afternoon evening night there thanks thank "
+                  "thankyou thx ty you ok okay cool great nice awesome perfect bye goodbye see later please test testing "
+                  "hmm hmmm yes no yeah yep nope sure".split())
+_HELP = re.compile(r"^\s*(help|what can you do|what do you do|who are you|what are you|how does this work|how do i use( this)?)\b[\s?.!]*$", re.I)
+
+
+def small_talk(question, kb=prompts.DEFAULT_KB):
+    """A short reply for greetings, thanks and 'help' - or None when the text is a real question."""
+    words = re.findall(r"[a-z']+", (question or "").lower())
+    if not words:
+        return "Please type a research question about the loaded publications."
+    intro = (f"I answer research questions using only {kb} loaded in this system, with verbatim quotes and links "
+             "to the source papers. ")
+    if _HELP.match(question or ""):
+        return intro + "Ask a specific scientific question, for example about a mechanism, a clinical result, a diagnostic criterion or an experimental model."
+    if len(words) <= 5 and all(w.replace("'", "") in _SMALL_TALK or w in _SMALL_TALK for w in words):
+        return "Hello! " + intro + "What would you like to know?"
+    return None
+
+
+def passage_topics(evidence, n_terms=8):
+    """A tiny digest of each retrieved passage for the coverage check: its first words and its most distinctive terms
+    (term frequency x inverse document frequency over the whole corpus). Computed locally, no model call, no word lists."""
+    idf = rv._corpus()[0].idf
+    out = []
+    for e in evidence.values():
+        tf = Counter(w for w in rv.tokens(e["text"]) if len(w) >= 3 and not w.isdigit())
+        top = sorted(tf, key=lambda w: -tf[w] * idf.get(w, 0))[:n_terms]
+        out.append({"id": e["id"], "start": " ".join(e["text"].split())[:90], "terms": top})
+    return out
+
+
+def fill_gaps(question, draft, evidence, pmid_of, publication_ids, version, kb):
+    """Stage 3. One round, no loops: (1) ask which aspects of the question the draft leaves out, (2) retrieve a few
+    passages for each, (3) write claims for those aspects only. New claims join the draft and then go through the same
+    verbatim-quote check and entailment check as every other claim. Mutates `draft` and `evidence`. Returns a summary."""
+    sections = draft.get("sections")
+    if not isinstance(sections, dict):
+        return {"gaps": [], "added_claims": 0}
+    texts = [c["text"] for cl in sections.values() if isinstance(cl, list)
+             for c in cl if isinstance(c, dict) and isinstance(c.get("text"), str)]
+    info = {"gaps": [], "added_passages": 0, "added_claims": 0}
+    t = time.time()
+    found = llm(prompts.gaps(version), {"question": question, "claims": texts, "passage_topics": passage_topics(evidence)},
+                1024, step="coverage")
+    gaps = [g for g in (found.get("gaps") or []) if isinstance(g, dict) and isinstance(g.get("aspect"), str)
+            and isinstance(g.get("query"), str) and g["query"].strip()][:prompts.COVERAGE_MAX_GAPS]
+    info["gaps"] = [g["aspect"] for g in gaps]
+    info["queries"] = [g["query"] for g in gaps]
+    if not gaps:
+        diag_v4.timing("coverage", time.time() - t)
+        return info
+    have = {e["chunk_id"]: e["id"] for e in evidence.values()}
+    shown, new_ids = [], []
+    for g in gaps:
+        for d in rv.retrieve_v4([g["query"]], limit=prompts.COVERAGE_PER_GAP, publication_ids=publication_ids):
+            eid = have.get(d["chunk_id"])
+            if eid is None:
+                eid = f"E{len(evidence) + 1}"
+                entry = build_evidence([d], pmid_of)["E1"]
+                entry["id"] = eid
+                evidence[eid] = entry
+                have[d["chunk_id"]] = eid
+                new_ids.append(eid)
+            if eid not in shown:
+                shown.append(eid)
+    info["added_passages"] = len(new_ids)
+    info["passages_shown"] = shown
+    extra = llm(prompts.gapfill(version, kb),
+                {"question": question, "gaps": info["gaps"], "already_written": texts,
+                 "evidence": [{"id": i, "pmid": evidence[i]["pmid"], "kind": evidence[i]["kind"],
+                               "section": evidence[i]["section"], "text": evidence[i]["text"]} for i in shown]},
+                8000, step="coverage_fill")
+    for sec, cl in (extra.get("sections") or {}).items():
+        if sec in ("established", "emerging", "contradictions_limitations") and isinstance(cl, list) \
+                and isinstance(sections.setdefault(sec, []), list):
+            new = [c for c in cl if isinstance(c, dict)]
+            sections[sec].extend(new)
+            info["added_claims"] += len(new)
+    diag_v4.timing("coverage", time.time() - t)
+    return info
+
+
 def answer_question(question, limit=None, publication_ids=None, debug=False, history=None,
-                    prompt_version=None, frozen=None):
+                    prompt_version=None, frozen=None, coverage=None):
     """Answer a question and record what it cost. The result carries a `usage` block (tokens per step, seconds,
     cached) and every question appends a line to backend/logs/usage.jsonl - also when it fails part-way."""
     tracker = usage_v4.start()
     diag_v4.start(rv.cfg())
     result, status = None, "error"
     try:
-        result = _answer(question, limit, publication_ids, debug, history, prompt_version, frozen)
+        result = _answer(question, limit, publication_ids, debug, history, prompt_version, frozen, coverage)
         status = result.get("status", "ok")
         return result
     except usage_v4.BudgetExceeded:
@@ -205,14 +292,21 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
                                 "steps": info["steps"]})
 
 
-def _answer(question, limit, publication_ids, debug, history, prompt_version, frozen):
+def _answer(question, limit, publication_ids, debug, history, prompt_version, frozen, coverage=None):
     cfg = rv.cfg()
     limit = limit or int(cfg.get("V4_EVIDENCE_LIMIT") or 30)
     version, _, kb = prompts.settings(cfg)
     if prompt_version in prompts.VERSIONS:
         version = prompt_version
+    if not frozen:
+        talk = small_talk(question, kb)
+        if talk:    # no search, no model call, 0 tokens
+            return {"question": question, "standalone_question": question, "queries": [], "prompt_version": version,
+                    "retrieved_pmids": [], "evidence_count": 0, "status": "not_a_question", "answer": talk,
+                    "claims": [], "citations": [], "dropped_claims": 0, "cited_pmids": []}
+    coverage = prompts.coverage_enabled(cfg) if coverage is None else bool(coverage)
     use_cache = usage_v4.AnswerCache.enabled(cfg) and not history and not frozen
-    key = _cache_key(question, publication_ids, limit, version) if use_cache else None
+    key = _cache_key(question, publication_ids, limit, version, coverage) if use_cache else None
     if use_cache:
         hit = _CACHE.get(key)
         if hit is not None:
@@ -227,6 +321,16 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
     else:
         t = time.time()
         question = condense(question, history, version)
+        floor = rv.min_relevance()
+        if floor:     # not about the loaded publications: say so, before any planning or answer-writing tokens are spent
+            score = rv.relevance(question, publication_ids)
+            diag_v4.put(relevance=round(score, 3), relevance_floor=floor)
+            if score < floor:
+                return {"question": asked, "standalone_question": question, "queries": [], "prompt_version": version,
+                        "retrieved_pmids": [], "evidence_count": 0, "status": "not_relevant", "relevance": round(score, 3),
+                        "answer": "I could not find passages in the loaded publications that relate to this. I can only answer "
+                                  "scientific questions about the papers in this knowledge base, so please ask about their topics.",
+                        "claims": [], "citations": [], "dropped_claims": 0, "cited_pmids": []}
         queries = plan_queries(question, version)
         diag_v4.timing("condense_and_plan", time.time() - t)
         t = time.time()
@@ -256,6 +360,15 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
     draft = llm(prompts.claims(version, kb),
         {"question": question, "evidence": prompt_evidence, "relations": relations}, 12000, step="claims")
     diag_v4.timing("claims", time.time() - t)
+    cov = None
+    if coverage:
+        try:
+            cov = fill_gaps(question, draft, evidence, pmid_of, publication_ids, version, kb)
+        except Exception as exc:   # optional step: never lose the answer because it failed
+            if "spending cap" in str(exc) or "RESOURCE_EXHAUSTED" in str(exc):
+                raise
+            cov = {"gaps": [], "added_claims": 0, "error": f"{type(exc).__name__}: {str(exc)[:160]}"}
+        diag_v4.put(coverage=cov)
     claim_log, quote_stats = [], {"ok": 0, "unknown_evidence_id": 0, "too_short": 0, "not_verbatim": 0}
 
     # 1) local verbatim check
@@ -280,7 +393,7 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
                                   "kept_after_quote_check": bool(good)})
             if good and isinstance(c.get("text"), str) and c["text"].strip():
                 checked.append({"section": sec, "text": c["text"].strip(), "evidence_type": c.get("evidence_type"),
-                                "evidence": good})
+                                "evidence": good, "aspect": c.get("aspect") if isinstance(c.get("aspect"), str) else None})
             else:
                 dropped += 1
     # 2) entailment check, one repair pass for over-reaching claims, re-check
@@ -353,6 +466,11 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
                 "".join(f"[{n}]" for n in refs(c)) for c in items))
     citations = order
     claims = [dict(c, citations=refs(c)) for c in checked]
+    if cov is not None:
+        done = {norm(c["aspect"]) for c in checked if c.get("aspect")}
+        cov["uncovered"] = [g for g in cov.get("gaps", []) if norm(g) not in done]
+        diag_v4.put(coverage=cov)
+        out["uncovered_aspects"] = cov["uncovered"]
     diag_v4.put(final_claims=[{"section": c["section"], "evidence_type": c.get("evidence_type"),
                                "sources": c["citations"], "pmids": sorted({evidence[e["id"]]["pmid"] for e in c["evidence"]
                                                                           if evidence[e["id"]]["pmid"]}),

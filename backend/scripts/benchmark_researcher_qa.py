@@ -31,11 +31,15 @@ ap.add_argument("--only", nargs="*")
 ap.add_argument("--no-judge", action="store_true")
 ap.add_argument("--prompt", choices=list(prompts.VERSIONS), help="run with this prompt version (default: V4_PROMPT_VERSION)")
 ap.add_argument("--compare", action="store_true", help="compare v1 and v2 on the same frozen evidence")
+ap.add_argument("--coverage-compare", action="store_true", help="compare coverage check off vs on (stage 3) on the same frozen evidence")
 ap.add_argument("--repeat", type=int, default=1, help="runs per question and version (averages out model noise)")
 ap.add_argument("--evidence", default=str(ROOT / "benchmarks/evidence/frozen.json"), help="frozen evidence file for --compare")
 ap.add_argument("--use-cache", action="store_true", help="allow saved answers (off by default so every run is measured fresh)")
 ap.add_argument("--dry-run", action="store_true", help="print the plan and rough call counts; make no API calls")
 args = ap.parse_args()
+if args.coverage_compare:
+    args.compare = True
+VARIANTS = [("cov-off", False), ("cov-on", True)] if args.coverage_compare else [(v, None) for v in prompts.VERSIONS]
 if not args.use_cache:
     os.environ["V4_CACHE"] = "off"      # rv.cfg() lets the environment override .env
 
@@ -66,10 +70,10 @@ def score(q, r):
     return sc, round(sum(s["score"] for s in sc) / (2 * len(q["expected_points"])), 2)
 
 
-def run_one(q, version=None, frozen=None):
+def run_one(q, version=None, frozen=None, coverage=None, label=None):
     t0 = time.time()
     try:
-        r = answer_question(q["question"], prompt_version=version, frozen=frozen)
+        r = answer_question(q["question"], prompt_version=version, frozen=frozen, coverage=coverage)
     except Exception as exc:
         if is_limit(exc):
             raise StopRun(f"{type(exc).__name__}: {str(exc)[:200]}")
@@ -77,14 +81,15 @@ def run_one(q, version=None, frozen=None):
     exp = set(q["pmids"])
     retrieved, cited = set(r.get("retrieved_pmids", [])), set(r.get("cited_pmids", []))
     kept, dropped = len(r.get("claims", [])), r.get("dropped_claims", 0)
-    row = {"id": q["id"], "question": q["question"], "prompt_version": r.get("prompt_version", version),
+    row = {"id": q["id"], "question": q["question"], "prompt_version": label or r.get("prompt_version", version),
            "status": r["status"], "seconds": round(time.time() - t0, 1),
            "expected_pmids": sorted(exp), "retrieved_pmids": sorted(retrieved), "cited_pmids": sorted(cited),
            "retrieval_recall": round(len(exp & retrieved) / len(exp), 2),
            "citation_recall": round(len(exp & cited) / len(exp), 2),
            "claims_kept": kept, "claims_dropped": dropped,
            "unsupported_rate": round(dropped / (kept + dropped), 2) if kept + dropped else None,
-           "tokens": (r.get("usage") or {}).get("total_tokens"), "answer": r["answer"], "error": r.get("error")}
+           "tokens": (r.get("usage") or {}).get("total_tokens"), "answer": r["answer"], "error": r.get("error"),
+           "uncovered_aspects": r.get("uncovered_aspects")}
     if not args.no_judge and r["status"] == "supported":
         try:
             row["point_scores"], row["coverage"] = score(q, r)
@@ -114,7 +119,7 @@ def save(results, stem, md):
 
 
 def plan_text():
-    versions = list(prompts.VERSIONS) if args.compare else [args.prompt or "(configured default)"]
+    versions = [v for v, _ in VARIANTS] if args.compare else [args.prompt or "(configured default)"]
     n = len(data)
     print(f"Plan: {n} questions x versions {versions} x repeat {args.repeat}")
     if args.compare:
@@ -125,7 +130,7 @@ def plan_text():
         print("  end-to-end: each answer also plans queries and retrieves")
     judge = 0 if args.no_judge else 1
     print(f"  answers: {total}; model calls about {total * (3 + judge)}+ (claims, verify, maybe repair, judge)")
-    print(f"  rough tokens: {total * 25}k-{total * 38}k  (estimate, not measured)")
+    print(f"  rough tokens: {total * 12}k-{total * 20}k  (measured 11-14k per answer plus the judge; coverage on adds about 5k)")
 
 
 if args.dry_run:
@@ -153,8 +158,8 @@ try:
             ev_path.write_text(json.dumps(frozen, indent=1, ensure_ascii=False), encoding="utf-8")
         for rep in range(args.repeat):
             for q in data:
-                for v in prompts.VERSIONS:
-                    row = run_one(q, version=v, frozen=frozen[q["id"]])
+                for v, cov in VARIANTS:
+                    row = run_one(q, version=None if cov is not None else v, frozen=frozen[q["id"]], coverage=cov, label=v)
                     row["repeat"] = rep + 1
                     results.append(row)
                     line(row, f"[{v} r{rep + 1}] ")
@@ -174,7 +179,7 @@ if not results:
 
 md = ["# Researcher benchmark\n"]
 if args.compare:
-    versions = list(prompts.VERSIONS)
+    versions = [v for v, _ in VARIANTS]
     md += ["Same frozen evidence for every version; values are means over repeats.\n",
            "| Q | " + " | ".join(f"{v} coverage | {v} claims kept/dropped | {v} cited-expected" for v in versions) + " |",
            "|---|" + "---|" * (3 * len(versions))]
@@ -198,7 +203,10 @@ if args.compare:
         s = summary[v]
         md.append(f"| {v} | {mean(s['coverage'])} | {mean(s['kept'])} | {mean(s['drop'])} | {mean(s['cite'])} | {mean(s['sec'])} | {mean(s['tok'])} |")
     print("\n" + "\n".join(md[-(len(versions) + 2):]))
-    md += ["", "Keep v2 only if mean coverage rises without a higher dropped-claims share. Run-to-run noise is large: use --repeat 2 or more.\n"]
+    md += ["", "Keep the variant only if mean coverage rises without a higher dropped-claims share. Run-to-run noise is large: use --repeat 2 or more.\n"]
+    for r in results:
+        if r.get("uncovered_aspects"):
+            md.append(f"- {r['id']} ({r['prompt_version']}): aspects with no supported claim: {'; '.join(r['uncovered_aspects'])}")
     save(results, "compare", md)
 else:
     md += ["| Q | status | retrieval | citation | coverage | unsupported |", "|---|---|---|---|---|---|"]

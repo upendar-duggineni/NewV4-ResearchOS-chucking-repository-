@@ -25,6 +25,7 @@ function Source({c}){
 }
 function Result({r,t}){
  if(!r)return null;
+ if(r.status==='not_a_question'||r.status==='not_relevant')return <div className="answer"><p>{r.answer}</p></div>;
  const cites=r.citations||[];
  return <div className="answer">
   <div className="meta"><span className={'badge '+(r.status==='supported'?'ok':'warn')}>{r.status==='supported'?'Evidence-grounded answer':'Insufficient verified evidence'}</span>

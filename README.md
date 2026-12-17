@@ -103,6 +103,14 @@ This **spends API tokens** (roughly 25-40k per question). Results go to `backend
   mapping and the timings. Read it with `python scripts/show_diagnostics.py`. Answers served from the cache are not
   re-recorded; use `V4_CACHE=off` or a new question to see one. `V4_DIAG=off` disables it.
 
+## Greetings and off-topic input
+- Greetings, thanks and "help" get a short reply with no search and no tokens (`status: not_a_question`).
+- Any other question is first compared with the loaded papers: if its best-matching passage scores below `V4_MIN_RELEVANCE`
+  (default 0.82; on-topic questions measured 0.83-0.92, off-topic input 0.74-0.81 with gemini-embedding-2 at 768 dimensions), the app
+  replies that it cannot find related passages (`status: not_relevant`) and spends no model tokens. `V4_MIN_RELEVANCE=off`
+  disables it. Known limit: a bare abbreviation such as "AF" scores about 0.79 and is refused; "atrial fibrillation" works.
+  Re-measure the threshold if the embedding model or the knowledge base changes.
+
 ## Known problems
 - Gemini has a monthly spending cap per project; when hit, the UI shows a clear message (HTTP 503).
 - Page numbers are not verified; the UI marks them "unverified".

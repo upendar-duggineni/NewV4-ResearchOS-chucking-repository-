@@ -29,6 +29,16 @@ def planner_version(cfg):
     return v if v in VERSIONS else DEFAULT_VERSION
 
 
+def coverage_enabled(cfg):
+    """Stage 3 (V4_COVERAGE=on|off, default off): after drafting, look for parts of the question the draft does not
+    cover, retrieve for them once, and write claims for them only."""
+    return str(cfg.get("V4_COVERAGE") or "off").strip().lower() in ("on", "1", "true", "yes")
+
+
+COVERAGE_MAX_GAPS = 3     # at most this many missing aspects are followed up (one retrieval round, no loops)
+COVERAGE_PER_GAP = 3      # passages retrieved per missing aspect
+
+
 def settings(cfg):
     """(version, max_queries, kb_description) from a config mapping."""
     version = (cfg.get("V4_PROMPT_VERSION") or DEFAULT_VERSION).strip().lower()
@@ -115,6 +125,26 @@ assert _CLAIMS_V1.count(_RETURN_MARK) == 1
 _CLAIMS_V2 = _CLAIMS_V1.replace(_RETURN_MARK, _COVERAGE_V2 + _RETURN_MARK)
 
 
+# --------------------------------------------------------------------------- stage 3: coverage check (optional)
+# Generic by design: the model lists, for THIS question, what the draft leaves out. No topic, keyword or answer
+# content lives here. The fill call reuses the claim-writing prompt (same rules, same JSON) plus one instruction.
+_GAPS_V1 = (RULES_V1 + "You are checking whether a draft answer covers the whole question. You get the question and the "
+            "claims already written, plus 'passage_topics': for every passage retrieved for this question, its first words and "
+            "its most distinctive terms. List the distinct aspects of the question that the draft does NOT cover yet and "
+            "that the retrieved evidence appears able to address (judge this from passage_topics), or that a careful "
+            "scientific answer would normally address (for example a mechanism, pathway, population, outcome, numerical "
+            "result, model, method, limitation or comparison that the question names or clearly implies). Only list "
+            "aspects that belong to the question. For each, write a short, precise search query in scientific terminology "
+            "that would find evidence for it. "
+            f"List at most {COVERAGE_MAX_GAPS} aspects, the most important first, and none if the draft already covers the "
+            "question. Do not answer the question and do not add facts. "
+            "Return {\"gaps\": [{\"aspect\": string, \"query\": string}]}.")
+
+_GAPFILL_ADD = (" This call fills gaps in a draft answer. Write claims ONLY for the aspects listed in 'gaps', and only where the "
+                "supplied evidence supports them; skip any aspect the evidence does not address. Do not repeat anything in "
+                "'already_written'. Add \"aspect\": the aspect text, copied exactly, to every claim.")
+
+
 # --------------------------------------------------------------------------- accessors
 def plan(version, max_queries=5, kb=DEFAULT_KB, planner="v1"):
     return _plan_v2(max_queries) if planner == "v2" else _plan_v1(max_queries)
@@ -126,6 +156,16 @@ def condense(version):
 
 def claims(version, kb=DEFAULT_KB):
     return _CLAIMS_V2 if version == "v2" else _CLAIMS_V1
+
+
+def gaps(version):
+    return _GAPS_V1
+
+
+def gapfill(version, kb=DEFAULT_KB):
+    base = claims(version, kb)
+    assert base.count(_RETURN_MARK) == 1
+    return base.replace(_RETURN_MARK, _GAPFILL_ADD + _RETURN_MARK)
 
 
 def verify(version, kb=DEFAULT_KB):

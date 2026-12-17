@@ -180,6 +180,37 @@ def _vector(vec, limit, publication_ids, noise=None):
     return out
 
 
+DEFAULT_MIN_RELEVANCE = 0.82   # measured: on-topic questions score 0.83-0.92, off-topic input 0.74-0.81 (gemini-embedding-2, 768 dims)
+
+
+def min_relevance():
+    """V4_MIN_RELEVANCE: questions whose best passage scores below this get no answer. 0 or 'off' disables the check."""
+    v = str(cfg().get("V4_MIN_RELEVANCE") or "").strip().lower()
+    if v in ("0", "off", "false", "no"):
+        return 0.0
+    try:
+        return float(v) if v else DEFAULT_MIN_RELEVANCE
+    except ValueError:
+        return DEFAULT_MIN_RELEVANCE
+
+
+def relevance(question, publication_ids=None):
+    """Best vector-search similarity (0-1) between the question and any searchable passage. One embedding and three index
+    lookups; no language-model tokens. Low values mean the question is not about the loaded publications."""
+    vec = embed(question)
+    flt = {"knowledge_base_id": kb_id(), "searchable": True, "kind": {"$ne": CROSS_KIND}}
+    if publication_ids:
+        flt["publication_id"] = {"$in": list(publication_ids)}
+    best = 0.0
+    for name, index in COLLECTIONS.items():
+        for d in _db()[name].aggregate([
+                {"$vectorSearch": {"index": index, "path": "embedding", "queryVector": vec, "numCandidates": 100,
+                                   "limit": 1, "filter": flt}},
+                {"$project": {"score": {"$meta": "vectorSearchScore"}}}]):
+            best = max(best, float(d.get("score") or 0))
+    return best
+
+
 def related(chunk_ids, per_chunk=2):
     """Cross-document relationships touching the given chunks (model-reviewed, not verified)."""
     db, kb = _db(), kb_id()
