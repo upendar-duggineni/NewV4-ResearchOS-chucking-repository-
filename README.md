@@ -76,7 +76,12 @@ guidance, table/figure rules and a stricter verifier. Both return the same JSON,
 cd backend
 python scripts/benchmark_researcher_qa.py            # all 10 questions, with LLM judge
 python scripts/benchmark_researcher_qa.py --only Q1 Q4 --no-judge
+python scripts/benchmark_researcher_qa.py --compare --dry-run    # plan + rough cost, no API calls
+python scripts/benchmark_researcher_qa.py --compare [--repeat 2] # v1 vs v2 prompts on identical frozen evidence
 ```
+`--compare` saves the retrieved passages once (`backend/benchmarks/evidence/frozen.json`, git-ignored) and answers each
+question with both prompt versions from them, so score differences come from the prompts. It stops and saves partial
+results if the Gemini cap is hit. Latest result (1 run): v1 coverage 0.82 vs v2 0.75, so v1 stays the default.
 This **spends API tokens** (roughly 25-40k per question). Results go to `backend/benchmarks/results/`.
 
 ## Known problems

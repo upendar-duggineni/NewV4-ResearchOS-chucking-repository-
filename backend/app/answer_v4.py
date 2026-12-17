@@ -77,8 +77,9 @@ def norm(s):
     return " ".join(s.split()).lower()
 
 
-def plan_queries(question):
-    version, max_queries, kb = prompts.settings(rv.cfg())
+def plan_queries(question, version=None):
+    cfg_version, max_queries, kb = prompts.settings(rv.cfg())
+    version = version if version in prompts.VERSIONS else cfg_version
     plan = llm(prompts.plan(version, max_queries, kb), {"question": question}, 1024)
     qs = [q for q in plan.get("queries", []) if isinstance(q, str) and q.strip()][:max_queries]
     return [question] + [q for q in qs if q != question]
@@ -120,29 +121,54 @@ def citation_metadata(pmid):
     return {k: m.get(k) for k in ("title", "authors", "journal", "year", "doi", "pmcid", "article_types")}
 
 
-def condense(question, history):
+def condense(question, history, version=None):
     """Rewrite a follow-up into a standalone question using the last few turns."""
     turns = [{"question": h.get("question", "")[:500], "answer_summary": h.get("answer", "")[:700]}
              for h in (history or [])[-3:] if isinstance(h, dict)]
     if not turns:
         return question
-    r = llm(prompts.condense(prompts.settings(rv.cfg())[0]),
+    version = version if version in prompts.VERSIONS else prompts.settings(rv.cfg())[0]
+    r = llm(prompts.condense(version),
             {"history": turns, "new_question": question}, 1024)
     q = r.get("question")
     return q.strip() if isinstance(q, str) and q.strip() else question
 
 
-def answer_question(question, limit=None, publication_ids=None, debug=False, history=None):
+def slim_chunk(d):
+    """The fields the answer step needs from a retrieved chunk (JSON-safe, for saving evidence)."""
+    sr = d.get("source_record") or {}
+    return {"chunk_id": d["chunk_id"], "publication_id": d["publication_id"], "kind": d["kind"],
+            "collection": d["collection"], "text": d["text"], "source_file": d.get("source_file"),
+            "source_record": {"section_path": sr.get("section_path"), "page_candidates": sr.get("page_candidates")}}
+
+
+def gather_evidence(question, limit=None, publication_ids=None, version=None):
+    """Plan queries and retrieve passages (no answer writing). Returns {"queries", "chunks"} for freezing."""
+    limit = limit or int(rv.cfg().get("V4_EVIDENCE_LIMIT") or 30)
+    queries = plan_queries(question, version)
+    chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
+    return {"queries": queries, "chunks": [slim_chunk(c) for c in chunks]}
+
+
+def answer_question(question, limit=None, publication_ids=None, debug=False, history=None,
+                    prompt_version=None, frozen=None):
+    """prompt_version: override V4_PROMPT_VERSION for this call. frozen: {"queries", "chunks"} from
+    gather_evidence() - skips planning and retrieval so versions can be compared on identical evidence."""
     limit = limit or int(rv.cfg().get("V4_EVIDENCE_LIMIT") or 30)
     version, _, kb = prompts.settings(rv.cfg())
+    if prompt_version in prompts.VERSIONS:
+        version = prompt_version
     key = (norm(question), tuple(sorted(publication_ids or [])), limit, version)
-    if not history and key in _CACHE:
+    if not history and not frozen and key in _CACHE:
         return dict(_CACHE[key], cached=True)
     asked = question
-    question = condense(question, history)
     pmid_of = rv.publications()
-    queries = plan_queries(question)
-    chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
+    if frozen:
+        queries, chunks = frozen["queries"], frozen["chunks"]
+    else:
+        question = condense(question, history, version)
+        queries = plan_queries(question, version)
+        chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
     evidence = build_evidence(chunks, pmid_of)
     by_chunk = {e["chunk_id"]: e["id"] for e in evidence.values()}
     rel = rv.related(set(by_chunk))
@@ -238,7 +264,7 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
     claims = [dict(c, citations=refs(c)) for c in checked]
     result = dict(out, status="supported", answer="\n\n".join(parts), claims=claims, citations=citations,
                   dropped_claims=dropped, cited_pmids=sorted({c["pmid"] for c in citations if c["pmid"]}))
-    if not history:
+    if not history and not frozen:
         if len(_CACHE) >= CACHE_MAX:
             _CACHE.pop(next(iter(_CACHE)))
         _CACHE[key] = result
