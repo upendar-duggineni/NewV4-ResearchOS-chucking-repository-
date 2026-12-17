@@ -53,6 +53,9 @@ backend/data/publication_metadata.json   title/authors/journal/year/DOI/PMCID fo
 backend/app/main.py             FastAPI routes (/v4/chat, /v4/publications, /health)
 backend/benchmarks/             researcher's 10 questions + scored run results
 backend/scripts/benchmark_researcher_qa.py   scores the system against the 10 questions
+backend/scripts/check_gemini.py   checks the Gemini key works for search and answer writing
+backend/scripts/show_diagnostics.py   prints what happened at each stage for the latest question
+backend/app/diag_v4.py          per-question diagnostics log (backend/logs/diagnostics.jsonl; V4_DIAG=off disables)
 backend/scripts/pipeline/       scripts that built the data in MongoDB (re-run only to rebuild)
 backend/scripts/archive/        older experiments and audits (history, not used)
 backend/app/ (other files)      legacy V2/V3 code, unused by the UI
@@ -95,6 +98,10 @@ by the Gemini cap before Q10. v1 stays the default. Benchmarks skip the saved-an
   after a restart. The key includes the model, evidence limit, per-paper cap and prompt version.
 - A spending-cap error now fails at once (no 75 s of retries). `logs/` and `cache/` are git-ignored.
 This **spends API tokens** (roughly 25-40k per question). Results go to `backend/benchmarks/results/`.
+- Every freshly answered question also writes a diagnostics line to `backend/logs/diagnostics.jsonl`: the queries, every
+  passage kept or cut (with scores and the reason), each quote check, each entailment verdict, the claim-to-paper
+  mapping and the timings. Read it with `python scripts/show_diagnostics.py`. Answers served from the cache are not
+  re-recorded; use `V4_CACHE=off` or a new question to see one. `V4_DIAG=off` disables it.
 
 ## Known problems
 - Gemini has a monthly spending cap per project; when hit, the UI shows a clear message (HTTP 503).

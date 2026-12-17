@@ -6,9 +6,11 @@ batched entailment check -> assemble cited answer. Nothing question-specific.
 """
 import json
 import re
+import time
 import unicodedata
 from functools import lru_cache
 
+from . import diag_v4
 from . import prompts
 from . import retrieval_v4 as rv
 from . import usage_v4
@@ -179,6 +181,7 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
     """Answer a question and record what it cost. The result carries a `usage` block (tokens per step, seconds,
     cached) and every question appends a line to backend/logs/usage.jsonl - also when it fails part-way."""
     tracker = usage_v4.start()
+    diag_v4.start(rv.cfg())
     result, status = None, "error"
     try:
         result = _answer(question, limit, publication_ids, debug, history, prompt_version, frozen)
@@ -189,6 +192,8 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
         raise
     finally:
         info = usage_v4.finish(tracker, cached=bool(result and result.get("cached")))
+        diag_v4.finish({"question": (question or "")[:500], "status": status, "tokens": info["total_tokens"],
+                        "model_calls": info["model_calls"], "steps": info["steps"]})
         if result is not None:
             result["usage"] = info
         if status != "budget_exceeded":
@@ -215,13 +220,26 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
     usage_v4.check_budget(cfg)
     asked = question
     pmid_of = rv.publications()
+    trace = {}
     if frozen:
         queries, chunks = frozen["queries"], frozen["chunks"]
+        diag_v4.put(frozen_evidence=True)
     else:
+        t = time.time()
         question = condense(question, history, version)
         queries = plan_queries(question, version)
-        chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
+        diag_v4.timing("condense_and_plan", time.time() - t)
+        t = time.time()
+        chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids, trace=trace)
+        diag_v4.timing("retrieval", time.time() - t)
     evidence = build_evidence(chunks, pmid_of)
+    diag_v4.put(standalone_question=question, queries=queries, prompt_version=version, evidence_limit=limit,
+                planner=prompts.planner_version(cfg), retrieval=trace,
+                selected_evidence=[{"id": e["id"], "chunk_id": e["chunk_id"], "pmid": e["pmid"], "kind": e["kind"],
+                                    "section": e["section"], "chars": len(e["text"]),
+                                    "rrf_score": round(c.get("rrf_score", 0), 5)}
+                                   for e, c in zip(evidence.values(), chunks)],
+                context_chars=sum(len(e["text"]) for e in evidence.values()))
     by_chunk = {e["chunk_id"]: e["id"] for e in evidence.values()}
     rel = rv.related(set(by_chunk))
     prompt_evidence = [{"id": e["id"], "pmid": e["pmid"], "kind": e["kind"], "section": e["section"],
@@ -234,19 +252,32 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
     if not evidence:
         return dict(out, status="insufficient_evidence", answer="No relevant evidence found.", claims=[], citations=[])
 
+    t = time.time()
     draft = llm(prompts.claims(version, kb),
         {"question": question, "evidence": prompt_evidence, "relations": relations}, 12000, step="claims")
+    diag_v4.timing("claims", time.time() - t)
+    claim_log, quote_stats = [], {"ok": 0, "unknown_evidence_id": 0, "too_short": 0, "not_verbatim": 0}
 
     # 1) local verbatim check
     checked, dropped = [], 0
     for sec, claims in (draft.get("sections") or {}).items():
         for c in claims if isinstance(claims, list) else []:
-            good = []
+            good, qlog = [], []
             for ev in (c.get("evidence") or []) if isinstance(c, dict) else []:
                 src = evidence.get(ev.get("id")) if isinstance(ev, dict) else None
                 q = ev.get("quote") if isinstance(ev, dict) else None
                 if src and isinstance(q, str) and len(norm(q)) >= prompts.MIN_QUOTE_CHARS and norm(q) in norm(src["text"]):
                     good.append({"id": src["id"], "quote": q})
+                    why = "ok"
+                else:
+                    why = ("unknown_evidence_id" if not src else "too_short"
+                           if not (isinstance(q, str) and len(norm(q)) >= prompts.MIN_QUOTE_CHARS) else "not_verbatim")
+                quote_stats[why] += 1
+                qlog.append({"id": ev.get("id") if isinstance(ev, dict) else None, "check": why,
+                             "chars": len(q) if isinstance(q, str) else 0})
+            if isinstance(c, dict):
+                claim_log.append({"section": sec, "text": (c.get("text") or "")[:400], "quotes": qlog,
+                                  "kept_after_quote_check": bool(good)})
             if good and isinstance(c.get("text"), str) and c["text"].strip():
                 checked.append({"section": sec, "text": c["text"].strip(), "evidence_type": c.get("evidence_type"),
                                 "evidence": good})
@@ -259,8 +290,12 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
             {"claims": [{"i": i, "claim": c["text"], "quotes": [e["quote"] for e in c["evidence"]]}
                         for i, c in enumerate(items)]}, 8192, step="verify")
         return {r.get("i"): r for r in v.get("results", []) if isinstance(r, dict)}
+    verdicts = []
+    t = time.time()
     if checked:
         ok = entail(checked)
+        verdicts = [{"claim": c["text"][:200], "supported": ok.get(i, {}).get("supported"),
+                     "reason": ok.get(i, {}).get("reason")} for i, c in enumerate(checked)]
         keep = [c for i, c in enumerate(checked) if ok.get(i, {}).get("supported") is True]
         bad = [(c, ok.get(i, {}).get("reason", "no verdict")) for i, c in enumerate(checked) if c not in keep]
         if bad:
@@ -277,6 +312,10 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
         dropped += len(checked) - len(keep)
         checked = keep
     out.update(dropped_verbatim=dropped_verbatim, rejected_by_entailment=rejected)
+    diag_v4.timing("verification", time.time() - t)
+    diag_v4.put(claims_drafted=claim_log, quote_checks=quote_stats, entailment=verdicts,
+                rejected_by_entailment=rejected, dropped_verbatim=dropped_verbatim,
+                evidence_ids_cited=sorted({e["id"] for c in checked for e in c["evidence"]}))
     if not checked:
         return dict(out, status="insufficient_evidence",
                     answer="Insufficient verified evidence in the knowledge base.", claims=[], citations=[], dropped_claims=dropped)
@@ -314,6 +353,11 @@ def _answer(question, limit, publication_ids, debug, history, prompt_version, fr
                 "".join(f"[{n}]" for n in refs(c)) for c in items))
     citations = order
     claims = [dict(c, citations=refs(c)) for c in checked]
+    diag_v4.put(final_claims=[{"section": c["section"], "evidence_type": c.get("evidence_type"),
+                               "sources": c["citations"], "pmids": sorted({evidence[e["id"]]["pmid"] for e in c["evidence"]
+                                                                          if evidence[e["id"]]["pmid"]}),
+                               "quotes": len(c["evidence"])} for c in claims],
+                source_passages={str(o["ref"]): len(o["passages"]) for o in order})
     result = dict(out, status="supported", answer="\n\n".join(parts), claims=claims, citations=citations,
                   dropped_claims=dropped, cited_pmids=sorted({c["pmid"] for c in citations if c["pmid"]}))
     if use_cache:

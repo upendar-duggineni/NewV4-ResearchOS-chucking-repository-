@@ -160,7 +160,7 @@ def rrf(rankings, k=60):
     return [dict(rec[c], rrf_score=s) for c, s in sorted(score.items(), key=lambda x: -x[1])]
 
 
-def _vector(vec, limit, publication_ids):
+def _vector(vec, limit, publication_ids, noise=None):
     db, kb = _db(), kb_id()
     flt = {"knowledge_base_id": kb, "searchable": True, "kind": {"$ne": CROSS_KIND}}
     if publication_ids:
@@ -175,6 +175,8 @@ def _vector(vec, limit, publication_ids):
             d["collection"] = name
             if not is_noise(d):
                 out.append(d)
+            elif noise is not None:
+                noise.append(d["chunk_id"])
     return out
 
 
@@ -214,7 +216,7 @@ def diversify(ranked, limit, per_pub):
     return picked
 
 
-def retrieve_v4(queries, limit=12, publication_ids=None, per_pub=None):
+def retrieve_v4(queries, limit=12, publication_ids=None, per_pub=None, trace=None):
     """queries: str or list of str (original first). Returns fused chunks across all collections."""
     queries = [queries] if isinstance(queries, str) else list(queries)
     if not queries or not any(q.strip() for q in queries) or not 1 <= limit <= 50:
@@ -223,14 +225,28 @@ def retrieve_v4(queries, limit=12, publication_ids=None, per_pub=None):
     allowed = set(publication_ids) if publication_ids else None
     n = max(limit * 2, 20)
     vecs = embed_many(queries)                      # 1 API call
+    noise = [] if trace is not None else None       # chunk ids removed by the noise filter (diagnostics only)
     with ThreadPoolExecutor(max_workers=min(8, len(vecs))) as ex:   # searches in parallel
-        vector_rankings = list(ex.map(lambda v: _vector(v, n, allowed), vecs))
-    rankings = []
+        vector_rankings = list(ex.map(lambda v: _vector(v, n, allowed, noise), vecs))
+    rankings, per_query = [], []
     for q, vr in zip(queries, vector_rankings):
         rankings.append(vr)
-        rankings.append(bm25.search(q, n, allowed))
+        kw = bm25.search(q, n, allowed)
+        rankings.append(kw)
+        per_query.append({"query": q, "vector_hits": len(vr), "keyword_hits": len(kw)})
     try:
         cap = int(cfg().get("V4_PER_PUB") or 0)
     except (TypeError, ValueError):
         cap = 0
-    return diversify(rrf(rankings), limit, per_pub or cap or max(3, limit // 2))
+    per_pub = per_pub or cap or max(3, limit // 2)
+    fused = rrf(rankings)
+    picked = diversify(fused, limit, per_pub)
+    if trace is not None:
+        chosen = {d["chunk_id"] for d in picked}
+        trace.update(per_query=per_query, per_publication_cap=per_pub, fused_candidates=len(fused),
+                     removed_as_noise=len(set(noise)),
+                     not_selected=[{"chunk_id": d["chunk_id"], "publication_id": d["publication_id"],
+                                    "kind": d.get("kind"), "rrf_score": round(d["rrf_score"], 5), "rank": i,
+                                    "reason": "per-publication cap or below the evidence limit"}
+                                   for i, d in enumerate(fused, 1) if d["chunk_id"] not in chosen][:40])
+    return picked
