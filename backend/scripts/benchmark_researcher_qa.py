@@ -16,6 +16,7 @@ an end-to-end run (--prompt v2 without --compare).
 """
 import argparse
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -32,8 +33,11 @@ ap.add_argument("--prompt", choices=list(prompts.VERSIONS), help="run with this 
 ap.add_argument("--compare", action="store_true", help="compare v1 and v2 on the same frozen evidence")
 ap.add_argument("--repeat", type=int, default=1, help="runs per question and version (averages out model noise)")
 ap.add_argument("--evidence", default=str(ROOT / "benchmarks/evidence/frozen.json"), help="frozen evidence file for --compare")
+ap.add_argument("--use-cache", action="store_true", help="allow saved answers (off by default so every run is measured fresh)")
 ap.add_argument("--dry-run", action="store_true", help="print the plan and rough call counts; make no API calls")
 args = ap.parse_args()
+if not args.use_cache:
+    os.environ["V4_CACHE"] = "off"      # rv.cfg() lets the environment override .env
 
 data = json.loads((ROOT / "benchmarks/researcher_qa.json").read_text(encoding="utf-8"))["questions"]
 if args.only:
@@ -80,7 +84,7 @@ def run_one(q, version=None, frozen=None):
            "citation_recall": round(len(exp & cited) / len(exp), 2),
            "claims_kept": kept, "claims_dropped": dropped,
            "unsupported_rate": round(dropped / (kept + dropped), 2) if kept + dropped else None,
-           "answer": r["answer"], "error": r.get("error")}
+           "tokens": (r.get("usage") or {}).get("total_tokens"), "answer": r["answer"], "error": r.get("error")}
     if not args.no_judge and r["status"] == "supported":
         try:
             row["point_scores"], row["coverage"] = score(q, r)
@@ -94,7 +98,7 @@ def run_one(q, version=None, frozen=None):
 def line(row, tag=""):
     print(f"{row['id']:>3} {tag}{row['status']:<22} retrieval={row['retrieval_recall']} cite={row['citation_recall']} "
           f"claims={row['claims_kept']}/{row['claims_kept'] + row['claims_dropped']} coverage={row.get('coverage')} "
-          f"{row['seconds']}s {row['error'] or ''}")
+          f"{row['seconds']}s tokens={row.get('tokens')} {row['error'] or ''}")
 
 
 def mean(xs):
@@ -174,7 +178,7 @@ if args.compare:
     md += ["Same frozen evidence for every version; values are means over repeats.\n",
            "| Q | " + " | ".join(f"{v} coverage | {v} claims kept/dropped | {v} cited-expected" for v in versions) + " |",
            "|---|" + "---|" * (3 * len(versions))]
-    summary = {v: {"coverage": [], "kept": [], "drop": [], "cite": [], "sec": []} for v in versions}
+    summary = {v: {"coverage": [], "kept": [], "drop": [], "cite": [], "sec": [], "tok": []} for v in versions}
     for q in data:
         cells = []
         for v in versions:
@@ -187,11 +191,12 @@ if args.compare:
             s = summary[v]
             s["coverage"].append(cov); s["kept"].append(kept); s["drop"].append(drop); s["cite"].append(cite)
             s["sec"] += [r["seconds"] for r in rows]
+            s["tok"] += [r.get("tokens") for r in rows]
         md.append(f"| {q['id']} | " + " | ".join(cells) + " |")
-    md += ["", "| Version | mean coverage | mean claims kept | mean claims dropped | mean citation recall | mean seconds |", "|---|---|---|---|---|---|"]
+    md += ["", "| Version | mean coverage | mean claims kept | mean claims dropped | mean citation recall | mean seconds | mean tokens |", "|---|---|---|---|---|---|---|"]
     for v in versions:
         s = summary[v]
-        md.append(f"| {v} | {mean(s['coverage'])} | {mean(s['kept'])} | {mean(s['drop'])} | {mean(s['cite'])} | {mean(s['sec'])} |")
+        md.append(f"| {v} | {mean(s['coverage'])} | {mean(s['kept'])} | {mean(s['drop'])} | {mean(s['cite'])} | {mean(s['sec'])} | {mean(s['tok'])} |")
     print("\n" + "\n".join(md[-(len(versions) + 2):]))
     md += ["", "Keep v2 only if mean coverage rises without a higher dropped-claims share. Run-to-run noise is large: use --repeat 2 or more.\n"]
     save(results, "compare", md)

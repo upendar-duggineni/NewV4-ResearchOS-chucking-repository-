@@ -34,3 +34,7 @@ build/
 *.log
 # Frozen retrieved passages (text copied from the papers); local only
 backend/benchmarks/evidence/
+
+# Runtime data (usage log, saved answers)
+backend/logs/
+backend/cache/

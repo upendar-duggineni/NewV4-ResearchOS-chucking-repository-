@@ -13,6 +13,7 @@ from dotenv import dotenv_values
 from pymongo import MongoClient
 from .scientific_qa import ask
 from . import retrieval_v4
+from . import usage_v4
 from .s3_ingestion import process_document, s3_client
 from .document_upload import store_pdf, public_record, MAX_BYTES
 
@@ -112,6 +113,16 @@ def v4_publications():
     return [{"publication_id": pid, "pmid": pmid, "filename": f"{pmid}.pdf"}
             for pid, pmid in sorted(retrieval_v4.publications().items(), key=lambda x: x[1])]
 
+@app.get("/v4/usage", dependencies=[Depends(require_team)])
+def v4_usage():
+    """Today's token use, the daily limit (V4_DAILY_TOKEN_LIMIT) and the average cost per answer."""
+    return dict(usage_v4.summary_today(retrieval_v4.cfg()), cached_answers=len(usage_v4.CACHE))
+
+@app.post("/v4/cache/clear", dependencies=[Depends(require_team)])
+def v4_cache_clear():
+    """Forget all saved answers (e.g. after changing prompts, settings or data)."""
+    return {"cleared": usage_v4.CACHE.clear()}
+
 class V4Question(BaseModel):
     question: str = Field(min_length=1, max_length=4000)
     pmids: list[str] | None = Field(default=None, max_length=50)
@@ -133,6 +144,9 @@ def v4_chat(body: V4Question):
         pub_ids = [by_pmid[p] for p in body.pmids]
     try:
         return answer_question(question, publication_ids=pub_ids, history=body.history)
+    except usage_v4.BudgetExceeded as exc:
+        log.warning("daily token limit reached")
+        raise HTTPException(429, str(exc))
     except Exception as exc:
         text = str(exc)
         if "RESOURCE_EXHAUSTED" in text or "spending cap" in text or "429" in text[:40]:

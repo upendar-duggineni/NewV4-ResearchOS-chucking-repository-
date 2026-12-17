@@ -32,11 +32,13 @@ It must work for any question, not only the 10 below.
 | F9 | Quota or key errors return HTTP 503 with a readable message. |
 | F10 | The 10 benchmark questions and their answers are used for evaluation only, never given to retrieval or answer stages. |
 | F11 | Prompts live in one module with selectable versions (`V4_PROMPT_VERSION`); all versions return the same JSON contract. |
+| F12 | Every answer records tokens per step and seconds (`backend/logs/usage.jsonl`, shown in the UI); an optional daily token limit refuses new questions with a clear message. |
+| F13 | Identical questions are answered from a persistent cache at 0 tokens; the cache can be cleared. |
 
 ## 5. Non-functional requirements
 - Latency: a new answer in under about 45 s (measured 21-45 s); cached repeat under 1 s.
 - Access: HTTP Basic with `TEAM_ACCESS_PASSWORD`; secrets only in `backend/.env`.
-- Cost: bounded by `V4_EVIDENCE_LIMIT` and `V4_THINKING`; estimate 25-40k tokens per new question (not yet measured).
+- Cost: bounded by `V4_EVIDENCE_LIMIT`, `V4_THINKING` and `V4_DAILY_TOKEN_LIMIT`; estimate 25-40k tokens per new question (the usage log will give the measured figure); repeats cost 0.
 
 ## 6. Acceptance criteria (benchmark of 10 researcher questions)
 Measured by `backend/scripts/benchmark_researcher_qa.py` against `backend/benchmarks/researcher_qa.json`.
@@ -74,7 +76,7 @@ Run-to-run noise is large; compare averages over several runs, not single runs.
 
 ## 9. Open items
 - Benchmark v1 against v2 prompts on the same retrieved evidence (needs a benchmark option that saves evidence); keep v1 default until v2 wins.
-- Token and latency logging (deferred to last by decision).
+- Measure real tokens per question from the usage log (logging is built; no real runs logged yet) and choose a daily limit.
 - Anthropic key to replace the invalid one; then `V4_LLM_PROVIDER=anthropic` is optional.
 - Researcher sign-off on answer quality; extra generalization and out-of-scope question set; unit tests.
 - Rename `ResearchOS-V4` old folder after the demo (do not delete; holds source PDFs).

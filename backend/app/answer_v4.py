@@ -11,6 +11,7 @@ from functools import lru_cache
 
 from . import prompts
 from . import retrieval_v4 as rv
+from . import usage_v4
 
 EVIDENCE_TYPES = prompts.EVIDENCE_TYPES
 RULES = prompts.RULES_V1   # kept for scripts that import it (benchmark judge)
@@ -35,35 +36,48 @@ def provider():
     return (c.get("V4_LLM_PROVIDER") or c.get("LLM_PROVIDER") or "gemini").lower()
 
 
-def llm(instruction, data, max_tokens=8192, tries=5):
+def llm(instruction, data, max_tokens=8192, tries=5, step=None):
     import time
     for attempt in range(tries):
         try:
-            return _llm(instruction, data, max_tokens)
+            return _llm(instruction, data, max_tokens, step)
         except Exception as exc:
             transient = isinstance(exc, json.JSONDecodeError) or any(k in str(exc) for k in ("503", "429", "UNAVAILABLE", "overloaded", "timed out"))
+            if "spending cap" in str(exc):
+                transient = False        # a monthly cap cannot clear by waiting: fail at once instead of retrying for ~75 s
             if not transient or attempt == tries - 1:
                 raise
             time.sleep(5 * 2 ** attempt)
 
 
-def _llm(instruction, data, max_tokens=8192):
+def _compact(data):
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"))   # no padding spaces: fewer input tokens
+
+
+def _llm(instruction, data, max_tokens=8192, step=None):
+    import time
+    t0 = time.time()
     instruction += " Return only one valid JSON object, no Markdown fences."
     if provider() == "gemini":
         from google.genai import types
         r = rv._ai().models.generate_content(
             model=rv.cfg().get("GEMINI_MODEL") or "gemini-2.5-flash",
-            contents=json.dumps(data, ensure_ascii=False),
+            contents=_compact(data),
             config=types.GenerateContentConfig(system_instruction=instruction, temperature=0,
                                                response_mime_type="application/json", max_output_tokens=max(max_tokens, 32768),
                                                **_thinking()))
+        u = getattr(r, "usage_metadata", None)      # recorded before any error check: failed tries still cost tokens
+        usage_v4.record(step, getattr(u, "prompt_token_count", 0), getattr(u, "candidates_token_count", 0),
+                        getattr(u, "thoughts_token_count", 0), time.time() - t0)
         if r.candidates and "MAX_TOKENS" in str(r.candidates[0].finish_reason):
             raise RuntimeError("LLM output truncated (timed out budget)")
         raw = r.text or ""
     else:
         client, model = _client()
         r = client.messages.create(model=model, max_tokens=max_tokens, system=instruction,
-                                   messages=[{"role": "user", "content": json.dumps(data, ensure_ascii=False)}])
+                                   messages=[{"role": "user", "content": _compact(data)}])
+        u = getattr(r, "usage", None)
+        usage_v4.record(step, getattr(u, "input_tokens", 0), getattr(u, "output_tokens", 0), 0, time.time() - t0)
         if r.stop_reason == "max_tokens":
             raise RuntimeError("LLM output truncated")
         raw = "".join(b.text for b in r.content if b.type == "text")
@@ -80,7 +94,7 @@ def norm(s):
 def plan_queries(question, version=None):
     cfg_version, max_queries, kb = prompts.settings(rv.cfg())
     version = version if version in prompts.VERSIONS else cfg_version
-    plan = llm(prompts.plan(version, max_queries, kb), {"question": question}, 1024)
+    plan = llm(prompts.plan(version, max_queries, kb), {"question": question}, 1024, step="plan")
     qs = [q for q in plan.get("queries", []) if isinstance(q, str) and q.strip()][:max_queries]
     return [question] + [q for q in qs if q != question]
 
@@ -98,8 +112,14 @@ def build_evidence(chunks, pmid_of):
     return evidence
 
 
-_CACHE = {}
-CACHE_MAX = 100
+_CACHE = usage_v4.CACHE      # persistent (backend/cache/answers.json); see usage_v4.py
+
+
+def _cache_key(question, publication_ids, limit, version):
+    cfg = rv.cfg()
+    model = cfg.get("GEMINI_MODEL") if provider() == "gemini" else cfg.get("ANTHROPIC_MODEL")
+    return json.dumps([norm(question), sorted(publication_ids or []), limit, version, provider(), model,
+                       cfg.get("V4_PER_PUB") or ""], ensure_ascii=False)
 
 
 @lru_cache(maxsize=1)
@@ -129,7 +149,7 @@ def condense(question, history, version=None):
         return question
     version = version if version in prompts.VERSIONS else prompts.settings(rv.cfg())[0]
     r = llm(prompts.condense(version),
-            {"history": turns, "new_question": question}, 1024)
+            {"history": turns, "new_question": question}, 1024, step="condense")
     q = r.get("question")
     return q.strip() if isinstance(q, str) and q.strip() else question
 
@@ -152,15 +172,43 @@ def gather_evidence(question, limit=None, publication_ids=None, version=None):
 
 def answer_question(question, limit=None, publication_ids=None, debug=False, history=None,
                     prompt_version=None, frozen=None):
-    """prompt_version: override V4_PROMPT_VERSION for this call. frozen: {"queries", "chunks"} from
-    gather_evidence() - skips planning and retrieval so versions can be compared on identical evidence."""
-    limit = limit or int(rv.cfg().get("V4_EVIDENCE_LIMIT") or 30)
-    version, _, kb = prompts.settings(rv.cfg())
+    """Answer a question and record what it cost. The result carries a `usage` block (tokens per step, seconds,
+    cached) and every question appends a line to backend/logs/usage.jsonl - also when it fails part-way."""
+    tracker = usage_v4.start()
+    result, status = None, "error"
+    try:
+        result = _answer(question, limit, publication_ids, debug, history, prompt_version, frozen)
+        status = result.get("status", "ok")
+        return result
+    except usage_v4.BudgetExceeded:
+        status = "budget_exceeded"
+        raise
+    finally:
+        info = usage_v4.finish(tracker, cached=bool(result and result.get("cached")))
+        if result is not None:
+            result["usage"] = info
+        if status != "budget_exceeded":
+            usage_v4.write_log({"question": (question or "")[:300], "status": status, "cached": info["cached"],
+                                "prompt_version": (result or {}).get("prompt_version"),
+                                "claims": len((result or {}).get("claims") or []), "seconds": info["seconds"],
+                                "total_tokens": info["total_tokens"], "input_tokens": info["input_tokens"],
+                                "output_tokens": info["output_tokens"], "thinking_tokens": info["thinking_tokens"],
+                                "steps": info["steps"]})
+
+
+def _answer(question, limit, publication_ids, debug, history, prompt_version, frozen):
+    cfg = rv.cfg()
+    limit = limit or int(cfg.get("V4_EVIDENCE_LIMIT") or 30)
+    version, _, kb = prompts.settings(cfg)
     if prompt_version in prompts.VERSIONS:
         version = prompt_version
-    key = (norm(question), tuple(sorted(publication_ids or [])), limit, version)
-    if not history and not frozen and key in _CACHE:
-        return dict(_CACHE[key], cached=True)
+    use_cache = usage_v4.AnswerCache.enabled(cfg) and not history and not frozen
+    key = _cache_key(question, publication_ids, limit, version) if use_cache else None
+    if use_cache:
+        hit = _CACHE.get(key)
+        if hit is not None:
+            return dict(hit, cached=True)
+    usage_v4.check_budget(cfg)
     asked = question
     pmid_of = rv.publications()
     if frozen:
@@ -183,7 +231,7 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
         return dict(out, status="insufficient_evidence", answer="No relevant evidence found.", claims=[], citations=[])
 
     draft = llm(prompts.claims(version, kb),
-        {"question": question, "evidence": prompt_evidence, "relations": relations}, 12000)
+        {"question": question, "evidence": prompt_evidence, "relations": relations}, 12000, step="claims")
 
     # 1) local verbatim check
     checked, dropped = [], 0
@@ -205,7 +253,7 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
     def entail(items):
         v = llm(prompts.verify(version, kb),
             {"claims": [{"i": i, "claim": c["text"], "quotes": [e["quote"] for e in c["evidence"]]}
-                        for i, c in enumerate(items)]}, 8192)
+                        for i, c in enumerate(items)]}, 8192, step="verify")
         return {r.get("i"): r for r in v.get("results", []) if isinstance(r, dict)}
     if checked:
         ok = entail(checked)
@@ -214,7 +262,7 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
         if bad:
             fixed = llm(prompts.repair(version),
                 {"claims": [{"i": i, "claim": c["text"], "reason": r, "quotes": [e["quote"] for e in c["evidence"]]}
-                            for i, (c, r) in enumerate(bad)]}, 8192)
+                            for i, (c, r) in enumerate(bad)]}, 8192, step="repair")
             texts = {r.get("i"): r.get("text") for r in fixed.get("claims", []) if isinstance(r, dict)}
             retry = [dict(c, text=texts[i].strip()) for i, (c, _) in enumerate(bad)
                      if isinstance(texts.get(i), str) and texts[i].strip()]
@@ -264,8 +312,6 @@ def answer_question(question, limit=None, publication_ids=None, debug=False, his
     claims = [dict(c, citations=refs(c)) for c in checked]
     result = dict(out, status="supported", answer="\n\n".join(parts), claims=claims, citations=citations,
                   dropped_claims=dropped, cited_pmids=sorted({c["pmid"] for c in citations if c["pmid"]}))
-    if not history and not frozen:
-        if len(_CACHE) >= CACHE_MAX:
-            _CACHE.pop(next(iter(_CACHE)))
-        _CACHE[key] = result
+    if use_cache:
+        _CACHE.put(key, result, cfg)
     return result

@@ -28,7 +28,8 @@ function Result({r,t}){
  const cites=r.citations||[];
  return <div className="answer">
   <div className="meta"><span className={'badge '+(r.status==='supported'?'ok':'warn')}>{r.status==='supported'?'Evidence-grounded answer':'Insufficient verified evidence'}</span>
-   <small>{r.evidence_count} passages retrieved from {(r.retrieved_pmids||[]).length} publications · {(r.claims||[]).length} verified claims · {r.dropped_claims||0} rejected</small></div>
+   <small>{r.evidence_count} passages retrieved from {(r.retrieved_pmids||[]).length} publications · {(r.claims||[]).length} verified claims · {r.dropped_claims||0} rejected</small>
+   {r.usage&&<small className="usage"> · {r.usage.cached?'saved answer · 0 tokens':((r.usage.total_tokens||0).toLocaleString()+' tokens · '+r.usage.seconds+'s')}</small>}</div>
   {r.standalone_question&&r.standalone_question!==r.question&&<p className="hint">Interpreted as: {r.standalone_question}</p>}
   {r.status!=='supported'&&<p>{r.answer}</p>}
   {SECTIONS.map(([key,title])=>{const items=(r.claims||[]).filter(c=>c.section===key);if(!items.length)return null;

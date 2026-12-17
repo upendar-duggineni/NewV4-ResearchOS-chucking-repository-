@@ -40,7 +40,8 @@ because they cannot be cited to one paper. Source file name gives the PMID (e.g.
 | Group citations by PMID | A paper used by several claims appears once. |
 | Gemini now, Anthropic later | Team has a Gemini key now; switch with `V4_LLM_PROVIDER`. Embeddings stay on Gemini. |
 | `thinking_level=low` | Large latency cut with no visible quality loss. |
-| Prompts centralised, two versions | Allows a fair v1-vs-v2 comparison; v1 stays default until v2 is proven. v2 keeps the 3 section names and JSON contracts so the UI and checks are unchanged. |
+| Prompts centralised, two versions | Allows a fair v1-vs-v2 comparison; v1 stays default. v2 = v1 + a coverage/numbers line in the claim prompt only (an earlier, much longer v2 scored lower). Section names and JSON contracts are unchanged. |
+| Usage log, daily budget, persistent cache (`usage_v4.py`) | Production cost control without touching what the model reads: repeats cost 0 tokens, spend is visible per step, a limit stops runaway use. |
 | Citation metadata from PubMed, verified against the PDFs | The researcher's pack requires title/DOI/authors; the model never writes them. Each record is linked to its PDF by DOI or title (`verified_by`). |
 | Reference answers never used at query time | Benchmark is for evaluation only; the system must generalize. |
 | Removed ingestion UI, sidebar, preset questions | Single-purpose app on a fixed corpus; any question allowed. |
@@ -61,8 +62,8 @@ evidence-type tags and expandable quotes, sources grouped by PMID, copy/download
 - Chunk text: some lost characters ("ejection raction"), ~19% of prose chunks were reference lists (filtered at
   query time, not removed), 69 chunks start mid-sentence, `section_path` often empty, uneven coverage per paper.
   Root cause is believed to be PDF extraction (unverified). Fixing needs re-extraction and re-embedding.
-- No tests for the new modules (offline checks exist only in a scratch folder); no token or latency logging yet.
-- v2 prompts are untested on real answers; the abstract, MeSH, licence and full-text URL are not stored.
+- No automated tests for the new modules (offline checks exist only in a scratch folder); the usage log has not yet recorded real runs.
+- The abstract, MeSH, licence and full-text URL are not stored. Embedding calls are not counted in the usage log (tiny).
 - Single shared password, no HTTPS or rate limiting; in-memory cache lost on restart.
 - Legacy V2/V3 modules in `backend/app/` remain; `main.py` still imports some of them.
 
