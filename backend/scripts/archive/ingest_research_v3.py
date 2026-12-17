@@ -22,7 +22,7 @@ def main():
     p.add_argument("--pdf",type=Path,required=True)
     p.add_argument("--write",action="store_true")
     a=p.parse_args()
-    load_dotenv(Path(__file__).resolve().parents[1]/".env")
+    load_dotenv(Path(__file__).resolve().parents[2]/".env")
     kb=os.getenv("KNOWLEDGE_BASE_ID","research_kb")
     digest=hashlib.sha256(a.pdf.read_bytes()).hexdigest()
     doc=hashlib.sha256((kb+":"+digest).encode()).hexdigest()

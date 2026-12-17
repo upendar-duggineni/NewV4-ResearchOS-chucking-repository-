@@ -5,7 +5,7 @@ from pymongo.operations import SearchIndexModel
 from app.verified_memory import INDEX
 
 def main():
-    cfg = dotenv_values(Path(__file__).resolve().parents[1]/".env")
+    cfg = dotenv_values(Path(__file__).resolve().parents[2]/".env")
     with MongoClient(cfg["MONGO_URI"]) as client:
         db = client[cfg.get("MONGO_DB") or "researchos"]
         if "verified_knowledge" not in db.list_collection_names():

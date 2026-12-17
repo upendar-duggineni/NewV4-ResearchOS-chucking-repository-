@@ -1,0 +1,321 @@
+"""Evidence-grounded, cited answers over the V4 knowledge base.
+
+Pipeline: plan queries -> hybrid retrieve (+ cross-document relations) ->
+structured synthesis (claims with verbatim quotes) -> local quote check ->
+batched entailment check -> assemble cited answer. Nothing question-specific.
+"""
+import json
+import re
+import unicodedata
+from functools import lru_cache
+
+from . import prompts
+from . import retrieval_v4 as rv
+from . import usage_v4
+
+EVIDENCE_TYPES = prompts.EVIDENCE_TYPES
+RULES = prompts.RULES_V1   # kept for scripts that import it (benchmark judge)
+
+
+@lru_cache(maxsize=1)
+def _client():
+    from anthropic import Anthropic
+    c = rv.cfg()
+    return Anthropic(api_key=c["ANTHROPIC_API_KEY"], timeout=120.0, max_retries=2), c["ANTHROPIC_MODEL"]
+
+
+def _thinking():
+    """Lower reasoning effort = much faster. V4_THINKING: minimal|low|medium|high|default."""
+    from google.genai import types
+    level = (rv.cfg().get("V4_THINKING") or "low").lower()
+    return {} if level == "default" else {"thinking_config": types.ThinkingConfig(thinking_level=level)}
+
+
+def provider():
+    c = rv.cfg()
+    return (c.get("V4_LLM_PROVIDER") or c.get("LLM_PROVIDER") or "gemini").lower()
+
+
+def llm(instruction, data, max_tokens=8192, tries=5, step=None):
+    import time
+    for attempt in range(tries):
+        try:
+            return _llm(instruction, data, max_tokens, step)
+        except Exception as exc:
+            transient = isinstance(exc, json.JSONDecodeError) or any(k in str(exc) for k in ("503", "429", "UNAVAILABLE", "overloaded", "timed out"))
+            if "spending cap" in str(exc):
+                transient = False        # a monthly cap cannot clear by waiting: fail at once instead of retrying for ~75 s
+            if not transient or attempt == tries - 1:
+                raise
+            time.sleep(5 * 2 ** attempt)
+
+
+def _compact(data):
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"))   # no padding spaces: fewer input tokens
+
+
+def _llm(instruction, data, max_tokens=8192, step=None):
+    import time
+    t0 = time.time()
+    instruction += " Return only one valid JSON object, no Markdown fences."
+    if provider() == "gemini":
+        from google.genai import types
+        r = rv._ai().models.generate_content(
+            model=rv.cfg().get("GEMINI_MODEL") or "gemini-2.5-flash",
+            contents=_compact(data),
+            config=types.GenerateContentConfig(system_instruction=instruction, temperature=0,
+                                               response_mime_type="application/json", max_output_tokens=max(max_tokens, 32768),
+                                               **_thinking()))
+        u = getattr(r, "usage_metadata", None)      # recorded before any error check: failed tries still cost tokens
+        usage_v4.record(step, getattr(u, "prompt_token_count", 0), getattr(u, "candidates_token_count", 0),
+                        getattr(u, "thoughts_token_count", 0), time.time() - t0)
+        if r.candidates and "MAX_TOKENS" in str(r.candidates[0].finish_reason):
+            raise RuntimeError("LLM output truncated (timed out budget)")
+        raw = r.text or ""
+    else:
+        client, model = _client()
+        r = client.messages.create(model=model, max_tokens=max_tokens, system=instruction,
+                                   messages=[{"role": "user", "content": _compact(data)}])
+        u = getattr(r, "usage", None)
+        usage_v4.record(step, getattr(u, "input_tokens", 0), getattr(u, "output_tokens", 0), 0, time.time() - t0)
+        if r.stop_reason == "max_tokens":
+            raise RuntimeError("LLM output truncated")
+        raw = "".join(b.text for b in r.content if b.type == "text")
+    raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw.strip())
+    return json.loads(raw)
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKC", s).replace("­", "")
+    s = re.sub(r"(?<=\w)-\s*\n\s*(?=[a-z])", "", s)
+    return " ".join(s.split()).lower()
+
+
+def plan_queries(question, version=None, planner=None, max_queries=None):
+    cfg = rv.cfg()
+    cfg_version, cfg_max, kb = prompts.settings(cfg)
+    version = version if version in prompts.VERSIONS else cfg_version
+    planner = planner if planner in prompts.VERSIONS else prompts.planner_version(cfg)
+    max_queries = max_queries or cfg_max
+    plan = llm(prompts.plan(version, max_queries, kb, planner), {"question": question}, 1024, step="plan")
+    qs = [q for q in plan.get("queries", []) if isinstance(q, str) and q.strip()][:max_queries]
+    return [question] + [q for q in qs if q != question]
+
+
+def build_evidence(chunks, pmid_of):
+    evidence = {}
+    for i, d in enumerate(chunks, 1):
+        sr = d.get("source_record") or {}
+        evidence[f"E{i}"] = {
+            "id": f"E{i}", "chunk_id": d["chunk_id"], "publication_id": d["publication_id"],
+            "pmid": pmid_of.get(d["publication_id"]), "kind": d["kind"], "collection": d["collection"],
+            "section": " > ".join(sr.get("section_path") or []), "text": d["text"],
+            "page_candidates": sr.get("page_candidates"),
+            "source_file": d.get("source_file") or (pmid_of.get(d["publication_id"]) or "") + ".pdf"}
+    return evidence
+
+
+_CACHE = usage_v4.CACHE      # persistent (backend/cache/answers.json); see usage_v4.py
+
+
+def _cache_key(question, publication_ids, limit, version):
+    cfg = rv.cfg()
+    model = cfg.get("GEMINI_MODEL") if provider() == "gemini" else cfg.get("ANTHROPIC_MODEL")
+    return json.dumps([norm(question), sorted(publication_ids or []), limit, version, provider(), model,
+                       cfg.get("V4_PER_PUB") or "", prompts.planner_version(cfg), cfg.get("V4_MAX_QUERIES") or ""],
+                      ensure_ascii=False)
+
+
+@lru_cache(maxsize=1)
+def _metadata():
+    """Bibliographic records by PMID (built by scripts/pipeline/fetch_publication_metadata.py).
+    Citation metadata always comes from here, never from the model. Missing file/record -> None."""
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / "data" / "publication_metadata.json"
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def citation_metadata(pmid):
+    m = _metadata().get(str(pmid)) if pmid else None
+    if not m:
+        return None
+    return {k: m.get(k) for k in ("title", "authors", "journal", "year", "doi", "pmcid", "article_types")}
+
+
+def condense(question, history, version=None):
+    """Rewrite a follow-up into a standalone question using the last few turns."""
+    turns = [{"question": h.get("question", "")[:500], "answer_summary": h.get("answer", "")[:700]}
+             for h in (history or [])[-3:] if isinstance(h, dict)]
+    if not turns:
+        return question
+    version = version if version in prompts.VERSIONS else prompts.settings(rv.cfg())[0]
+    r = llm(prompts.condense(version),
+            {"history": turns, "new_question": question}, 1024, step="condense")
+    q = r.get("question")
+    return q.strip() if isinstance(q, str) and q.strip() else question
+
+
+def slim_chunk(d):
+    """The fields the answer step needs from a retrieved chunk (JSON-safe, for saving evidence)."""
+    sr = d.get("source_record") or {}
+    return {"chunk_id": d["chunk_id"], "publication_id": d["publication_id"], "kind": d["kind"],
+            "collection": d["collection"], "text": d["text"], "source_file": d.get("source_file"),
+            "source_record": {"section_path": sr.get("section_path"), "page_candidates": sr.get("page_candidates")}}
+
+
+def gather_evidence(question, limit=None, publication_ids=None, version=None):
+    """Plan queries and retrieve passages (no answer writing). Returns {"queries", "chunks"} for freezing."""
+    limit = limit or int(rv.cfg().get("V4_EVIDENCE_LIMIT") or 30)
+    queries = plan_queries(question, version)
+    chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
+    return {"queries": queries, "chunks": [slim_chunk(c) for c in chunks]}
+
+
+def answer_question(question, limit=None, publication_ids=None, debug=False, history=None,
+                    prompt_version=None, frozen=None):
+    """Answer a question and record what it cost. The result carries a `usage` block (tokens per step, seconds,
+    cached) and every question appends a line to backend/logs/usage.jsonl - also when it fails part-way."""
+    tracker = usage_v4.start()
+    result, status = None, "error"
+    try:
+        result = _answer(question, limit, publication_ids, debug, history, prompt_version, frozen)
+        status = result.get("status", "ok")
+        return result
+    except usage_v4.BudgetExceeded:
+        status = "budget_exceeded"
+        raise
+    finally:
+        info = usage_v4.finish(tracker, cached=bool(result and result.get("cached")))
+        if result is not None:
+            result["usage"] = info
+        if status != "budget_exceeded":
+            usage_v4.write_log({"question": (question or "")[:300], "status": status, "cached": info["cached"],
+                                "prompt_version": (result or {}).get("prompt_version"),
+                                "claims": len((result or {}).get("claims") or []), "seconds": info["seconds"],
+                                "total_tokens": info["total_tokens"], "input_tokens": info["input_tokens"],
+                                "output_tokens": info["output_tokens"], "thinking_tokens": info["thinking_tokens"],
+                                "steps": info["steps"]})
+
+
+def _answer(question, limit, publication_ids, debug, history, prompt_version, frozen):
+    cfg = rv.cfg()
+    limit = limit or int(cfg.get("V4_EVIDENCE_LIMIT") or 30)
+    version, _, kb = prompts.settings(cfg)
+    if prompt_version in prompts.VERSIONS:
+        version = prompt_version
+    use_cache = usage_v4.AnswerCache.enabled(cfg) and not history and not frozen
+    key = _cache_key(question, publication_ids, limit, version) if use_cache else None
+    if use_cache:
+        hit = _CACHE.get(key)
+        if hit is not None:
+            return dict(hit, cached=True)
+    usage_v4.check_budget(cfg)
+    asked = question
+    pmid_of = rv.publications()
+    if frozen:
+        queries, chunks = frozen["queries"], frozen["chunks"]
+    else:
+        question = condense(question, history, version)
+        queries = plan_queries(question, version)
+        chunks = rv.retrieve_v4(queries, limit=limit, publication_ids=publication_ids)
+    evidence = build_evidence(chunks, pmid_of)
+    by_chunk = {e["chunk_id"]: e["id"] for e in evidence.values()}
+    rel = rv.related(set(by_chunk))
+    prompt_evidence = [{"id": e["id"], "pmid": e["pmid"], "kind": e["kind"], "section": e["section"],
+                        "text": e["text"]} for e in evidence.values()]
+    relations = [{"evidence_id": by_chunk[r["chunk_id"]], "relation": r["relation"], "reason": r["reason"],
+                  "other_pmid": pmid_of.get(r["other_publication_id"])} for r in rel]
+    out = {"question": asked, "standalone_question": question, "queries": queries, "prompt_version": version,
+           "retrieved_pmids": sorted({e["pmid"] for e in evidence.values() if e["pmid"]}),
+           "evidence_count": len(evidence)}
+    if not evidence:
+        return dict(out, status="insufficient_evidence", answer="No relevant evidence found.", claims=[], citations=[])
+
+    draft = llm(prompts.claims(version, kb),
+        {"question": question, "evidence": prompt_evidence, "relations": relations}, 12000, step="claims")
+
+    # 1) local verbatim check
+    checked, dropped = [], 0
+    for sec, claims in (draft.get("sections") or {}).items():
+        for c in claims if isinstance(claims, list) else []:
+            good = []
+            for ev in (c.get("evidence") or []) if isinstance(c, dict) else []:
+                src = evidence.get(ev.get("id")) if isinstance(ev, dict) else None
+                q = ev.get("quote") if isinstance(ev, dict) else None
+                if src and isinstance(q, str) and len(norm(q)) >= prompts.MIN_QUOTE_CHARS and norm(q) in norm(src["text"]):
+                    good.append({"id": src["id"], "quote": q})
+            if good and isinstance(c.get("text"), str) and c["text"].strip():
+                checked.append({"section": sec, "text": c["text"].strip(), "evidence_type": c.get("evidence_type"),
+                                "evidence": good})
+            else:
+                dropped += 1
+    # 2) entailment check, one repair pass for over-reaching claims, re-check
+    dropped_verbatim, rejected = dropped, []
+    def entail(items):
+        v = llm(prompts.verify(version, kb),
+            {"claims": [{"i": i, "claim": c["text"], "quotes": [e["quote"] for e in c["evidence"]]}
+                        for i, c in enumerate(items)]}, 8192, step="verify")
+        return {r.get("i"): r for r in v.get("results", []) if isinstance(r, dict)}
+    if checked:
+        ok = entail(checked)
+        keep = [c for i, c in enumerate(checked) if ok.get(i, {}).get("supported") is True]
+        bad = [(c, ok.get(i, {}).get("reason", "no verdict")) for i, c in enumerate(checked) if c not in keep]
+        if bad:
+            fixed = llm(prompts.repair(version),
+                {"claims": [{"i": i, "claim": c["text"], "reason": r, "quotes": [e["quote"] for e in c["evidence"]]}
+                            for i, (c, r) in enumerate(bad)]}, 8192, step="repair")
+            texts = {r.get("i"): r.get("text") for r in fixed.get("claims", []) if isinstance(r, dict)}
+            retry = [dict(c, text=texts[i].strip()) for i, (c, _) in enumerate(bad)
+                     if isinstance(texts.get(i), str) and texts[i].strip()]
+            ok2 = entail(retry) if retry else {}
+            keep += [c for i, c in enumerate(retry) if ok2.get(i, {}).get("supported") is True]
+            rejected = [{"claim": c["text"], "reason": r} for c, r in bad]
+            rejected = [x for x in rejected if x["claim"] not in {k["text"] for k in keep}]
+        dropped += len(checked) - len(keep)
+        checked = keep
+    out.update(dropped_verbatim=dropped_verbatim, rejected_by_entailment=rejected)
+    if not checked:
+        return dict(out, status="insufficient_evidence",
+                    answer="Insufficient verified evidence in the knowledge base.", claims=[], citations=[], dropped_claims=dropped)
+
+    # 3) assemble: one numbered source per publication; passages listed under it
+    pub_ref, order = {}, []   # publication key -> ref number; sources in first-cited order
+    def pub_key(src): return src["pmid"] or src["publication_id"]
+    for c in checked:
+        for e in c["evidence"]:
+            src = evidence[e["id"]]
+            k = pub_key(src)
+            if k not in pub_ref:
+                pub_ref[k] = len(order) + 1
+                order.append({"ref": pub_ref[k], "pmid": src["pmid"], "publication_id": src["publication_id"],
+                              "source_file": src["source_file"], "metadata": citation_metadata(src["pmid"]),
+                              "passages": [], "_seen": set()})
+            entry = order[pub_ref[k] - 1]
+            if src["chunk_id"] not in entry["_seen"]:
+                entry["_seen"].add(src["chunk_id"])
+                entry["passages"].append({"chunk_id": src["chunk_id"], "kind": src["kind"], "collection": src["collection"],
+                                          "section": src["section"], "page_candidates": src["page_candidates"],
+                                          "page_verified": False})
+    for entry in order:
+        entry.pop("_seen")
+    def refs(c):   # unique, sorted publication numbers for a claim
+        return sorted({pub_ref[pub_key(evidence[e["id"]])] for e in c["evidence"]})
+    titles = {"established": "Established evidence", "emerging": "Emerging / experimental evidence",
+              "contradictions_limitations": "Contradictions and limitations"}
+    parts = []
+    for sec in ("established", "emerging", "contradictions_limitations"):
+        items = [c for c in checked if c["section"] == sec]
+        if items:
+            parts.append(f"## {titles[sec]}\n" + "\n".join(
+                f"- {c['text']} _[{c.get('evidence_type') or 'unlabelled'}]_ " +
+                "".join(f"[{n}]" for n in refs(c)) for c in items))
+    citations = order
+    claims = [dict(c, citations=refs(c)) for c in checked]
+    result = dict(out, status="supported", answer="\n\n".join(parts), claims=claims, citations=citations,
+                  dropped_claims=dropped, cited_pmids=sorted({c["pmid"] for c in citations if c["pmid"]}))
+    if use_cache:
+        _CACHE.put(key, result, cfg)
+    return result
