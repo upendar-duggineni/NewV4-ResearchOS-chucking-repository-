@@ -38,3 +38,11 @@ backend/benchmarks/evidence/
 # Runtime data (usage log, saved answers)
 backend/logs/
 backend/cache/
+
+# Processed V4 data (large, regenerable; local only)
+backend/data/mvp_18/
+backend/data/cross_document_v4/
+backend/data/v4_pilot/
+backend/data/three_paper_pilot_v4/
+backend/data/v4_mvp_inventory/
+backend/data/xml_folder/
