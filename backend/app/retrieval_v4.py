@@ -199,8 +199,9 @@ def related(chunk_ids, per_chunk=2):
 
 
 def diversify(ranked, limit, per_pub):
-    """First pass caps chunks per publication; second pass fills by rank (so a
-    single-paper topic is not starved)."""
+    """Pick `limit` chunks by rank, with at most `per_pub` per publication so no single paper crowds out the
+    rest. Leftover slots (when fewer papers qualify) are then filled by rank. A cap that is too low starves
+    questions answered mostly by one paper, so the default is half of `limit` (V4_PER_PUB overrides)."""
     picked, n = [], Counter()
     for d in ranked:
         if len(picked) < limit and n[d["publication_id"]] < per_pub:
@@ -228,4 +229,8 @@ def retrieve_v4(queries, limit=12, publication_ids=None, per_pub=None):
     for q, vr in zip(queries, vector_rankings):
         rankings.append(vr)
         rankings.append(bm25.search(q, n, allowed))
-    return diversify(rrf(rankings), limit, per_pub or max(3, limit // 4))
+    try:
+        cap = int(cfg().get("V4_PER_PUB") or 0)
+    except (TypeError, ValueError):
+        cap = 0
+    return diversify(rrf(rankings), limit, per_pub or cap or max(3, limit // 2))

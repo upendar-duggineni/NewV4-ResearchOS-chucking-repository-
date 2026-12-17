@@ -20,7 +20,8 @@ because they cannot be cited to one paper. Source file name gives the PMID (e.g.
 3. **Retrieve** (`retrieval_v4.py`): one batched embedding call, parallel Atlas vector searches over the three
    collections, plus an in-memory BM25 over the same chunks (no extra Atlas search indexes needed).
    Results fused with reciprocal rank fusion, noise-filtered (reference lists, boilerplate), and capped per
-   publication so one paper cannot dominate. Default 30 passages (`V4_EVIDENCE_LIMIT`).
+   publication (default half of the limit, `V4_PER_PUB`) so one paper cannot dominate but a single-paper question is not starved
+   (a cap of 7 gave the expected paper 136 passages over the 10 benchmark questions; 15 gives 185, with recall still 1.0). Default 30 passages (`V4_EVIDENCE_LIMIT`).
 4. **Related hints**: links from `relationships_v4` are added as hints, not as evidence.
 5. **Write claims** (`answer_v4.py`): the LLM returns structured claims with evidence-type labels and
    verbatim quotes, using only the supplied passages.

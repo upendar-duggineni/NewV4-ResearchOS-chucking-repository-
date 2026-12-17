@@ -33,6 +33,7 @@ This is the only `.env` the running app reads (secrets; git-ignored). The fronte
 | `V4_LLM_PROVIDER` | `gemini` (default) or `anthropic` |
 | `V4_THINKING` | Gemini thinking level, default `low` (faster, cheaper) |
 | `V4_EVIDENCE_LIMIT` | Passages sent to the model, default 30 (lower = cheaper) |
+| `V4_PER_PUB` | Max passages from one paper in the retrieved set, default half of `V4_EVIDENCE_LIMIT` (15 of 30). Lower = more papers, higher = more depth per paper |
 | `V4_PROMPT_VERSION` | `v1` (default, original prompts) or `v2` (upgraded prompts, not yet benchmarked) |
 | `V4_MAX_QUERIES` | Maximum planned search queries, default 5 |
 | `V4_KB_DESCRIPTION` | One-line description of the knowledge base, used by the v2 prompts |

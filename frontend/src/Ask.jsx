@@ -8,7 +8,7 @@ function Refs({nums,citations,t}){
 
 function plain(r){
  const sec=Object.fromEntries(SECTIONS);let out=r.question+'\n';
- for(const [k,title] of SECTIONS){const it=(r.claims||[]).filter(c=>c.section===k);if(it.length)out+='\n'+title+'\n'+it.map(c=>'- '+c.text+' '+c.citations.map(n=>'['+n+']').join('')).join('\n')+'\n'}
+ for(const [k,title] of SECTIONS){const it=(r.claims||[]).filter(c=>c.section===k);if(it.length)out+='\n'+title+'\n'+it.map(c=>'- '+c.text+' '+c.citations.map(n=>'['+n+']').join('')+(c.evidence_type?' ('+c.evidence_type+')':'')+(c.evidence||[]).map(e=>'\n    > "'+e.quote+'"').join('')).join('\n')+'\n'}
  out+='\nSources\n'+(r.citations||[]).map(c=>'['+c.ref+'] '+(c.metadata?authorsText(c.metadata.authors)+'. '+c.metadata.title+'. '+c.metadata.journal+', '+c.metadata.year+'. '+(c.metadata.doi?'DOI '+c.metadata.doi+'. ':''):'')+'PMID '+c.pmid).join('\n');return out}
 function authorsText(a){if(!a||!a.length)return '';return a.length>3?a.slice(0,3).join(', ')+', et al.':a.join(', ')}
 function Source({c}){
@@ -34,7 +34,7 @@ function Result({r,t}){
   {SECTIONS.map(([key,title])=>{const items=(r.claims||[]).filter(c=>c.section===key);if(!items.length)return null;
    return <section key={key}><h3>{title}</h3><ul className="claims">{items.map((c,i)=><li key={i}>
     {c.text} {c.evidence_type&&<span className="etype">{c.evidence_type}</span>} <Refs nums={c.citations} citations={cites} t={t}/>
-    <details><summary>Supporting quotes</summary>{c.evidence.map((e,j)=><blockquote key={j}>{e.quote}</blockquote>)}</details></li>)}</ul></section>})}
+    <details><summary>Supporting quotes ({(c.evidence||[]).length})</summary>{c.evidence.map((e,j)=><blockquote key={j}>{e.quote}</blockquote>)}</details></li>)}</ul></section>})}
   {cites.length>0&&<section><h3>Sources</h3><ol className="sources">{cites.map(c=><li key={c.ref} id={'cite-'+t+'-'+c.ref} value={c.ref}>
    <Source c={c}/>
    <details><summary>Passages</summary><ul className="passages">{c.passages.map((p,i)=><li key={i}><small>{p.kind.replace(/_/g,' ')}{p.section?' · '+p.section:''}{p.page_candidates?' · page ≈ '+p.page_candidates.join(', ')+' (unverified)':''}</small></li>)}</ul></details></li>)}</ol></section>}
